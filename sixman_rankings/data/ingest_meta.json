@@ -1,16 +1,16 @@
 {
-  "pulled_at": "2026-11-28T16:10:09.389504-06:00",
+  "pulled_at": "2026-11-28T21:04:50.315201-06:00",
   "season": 2026,
   "teams": 302,
   "games": 1290,
-  "finals": 1046,
+  "finals": 1048,
   "sources": [
     {
       "name": "maxpreps",
       "ok": true,
-      "detail": "203 school pages, 99 missed, 1046 catalog finals",
+      "detail": "203 school pages, 99 missed, 1048 catalog finals",
       "games": 1225,
-      "finals": 1046
+      "finals": 1048
     },
     {
       "name": "sixmanfootball",
