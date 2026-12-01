@@ -9,7 +9,7 @@
 	data-content-key=""
 	data-logged-in="false"
 	data-cookie-prefix="xf_"
-	data-csrf="1795938083,7a37614da959e2b8375f2abdf3275594"
+	data-csrf="1796108053,6c56d58cefa60ab1dc195e666a979027"
 	class="has-no-js template-sixman_score_index"
 	>
 <head>
@@ -162,18 +162,18 @@
 					consented: ["optional","_third_party"]
 				},
 				cacheKey: 'f3ed7234243583f554e27d349fe769c5',
-				csrf: '1795938083,7a37614da959e2b8375f2abdf3275594',
+				csrf: '1796108053,6c56d58cefa60ab1dc195e666a979027',
 				js: {"\/js\/sixman\/score-quick-search.min.js?_v=56ddeeb3":true,"\/js\/sixman\/team-tooltip.min.js?_v=56ddeeb3":true},
 				fullJs: false,
 				css: {"public:sixman_footer.less":true,"public:sixman_scoreboard.less":true,"public:structured_list.less":true,"public:extra.less":true},
 				time: {
-					now: 1795938083,
-					today: 1795932000,
-					todayDow: 0,
-					tomorrow: 1796018400,
-					yesterday: 1795845600,
-					week: 1795413600,
-					month: 1793509200,
+					now: 1796108053,
+					today: 1796104800,
+					todayDow: 2,
+					tomorrow: 1796191200,
+					yesterday: 1796018400,
+					week: 1795586400,
+					month: 1796104800,
 					year: 1767247200
 				},
 				style: {
@@ -1092,7 +1092,7 @@
 									</span>
 									</div>
 
-									<input type="hidden" name="_xfToken" value="1795938083,7a37614da959e2b8375f2abdf3275594" />
+									<input type="hidden" name="_xfToken" value="1796108053,6c56d58cefa60ab1dc195e666a979027" />
 								</form>
 							</div>
 						
@@ -1544,7 +1544,7 @@
 	
 	
 		
-			<span class="teamRank">#18</span>
+			<span class="teamRank">#11</span>
 		
 	
 	
@@ -1605,7 +1605,7 @@
 	
 	
 		
-			<span class="teamRank">#29</span>
+			<span class="teamRank">#26</span>
 		
 	
 	
@@ -1664,7 +1664,7 @@
 	
 	
 		
-			<span class="teamRank">#204</span>
+			<span class="teamRank">#198</span>
 		
 	
 	
@@ -1784,7 +1784,7 @@
 	
 	
 		
-			<span class="teamRank">#23</span>
+			<span class="teamRank">#22</span>
 		
 	
 	
@@ -1845,7 +1845,7 @@
 	
 	
 		
-			<span class="teamRank">#30</span>
+			<span class="teamRank">#25</span>
 		
 	
 	
@@ -1904,7 +1904,7 @@
 	
 	
 		
-			<span class="teamRank">#240</span>
+			<span class="teamRank">#236</span>
 		
 	
 	
@@ -2024,7 +2024,7 @@
 	
 	
 		
-			<span class="teamRank">#16</span>
+			<span class="teamRank">#17</span>
 		
 	
 	
@@ -2085,7 +2085,7 @@
 	
 	
 		
-			<span class="teamRank">#52</span>
+			<span class="teamRank">#57</span>
 		
 	
 	
@@ -2144,7 +2144,7 @@
 	
 	
 		
-			<span class="teamRank">#60</span>
+			<span class="teamRank">#53</span>
 		
 	
 	
@@ -2205,7 +2205,7 @@
 	
 	
 		
-			<span class="teamRank">#202</span>
+			<span class="teamRank">#205</span>
 		
 	
 	
@@ -2264,7 +2264,7 @@
 	
 	
 		
-			<span class="teamRank">#43</span>
+			<span class="teamRank">#42</span>
 		
 	
 	
@@ -2325,7 +2325,7 @@
 	
 	
 		
-			<span class="teamRank">#237</span>
+			<span class="teamRank">#238</span>
 		
 	
 	
@@ -2504,7 +2504,7 @@
 	
 	
 		
-			<span class="teamRank">#45</span>
+			<span class="teamRank">#37</span>
 		
 	
 	
@@ -2565,7 +2565,7 @@
 	
 	
 		
-			<span class="teamRank">#194</span>
+			<span class="teamRank">#191</span>
 		
 	
 	
@@ -2624,7 +2624,7 @@
 	
 	
 		
-			<span class="teamRank">#77</span>
+			<span class="teamRank">#78</span>
 		
 	
 	
@@ -2744,7 +2744,7 @@
 	
 	
 		
-			<span class="teamRank">#103</span>
+			<span class="teamRank">#106</span>
 		
 	
 	
@@ -2805,7 +2805,7 @@
 	
 	
 		
-			<span class="teamRank">#123</span>
+			<span class="teamRank">#118</span>
 		
 	
 	
@@ -2875,7 +2875,7 @@
 	
 	
 		
-			<span class="teamRank">#109</span>
+			<span class="teamRank">#104</span>
 		
 	
 	
@@ -2936,7 +2936,7 @@
 	
 	
 		
-			<span class="teamRank">#116</span>
+			<span class="teamRank">#111</span>
 		
 	
 	
@@ -2995,7 +2995,7 @@
 	
 	
 		
-			<span class="teamRank">#161</span>
+			<span class="teamRank">#162</span>
 		
 	
 	
@@ -3115,7 +3115,7 @@
 	
 	
 		
-			<span class="teamRank">#4</span>
+			<span class="teamRank">#7</span>
 		
 	
 	
@@ -3176,7 +3176,7 @@
 	
 	
 		
-			<span class="teamRank">#27</span>
+			<span class="teamRank">#32</span>
 		
 	
 	
@@ -3235,7 +3235,7 @@
 	
 	
 		
-			<span class="teamRank">#70</span>
+			<span class="teamRank">#72</span>
 		
 	
 	
@@ -3296,7 +3296,7 @@
 	
 	
 		
-			<span class="teamRank">#148</span>
+			<span class="teamRank">#147</span>
 		
 	
 	
@@ -3355,7 +3355,7 @@
 	
 	
 		
-			<span class="teamRank">#198</span>
+			<span class="teamRank">#200</span>
 		
 	
 	
@@ -3475,7 +3475,7 @@
 	
 	
 		
-			<span class="teamRank">#223</span>
+			<span class="teamRank">#222</span>
 		
 	
 	
@@ -3595,7 +3595,7 @@
 	
 	
 		
-			<span class="teamRank">#98</span>
+			<span class="teamRank">#101</span>
 		
 	
 	
@@ -3656,7 +3656,7 @@
 	
 	
 		
-			<span class="teamRank">#144</span>
+			<span class="teamRank">#145</span>
 		
 	
 	
@@ -3715,7 +3715,7 @@
 	
 	
 		
-			<span class="teamRank">#63</span>
+			<span class="teamRank">#71</span>
 		
 	
 	
@@ -3776,7 +3776,7 @@
 	
 	
 		
-			<span class="teamRank">#167</span>
+			<span class="teamRank">#170</span>
 		
 	
 	
@@ -3835,7 +3835,7 @@
 	
 	
 		
-			<span class="teamRank">#1</span>
+			<span class="teamRank">#2</span>
 		
 	
 	
@@ -3955,7 +3955,7 @@
 	
 	
 		
-			<span class="teamRank">#57</span>
+			<span class="teamRank">#59</span>
 		
 	
 	
@@ -4016,7 +4016,7 @@
 	
 	
 		
-			<span class="teamRank">#54</span>
+			<span class="teamRank">#58</span>
 		
 	
 	
@@ -4136,7 +4136,7 @@
 	
 	
 		
-			<span class="teamRank">#208</span>
+			<span class="teamRank">#211</span>
 		
 	
 	
@@ -4315,7 +4315,7 @@
 	
 	
 		
-			<span class="teamRank">#113</span>
+			<span class="teamRank">#108</span>
 		
 	
 	
@@ -4435,7 +4435,7 @@
 	
 	
 		
-			<span class="teamRank">#120</span>
+			<span class="teamRank">#122</span>
 		
 	
 	
@@ -4496,7 +4496,7 @@
 	
 	
 		
-			<span class="teamRank">#243</span>
+			<span class="teamRank">#244</span>
 		
 	
 	
@@ -4555,7 +4555,7 @@
 	
 	
 		
-			<span class="teamRank">#42</span>
+			<span class="teamRank">#41</span>
 		
 	
 	
@@ -4675,7 +4675,7 @@
 	
 	
 		
-			<span class="teamRank">#248</span>
+			<span class="teamRank">#249</span>
 		
 	
 	
@@ -4795,7 +4795,7 @@
 	
 	
 		
-			<span class="teamRank">#141</span>
+			<span class="teamRank">#140</span>
 		
 	
 	
@@ -4856,7 +4856,7 @@
 	
 	
 		
-			<span class="teamRank">#168</span>
+			<span class="teamRank">#171</span>
 		
 	
 	
@@ -5035,7 +5035,7 @@
 	
 	
 		
-			<span class="teamRank">#28</span>
+			<span class="teamRank">#27</span>
 		
 	
 	
@@ -5155,7 +5155,7 @@
 	
 	
 		
-			<span class="teamRank">#216</span>
+			<span class="teamRank">#214</span>
 		
 	
 	
@@ -5216,7 +5216,7 @@
 	
 	
 		
-			<span class="teamRank">#220</span>
+			<span class="teamRank">#215</span>
 		
 	
 	
@@ -5275,7 +5275,7 @@
 	
 	
 		
-			<span class="teamRank">#26</span>
+			<span class="teamRank">#33</span>
 		
 	
 	
@@ -5336,7 +5336,7 @@
 	
 	
 		
-			<span class="teamRank">#50</span>
+			<span class="teamRank">#51</span>
 		
 	
 	
@@ -5696,7 +5696,7 @@
 	
 	
 		
-			<span class="teamRank">#89</span>
+			<span class="teamRank">#88</span>
 		
 	
 	
@@ -5755,7 +5755,7 @@
 	
 	
 		
-			<span class="teamRank">#35</span>
+			<span class="teamRank">#34</span>
 		
 	
 	
@@ -5816,7 +5816,7 @@
 	
 	
 		
-			<span class="teamRank">#275</span>
+			<span class="teamRank">#276</span>
 		
 	
 	
@@ -5936,7 +5936,7 @@
 	
 	
 		
-			<span class="teamRank">#126</span>
+			<span class="teamRank">#125</span>
 		
 	
 	
@@ -5995,7 +5995,7 @@
 	
 	
 		
-			<span class="teamRank">#38</span>
+			<span class="teamRank">#29</span>
 		
 	
 	
@@ -6176,7 +6176,7 @@
 	
 	
 		
-			<span class="teamRank">#232</span>
+			<span class="teamRank">#234</span>
 		
 	
 	
@@ -6235,7 +6235,7 @@
 	
 	
 		
-			<span class="teamRank">#51</span>
+			<span class="teamRank">#54</span>
 		
 	
 	
@@ -6296,7 +6296,7 @@
 	
 	
 		
-			<span class="teamRank">#73</span>
+			<span class="teamRank">#76</span>
 		
 	
 	
@@ -6355,7 +6355,7 @@
 	
 	
 		
-			<span class="teamRank">#59</span>
+			<span class="teamRank">#62</span>
 		
 	
 	
@@ -6416,7 +6416,7 @@
 	
 	
 		
-			<span class="teamRank">#75</span>
+			<span class="teamRank">#73</span>
 		
 	
 	
@@ -6475,7 +6475,7 @@
 	
 	
 		
-			<span class="teamRank">#58</span>
+			<span class="teamRank">#55</span>
 		
 	
 	
@@ -6536,7 +6536,7 @@
 	
 	
 		
-			<span class="teamRank">#225</span>
+			<span class="teamRank">#227</span>
 		
 	
 	
@@ -6656,7 +6656,7 @@
 	
 	
 		
-			<span class="teamRank">#94</span>
+			<span class="teamRank">#93</span>
 		
 	
 	
@@ -6715,7 +6715,7 @@
 	
 	
 		
-			<span class="teamRank">#108</span>
+			<span class="teamRank">#112</span>
 		
 	
 	
@@ -6776,7 +6776,7 @@
 	
 	
 		
-			<span class="teamRank">#218</span>
+			<span class="teamRank">#219</span>
 		
 	
 	
@@ -6835,7 +6835,7 @@
 	
 	
 		
-			<span class="teamRank">#19</span>
+			<span class="teamRank">#20</span>
 		
 	
 	
@@ -6896,7 +6896,7 @@
 	
 	
 		
-			<span class="teamRank">#92</span>
+			<span class="teamRank">#94</span>
 		
 	
 	
@@ -7016,7 +7016,7 @@
 	
 	
 		
-			<span class="teamRank">#207</span>
+			<span class="teamRank">#202</span>
 		
 	
 	
@@ -7136,7 +7136,7 @@
 	
 	
 		
-			<span class="teamRank">#127</span>
+			<span class="teamRank">#126</span>
 		
 	
 	
@@ -7195,7 +7195,7 @@
 	
 	
 		
-			<span class="teamRank">#7</span>
+			<span class="teamRank">#5</span>
 		
 	
 	
@@ -7256,7 +7256,7 @@
 	
 	
 		
-			<span class="teamRank">#12</span>
+			<span class="teamRank">#13</span>
 		
 	
 	
@@ -7315,7 +7315,7 @@
 	
 	
 		
-			<span class="teamRank">#162</span>
+			<span class="teamRank">#160</span>
 		
 	
 	
@@ -7435,7 +7435,7 @@
 	
 	
 		
-			<span class="teamRank">#96</span>
+			<span class="teamRank">#102</span>
 		
 	
 	
@@ -7496,7 +7496,7 @@
 	
 	
 		
-			<span class="teamRank">#170</span>
+			<span class="teamRank">#163</span>
 		
 	
 	
@@ -7555,7 +7555,7 @@
 	
 	
 		
-			<span class="teamRank">#101</span>
+			<span class="teamRank">#99</span>
 		
 	
 	
@@ -7616,7 +7616,7 @@
 	
 	
 		
-			<span class="teamRank">#102</span>
+			<span class="teamRank">#97</span>
 		
 	
 	
@@ -7736,7 +7736,7 @@
 	
 	
 		
-			<span class="teamRank">#251</span>
+			<span class="teamRank">#252</span>
 		
 	
 	
@@ -7856,7 +7856,7 @@
 	
 	
 		
-			<span class="teamRank">#193</span>
+			<span class="teamRank">#194</span>
 		
 	
 	
@@ -7976,7 +7976,7 @@
 	
 	
 		
-			<span class="teamRank">#277</span>
+			<span class="teamRank">#275</span>
 		
 	
 	
@@ -8035,7 +8035,7 @@
 	
 	
 		
-			<span class="teamRank">#74</span>
+			<span class="teamRank">#64</span>
 		
 	
 	
@@ -8155,7 +8155,7 @@
 	
 	
 		
-			<span class="teamRank">#78</span>
+			<span class="teamRank">#79</span>
 		
 	
 	
@@ -8275,7 +8275,7 @@
 	
 	
 		
-			<span class="teamRank">#205</span>
+			<span class="teamRank">#204</span>
 		
 	
 	
@@ -8395,7 +8395,7 @@
 	
 	
 		
-			<span class="teamRank">#124</span>
+			<span class="teamRank">#120</span>
 		
 	
 	
@@ -8456,7 +8456,7 @@
 	
 	
 		
-			<span class="teamRank">#203</span>
+			<span class="teamRank">#207</span>
 		
 	
 	
@@ -8576,7 +8576,7 @@
 	
 	
 		
-			<span class="teamRank">#125</span>
+			<span class="teamRank">#127</span>
 		
 	
 	
@@ -8635,7 +8635,7 @@
 	
 	
 		
-			<span class="teamRank">#234</span>
+			<span class="teamRank">#233</span>
 		
 	
 	
@@ -8696,7 +8696,7 @@
 	
 	
 		
-			<span class="teamRank">#231</span>
+			<span class="teamRank">#230</span>
 		
 	
 	
@@ -8755,7 +8755,7 @@
 	
 	
 		
-			<span class="teamRank">#2</span>
+			<span class="teamRank">#1</span>
 		
 	
 	
@@ -8816,7 +8816,7 @@
 	
 	
 		
-			<span class="teamRank">#65</span>
+			<span class="teamRank">#63</span>
 		
 	
 	
@@ -8875,7 +8875,7 @@
 	
 	
 		
-			<span class="teamRank">#209</span>
+			<span class="teamRank">#210</span>
 		
 	
 	
@@ -8995,7 +8995,7 @@
 	
 	
 		
-			<span class="teamRank">#34</span>
+			<span class="teamRank">#18</span>
 		
 	
 	
@@ -9056,7 +9056,7 @@
 	
 	
 		
-			<span class="teamRank">#33</span>
+			<span class="teamRank">#49</span>
 		
 	
 	
@@ -9115,7 +9115,7 @@
 	
 	
 		
-			<span class="teamRank">#64</span>
+			<span class="teamRank">#56</span>
 		
 	
 	
@@ -9176,7 +9176,7 @@
 	
 	
 		
-			<span class="teamRank">#106</span>
+			<span class="teamRank">#123</span>
 		
 	
 	
@@ -9296,7 +9296,7 @@
 	
 	
 		
-			<span class="teamRank">#71</span>
+			<span class="teamRank">#70</span>
 		
 	
 	
@@ -9416,7 +9416,7 @@
 	
 	
 		
-			<span class="teamRank">#184</span>
+			<span class="teamRank">#185</span>
 		
 	
 	
@@ -9475,7 +9475,7 @@
 	
 	
 		
-			<span class="teamRank">#219</span>
+			<span class="teamRank">#220</span>
 		
 	
 	
@@ -9595,7 +9595,7 @@
 	
 	
 		
-			<span class="teamRank">#9</span>
+			<span class="teamRank">#8</span>
 		
 	
 	
@@ -9656,7 +9656,7 @@
 	
 	
 		
-			<span class="teamRank">#62</span>
+			<span class="teamRank">#65</span>
 		
 	
 	
@@ -9715,7 +9715,7 @@
 	
 	
 		
-			<span class="teamRank">#171</span>
+			<span class="teamRank">#173</span>
 		
 	
 	
@@ -9835,7 +9835,7 @@
 	
 	
 		
-			<span class="teamRank">#99</span>
+			<span class="teamRank">#96</span>
 		
 	
 	
@@ -9896,7 +9896,7 @@
 	
 	
 		
-			<span class="teamRank">#95</span>
+			<span class="teamRank">#92</span>
 		
 	
 	
@@ -9955,7 +9955,7 @@
 	
 	
 		
-			<span class="teamRank">#121</span>
+			<span class="teamRank">#117</span>
 		
 	
 	
@@ -10016,7 +10016,7 @@
 	
 	
 		
-			<span class="teamRank">#112</span>
+			<span class="teamRank">#113</span>
 		
 	
 	
@@ -10075,7 +10075,7 @@
 	
 	
 		
-			<span class="teamRank">#24</span>
+			<span class="teamRank">#28</span>
 		
 	
 	
@@ -10136,7 +10136,7 @@
 	
 	
 		
-			<span class="teamRank">#67</span>
+			<span class="teamRank">#68</span>
 		
 	
 	
@@ -10195,7 +10195,7 @@
 	
 	
 		
-			<span class="teamRank">#32</span>
+			<span class="teamRank">#30</span>
 		
 	
 	
@@ -10256,7 +10256,7 @@
 	
 	
 		
-			<span class="teamRank">#154</span>
+			<span class="teamRank">#152</span>
 		
 	
 	
@@ -10315,7 +10315,7 @@
 	
 	
 		
-			<span class="teamRank">#22</span>
+			<span class="teamRank">#23</span>
 		
 	
 	
@@ -10376,7 +10376,7 @@
 	
 	
 		
-			<span class="teamRank">#83</span>
+			<span class="teamRank">#84</span>
 		
 	
 	
@@ -10555,7 +10555,7 @@
 	
 	
 		
-			<span class="teamRank">#173</span>
+			<span class="teamRank">#164</span>
 		
 	
 	
@@ -10616,7 +10616,7 @@
 	
 	
 		
-			<span class="teamRank">#156</span>
+			<span class="teamRank">#157</span>
 		
 	
 	
@@ -10675,7 +10675,7 @@
 	
 	
 		
-			<span class="teamRank">#31</span>
+			<span class="teamRank">#35</span>
 		
 	
 	
@@ -10795,7 +10795,7 @@
 	
 	
 		
-			<span class="teamRank">#41</span>
+			<span class="teamRank">#40</span>
 		
 	
 	
@@ -10856,7 +10856,7 @@
 	
 	
 		
-			<span class="teamRank">#134</span>
+			<span class="teamRank">#135</span>
 		
 	
 	
@@ -10915,7 +10915,7 @@
 	
 	
 		
-			<span class="teamRank">#165</span>
+			<span class="teamRank">#168</span>
 		
 	
 	
@@ -11096,7 +11096,7 @@
 	
 	
 		
-			<span class="teamRank">#140</span>
+			<span class="teamRank">#141</span>
 		
 	
 	
@@ -11155,7 +11155,7 @@
 	
 	
 		
-			<span class="teamRank">#76</span>
+			<span class="teamRank">#74</span>
 		
 	
 	
@@ -11275,7 +11275,7 @@
 	
 	
 		
-			<span class="teamRank">#80</span>
+			<span class="teamRank">#77</span>
 		
 	
 	
@@ -11336,7 +11336,7 @@
 	
 	
 		
-			<span class="teamRank">#200</span>
+			<span class="teamRank">#201</span>
 		
 	
 	
@@ -11395,7 +11395,7 @@
 	
 	
 		
-			<span class="teamRank">#122</span>
+			<span class="teamRank">#124</span>
 		
 	
 	
@@ -11456,7 +11456,7 @@
 	
 	
 		
-			<span class="teamRank">#206</span>
+			<span class="teamRank">#208</span>
 		
 	
 	
@@ -11515,7 +11515,7 @@
 	
 	
 		
-			<span class="teamRank">#214</span>
+			<span class="teamRank">#216</span>
 		
 	
 	
@@ -11635,7 +11635,7 @@
 	
 	
 		
-			<span class="teamRank">#135</span>
+			<span class="teamRank">#136</span>
 		
 	
 	
@@ -11696,7 +11696,7 @@
 	
 	
 		
-			<span class="teamRank">#186</span>
+			<span class="teamRank">#184</span>
 		
 	
 	
@@ -11816,7 +11816,7 @@
 	
 	
 		
-			<span class="teamRank">#227</span>
+			<span class="teamRank">#226</span>
 		
 	
 	
@@ -11875,7 +11875,7 @@
 	
 	
 		
-			<span class="teamRank">#68</span>
+			<span class="teamRank">#69</span>
 		
 	
 	
@@ -11936,7 +11936,7 @@
 	
 	
 		
-			<span class="teamRank">#147</span>
+			<span class="teamRank">#148</span>
 		
 	
 	
@@ -11995,7 +11995,7 @@
 	
 	
 		
-			<span class="teamRank">#37</span>
+			<span class="teamRank">#38</span>
 		
 	
 	
@@ -12115,7 +12115,7 @@
 	
 	
 		
-			<span class="teamRank">#226</span>
+			<span class="teamRank">#225</span>
 		
 	
 	
@@ -12176,7 +12176,7 @@
 	
 	
 		
-			<span class="teamRank">#244</span>
+			<span class="teamRank">#243</span>
 		
 	
 	
@@ -12235,7 +12235,7 @@
 	
 	
 		
-			<span class="teamRank">#100</span>
+			<span class="teamRank">#103</span>
 		
 	
 	
@@ -12296,7 +12296,7 @@
 	
 	
 		
-			<span class="teamRank">#210</span>
+			<span class="teamRank">#212</span>
 		
 	
 	
@@ -12475,7 +12475,7 @@
 	
 	
 		
-			<span class="teamRank">#189</span>
+			<span class="teamRank">#190</span>
 		
 	
 	
@@ -12536,7 +12536,7 @@
 	
 	
 		
-			<span class="teamRank">#235</span>
+			<span class="teamRank">#232</span>
 		
 	
 	
@@ -12715,7 +12715,7 @@
 	
 	
 		
-			<span class="teamRank">#82</span>
+			<span class="teamRank">#83</span>
 		
 	
 	
@@ -12776,7 +12776,7 @@
 	
 	
 		
-			<span class="teamRank">#172</span>
+			<span class="teamRank">#165</span>
 		
 	
 	
@@ -12896,7 +12896,7 @@
 	
 	
 		
-			<span class="teamRank">#249</span>
+			<span class="teamRank">#248</span>
 		
 	
 	
@@ -12955,7 +12955,7 @@
 	
 	
 		
-			<span class="teamRank">#151</span>
+			<span class="teamRank">#153</span>
 		
 	
 	
@@ -13075,7 +13075,7 @@
 	
 	
 		
-			<span class="teamRank">#20</span>
+			<span class="teamRank">#24</span>
 		
 	
 	
@@ -13136,7 +13136,7 @@
 	
 	
 		
-			<span class="teamRank">#53</span>
+			<span class="teamRank">#50</span>
 		
 	
 	
@@ -13256,7 +13256,7 @@
 	
 	
 		
-			<span class="teamRank">#215</span>
+			<span class="teamRank">#217</span>
 		
 	
 	
@@ -13315,7 +13315,7 @@
 	
 	
 		
-			<span class="teamRank">#8</span>
+			<span class="teamRank">#9</span>
 		
 	
 	
@@ -13376,7 +13376,7 @@
 	
 	
 		
-			<span class="teamRank">#107</span>
+			<span class="teamRank">#105</span>
 		
 	
 	
@@ -13496,7 +13496,7 @@
 	
 	
 		
-			<span class="teamRank">#217</span>
+			<span class="teamRank">#218</span>
 		
 	
 	
@@ -13555,7 +13555,7 @@
 	
 	
 		
-			<span class="teamRank">#49</span>
+			<span class="teamRank">#45</span>
 		
 	
 	
@@ -13806,7 +13806,7 @@
 	
 	
 		
-			<span class="teamRank">#233</span>
+			<span class="teamRank">#235</span>
 		
 	
 	
@@ -13926,7 +13926,7 @@
 	
 	
 		
-			<span class="teamRank">#238</span>
+			<span class="teamRank">#237</span>
 		
 	
 	
@@ -14046,7 +14046,7 @@
 	
 	
 		
-			<span class="teamRank">#276</span>
+			<span class="teamRank">#277</span>
 		
 	
 	
@@ -14275,7 +14275,7 @@
 	
 	
 		
-			<span class="teamRank">#136</span>
+			<span class="teamRank">#134</span>
 		
 	
 	
@@ -14336,7 +14336,7 @@
 	
 	
 		
-			<span class="teamRank">#236</span>
+			<span class="teamRank">#239</span>
 		
 	
 	
@@ -14395,7 +14395,7 @@
 	
 	
 		
-			<span class="teamRank">#145</span>
+			<span class="teamRank">#144</span>
 		
 	
 	
@@ -14576,7 +14576,7 @@
 	
 	
 		
-			<span class="teamRank">#163</span>
+			<span class="teamRank">#166</span>
 		
 	
 	
@@ -14696,7 +14696,7 @@
 	
 	
 		
-			<span class="teamRank">#239</span>
+			<span class="teamRank">#240</span>
 		
 	
 	
@@ -14755,7 +14755,7 @@
 	
 	
 		
-			<span class="teamRank">#25</span>
+			<span class="teamRank">#31</span>
 		
 	
 	
@@ -14995,7 +14995,7 @@
 	
 	
 		
-			<span class="teamRank">#104</span>
+			<span class="teamRank">#98</span>
 		
 	
 	
@@ -15115,7 +15115,7 @@
 	
 	
 		
-			<span class="teamRank">#117</span>
+			<span class="teamRank">#116</span>
 		
 	
 	
@@ -15176,7 +15176,7 @@
 	
 	
 		
-			<span class="teamRank">#157</span>
+			<span class="teamRank">#156</span>
 		
 	
 	
@@ -15296,7 +15296,7 @@
 	
 	
 		
-			<span class="teamRank">#152</span>
+			<span class="teamRank">#154</span>
 		
 	
 	
@@ -15355,7 +15355,7 @@
 	
 	
 		
-			<span class="teamRank">#55</span>
+			<span class="teamRank">#60</span>
 		
 	
 	
@@ -15416,7 +15416,7 @@
 	
 	
 		
-			<span class="teamRank">#201</span>
+			<span class="teamRank">#203</span>
 		
 	
 	
@@ -15475,7 +15475,7 @@
 	
 	
 		
-			<span class="teamRank">#191</span>
+			<span class="teamRank">#192</span>
 		
 	
 	
@@ -15595,7 +15595,7 @@
 	
 	
 		
-			<span class="teamRank">#118</span>
+			<span class="teamRank">#119</span>
 		
 	
 	
@@ -15656,7 +15656,7 @@
 	
 	
 		
-			<span class="teamRank">#160</span>
+			<span class="teamRank">#161</span>
 		
 	
 	
@@ -15715,7 +15715,7 @@
 	
 	
 		
-			<span class="teamRank">#13</span>
+			<span class="teamRank">#16</span>
 		
 	
 	
@@ -15776,7 +15776,7 @@
 	
 	
 		
-			<span class="teamRank">#56</span>
+			<span class="teamRank">#52</span>
 		
 	
 	
@@ -15835,7 +15835,7 @@
 	
 	
 		
-			<span class="teamRank">#139</span>
+			<span class="teamRank">#138</span>
 		
 	
 	
@@ -15896,7 +15896,7 @@
 	
 	
 		
-			<span class="teamRank">#230</span>
+			<span class="teamRank">#231</span>
 		
 	
 	
@@ -16075,7 +16075,7 @@
 	
 	
 		
-			<span class="teamRank">#164</span>
+			<span class="teamRank">#167</span>
 		
 	
 	
@@ -16136,7 +16136,7 @@
 	
 	
 		
-			<span class="teamRank">#212</span>
+			<span class="teamRank">#209</span>
 		
 	
 	
@@ -16256,7 +16256,7 @@
 	
 	
 		
-			<span class="teamRank">#188</span>
+			<span class="teamRank">#189</span>
 		
 	
 	
@@ -16435,7 +16435,7 @@
 	
 	
 		
-			<span class="teamRank">#3</span>
+			<span class="teamRank">#4</span>
 		
 	
 	
@@ -16555,7 +16555,7 @@
 	
 	
 		
-			<span class="teamRank">#69</span>
+			<span class="teamRank">#67</span>
 		
 	
 	
@@ -16616,7 +16616,7 @@
 	
 	
 		
-			<span class="teamRank">#119</span>
+			<span class="teamRank">#121</span>
 		
 	
 	
@@ -16675,7 +16675,7 @@
 	
 	
 		
-			<span class="teamRank">#40</span>
+			<span class="teamRank">#43</span>
 		
 	
 	
@@ -16736,7 +16736,7 @@
 	
 	
 		
-			<span class="teamRank">#166</span>
+			<span class="teamRank">#169</span>
 		
 	
 	
@@ -16795,7 +16795,7 @@
 	
 	
 		
-			<span class="teamRank">#111</span>
+			<span class="teamRank">#107</span>
 		
 	
 	
@@ -16856,7 +16856,7 @@
 	
 	
 		
-			<span class="teamRank">#192</span>
+			<span class="teamRank">#193</span>
 		
 	
 	
@@ -17317,7 +17317,7 @@
 
 
 
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a61ff83ced45a171',t:'MTc5NTkzODA4Mw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a61ff83ced45a171',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6302de63a2e510d',t:'MTc5NjEwODA1Mw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6302de63a2e510d',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
 
 

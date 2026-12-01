@@ -1,6 +1,4 @@
 game_id,week,date,home_id,away_id,home_score,away_score,district_game,neutral
-w00-jayton-menard,0,1900-01-01,jayton,menard,,,false,true
-w00-union-hill-gordon,0,1900-01-01,union-hill,gordon,,,false,true
 w00-rankin-klondike,0,2026-08-13,rankin,klondike,,,false,false
 w00-spur-loop,0,2026-08-13,spur,loop,,,false,false
 w00-anton-petersburg,0,2026-08-14,anton,petersburg,,,false,false
@@ -919,7 +917,7 @@ w09-covenant-classical-trinity-school-of-texas,9,2026-10-23,covenant-classical,t
 w09-covington-avalon,9,2026-10-23,covington,avalon,66,57,true,false
 w09-cranfills-gap-three-way,9,2026-10-23,cranfills-gap,three-way,6,53,true,false
 w09-davinci-town-east-christian,9,2026-10-23,davinci,town-east-christian,20,18,false,false
-w09-dawson-southland,9,2026-10-23,dawson,southland,28,36,true,false
+w09-dawson-southland,9,2026-10-23,dawson,southland,,,true,false
 w09-divine-savior-lingleville,9,2026-10-23,divine-savior,lingleville,,,false,false
 w09-faustina-methodist-childrens-home,9,2026-10-23,faustina,methodist-childrens-home,56,6,true,false
 w09-first-baptist-christian-logos-prep,9,2026-10-23,first-baptist-christian,logos-prep,56,6,true,false
@@ -1114,6 +1112,7 @@ w11-buena-vista-rankin,11,2026-11-05,buena-vista,rankin,0,50,true,false
 w11-burkeville-union-hill,11,2026-11-05,burkeville,union-hill,14,70,true,false
 w11-campbell-fruitvale,11,2026-11-05,campbell,fruitvale,,,true,false
 w11-cranfills-gap-walnut-springs,11,2026-11-05,cranfills-gap,walnut-springs,48,0,true,false
+w11-dawson-meadow,11,2026-11-05,dawson,meadow,,,true,false
 w11-eden-irion-county,11,2026-11-05,eden,irion-county,,,true,false
 w11-fort-hancock-garden-city,11,2026-11-05,fort-hancock,garden-city,21,70,true,false
 w11-guthrie-valley,11,2026-11-05,guthrie,valley,0,48,true,false
@@ -1146,7 +1145,6 @@ w11-christ-the-king-trinity-school-of-texas,11,2026-11-06,christ-the-king,trinit
 w11-claude-white-deer,11,2026-11-06,claude,white-deer,68,20,true,false
 w11-coolidge-gholson,11,2026-11-06,coolidge,gholson,1,0,true,false
 w11-crowell-chillicothe,11,2026-11-06,crowell,chillicothe,94,76,true,false
-w11-dawson-meadow,11,2026-11-06,dawson,meadow,8,54,true,false
 w11-divine-savior-lingleville,11,2026-11-06,divine-savior,lingleville,,,false,false
 w11-fort-davis-sierra-blanca,11,2026-11-06,fort-davis,sierra-blanca,0,1,true,false
 w11-grayson-christian-hill-country-knights,11,2026-11-06,grayson-christian,hill-country-knights,54,6,false,false
@@ -1252,7 +1250,7 @@ w12-greenville-christian-christ-the-king,12,2026-11-14,greenville-christian,chri
 w12-hill-country-christian-allen-academy,12,2026-11-14,hill-country-christian,allen-academy,54,0,false,true
 w12-lubbock-titans-texas-wind,12,2026-11-14,lubbock-titans,texas-wind,0,45,true,true
 w12-thesa-tyler-heat,12,2026-11-14,thesa,tyler-heat,39,30,true,false
-w13-bluff-dale-gordon,13,2026-11-19,bluff-dale,gordon,34,79,false,true
+w13-gordon-bluff-dale,13,2026-11-19,gordon,bluff-dale,79,34,false,true
 w13-motley-county-wellman-union,13,2026-11-19,motley-county,wellman-union,46,0,false,true
 w13-aquilla-medina,13,2026-11-20,aquilla,medina,84,72,false,false
 w13-arlington-heights-christian-divine-savior,13,2026-11-20,arlington-heights-christian,divine-savior,,,false,false
@@ -1279,14 +1277,17 @@ w13-stephenville-faith-jubilee-brownsville,13,2026-11-21,stephenville-faith,jubi
 w14-arlington-heights-christian-divine-savior,14,2026-11-27,arlington-heights-christian,divine-savior,,,false,false
 w14-divine-savior-lingleville,14,2026-11-27,divine-savior,lingleville,,,false,false
 w14-fannindel-mount-calm,14,2026-11-27,fannindel,mount-calm,6,55,true,false
-w14-hermleigh-jayton,14,2026-11-27,hermleigh,jayton,42,52,true,true
+w14-hermleigh-jayton,14,2026-11-27,hermleigh,jayton,42,60,true,true
 w14-menard-borden-county,14,2026-11-27,menard,borden-county,54,50,false,false
 w14-milford-gordon,14,2026-11-27,milford,gordon,22,67,false,false
 w14-motley-county-divine-savior,14,2026-11-27,motley-county,divine-savior,,,false,false
 w14-motley-county-valley,14,2026-11-27,motley-county,valley,100,50,true,true
 w14-strawn-zephyr,14,2026-11-27,strawn,zephyr,46,25,false,true
 w14-union-hill-aquilla,14,2026-11-27,union-hill,aquilla,115,90,false,false
-w14-blackwell-richland-springs,14,2026-11-28,blackwell,richland-springs,,,false,true
+w14-blackwell-richland-springs,14,2026-11-28,blackwell,richland-springs,55,82,false,true
 w15-arlington-heights-christian-divine-savior,15,2026-12-04,arlington-heights-christian,divine-savior,,,false,false
 w15-divine-savior-lingleville,15,2026-12-04,divine-savior,lingleville,,,false,false
+w15-gordon-union-hill,15,2026-12-04,gordon,union-hill,,,false,true
 w15-strawn-mount-calm,15,2026-12-04,strawn,mount-calm,,,false,false
+w15-jayton-menard,15,2026-12-05,jayton,menard,,,false,false
+w15-motley-county-richland-springs,15,2026-12-05,motley-county,richland-springs,,,false,true

@@ -9,7 +9,7 @@
 	data-content-key=""
 	data-logged-in="false"
 	data-cookie-prefix="xf_"
-	data-csrf="1795938084,f3f68e2b3437bdf8853dfdfd2eb606ab"
+	data-csrf="1796108054,34ef1d96c3949ee2a8fc2630e8c7bfd6"
 	class="has-no-js template-sixman_score_index"
 	>
 <head>
@@ -162,18 +162,18 @@
 					consented: ["optional","_third_party"]
 				},
 				cacheKey: 'f3ed7234243583f554e27d349fe769c5',
-				csrf: '1795938084,f3f68e2b3437bdf8853dfdfd2eb606ab',
+				csrf: '1796108054,34ef1d96c3949ee2a8fc2630e8c7bfd6',
 				js: {"\/js\/sixman\/score-quick-search.min.js?_v=56ddeeb3":true,"\/js\/sixman\/team-tooltip.min.js?_v=56ddeeb3":true},
 				fullJs: false,
 				css: {"public:sixman_footer.less":true,"public:sixman_scoreboard.less":true,"public:structured_list.less":true,"public:extra.less":true},
 				time: {
-					now: 1795938084,
-					today: 1795932000,
-					todayDow: 0,
-					tomorrow: 1796018400,
-					yesterday: 1795845600,
-					week: 1795413600,
-					month: 1793509200,
+					now: 1796108054,
+					today: 1796104800,
+					todayDow: 2,
+					tomorrow: 1796191200,
+					yesterday: 1796018400,
+					week: 1795586400,
+					month: 1796104800,
 					year: 1767247200
 				},
 				style: {
@@ -1092,7 +1092,7 @@
 									</span>
 									</div>
 
-									<input type="hidden" name="_xfToken" value="1795938084,f3f68e2b3437bdf8853dfdfd2eb606ab" />
+									<input type="hidden" name="_xfToken" value="1796108054,34ef1d96c3949ee2a8fc2630e8c7bfd6" />
 								</form>
 							</div>
 						
@@ -1551,7 +1551,7 @@
 	
 	
 		
-			<span class="teamRank">#18</span>
+			<span class="teamRank">#11</span>
 		
 	
 	
@@ -1612,7 +1612,7 @@
 	
 	
 		
-			<span class="teamRank">#25</span>
+			<span class="teamRank">#31</span>
 		
 	
 	
@@ -1671,7 +1671,7 @@
 	
 	
 		
-			<span class="teamRank">#38</span>
+			<span class="teamRank">#29</span>
 		
 	
 	
@@ -1732,7 +1732,7 @@
 	
 	
 		
-			<span class="teamRank">#151</span>
+			<span class="teamRank">#153</span>
 		
 	
 	
@@ -1791,7 +1791,7 @@
 	
 	
 		
-			<span class="teamRank">#41</span>
+			<span class="teamRank">#40</span>
 		
 	
 	
@@ -1852,7 +1852,7 @@
 	
 	
 		
-			<span class="teamRank">#63</span>
+			<span class="teamRank">#71</span>
 		
 	
 	
@@ -1911,7 +1911,7 @@
 	
 	
 		
-			<span class="teamRank">#45</span>
+			<span class="teamRank">#37</span>
 		
 	
 	
@@ -1972,7 +1972,7 @@
 	
 	
 		
-			<span class="teamRank">#156</span>
+			<span class="teamRank">#157</span>
 		
 	
 	
@@ -2042,7 +2042,7 @@
 	
 	
 		
-			<span class="teamRank">#5</span>
+			<span class="teamRank">#3</span>
 		
 	
 	
@@ -2103,7 +2103,7 @@
 	
 	
 		
-			<span class="teamRank">#13</span>
+			<span class="teamRank">#16</span>
 		
 	
 	
@@ -2162,7 +2162,7 @@
 	
 	
 		
-			<span class="teamRank">#7</span>
+			<span class="teamRank">#5</span>
 		
 	
 	
@@ -2223,7 +2223,7 @@
 	
 	
 		
-			<span class="teamRank">#12</span>
+			<span class="teamRank">#13</span>
 		
 	
 	
@@ -2282,7 +2282,7 @@
 	
 	
 		
-			<span class="teamRank">#2</span>
+			<span class="teamRank">#1</span>
 		
 	
 	
@@ -2343,7 +2343,7 @@
 	
 	
 		
-			<span class="teamRank">#1</span>
+			<span class="teamRank">#2</span>
 		
 	
 	
@@ -2402,7 +2402,7 @@
 	
 	
 		
-			<span class="teamRank">#34</span>
+			<span class="teamRank">#18</span>
 		
 	
 	
@@ -2463,7 +2463,7 @@
 	
 	
 		
-			<span class="teamRank">#33</span>
+			<span class="teamRank">#49</span>
 		
 	
 	
@@ -2522,7 +2522,7 @@
 	
 	
 		
-			<span class="teamRank">#64</span>
+			<span class="teamRank">#56</span>
 		
 	
 	
@@ -2583,7 +2583,7 @@
 	
 	
 		
-			<span class="teamRank">#106</span>
+			<span class="teamRank">#123</span>
 		
 	
 	
@@ -2703,7 +2703,7 @@
 	
 	
 		
-			<span class="teamRank">#49</span>
+			<span class="teamRank">#45</span>
 		
 	
 	
@@ -2762,7 +2762,7 @@
 	
 	
 		
-			<span class="teamRank">#3</span>
+			<span class="teamRank">#4</span>
 		
 	
 	
@@ -2823,7 +2823,7 @@
 	
 	
 		
-			<span class="teamRank">#4</span>
+			<span class="teamRank">#7</span>
 		
 	
 	
@@ -3284,7 +3284,7 @@
 
 
 
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a61ff8424b233b23',t:'MTc5NTkzODA4NA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a61ff8424b233b23',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6302ded3ab683b0',t:'MTc5NjEwODA1NA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6302ded3ab683b0',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
 
 
