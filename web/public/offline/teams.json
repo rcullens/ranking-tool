@@ -9,7 +9,7 @@
       "association": "UIL",
       "rank": 1,
       "record": "12-1",
-      "power": 1698.77
+      "power": 1698.69
     },
     {
       "team_id": "union-hill",
@@ -20,7 +20,7 @@
       "association": "UIL",
       "rank": 2,
       "record": "12-0",
-      "power": 1697.2
+      "power": 1697.17
     },
     {
       "team_id": "motley-county",
@@ -31,7 +31,7 @@
       "association": "UIL",
       "rank": 3,
       "record": "12-1",
-      "power": 1675.77
+      "power": 1675.55
     },
     {
       "team_id": "strawn",
@@ -42,7 +42,7 @@
       "association": "UIL",
       "rank": 4,
       "record": "10-1",
-      "power": 1674.66
+      "power": 1674.64
     },
     {
       "team_id": "gordon",
@@ -53,7 +53,7 @@
       "association": "UIL",
       "rank": 5,
       "record": "11-0",
-      "power": 1674.42
+      "power": 1674.39
     },
     {
       "team_id": "whiteface",
@@ -64,7 +64,7 @@
       "association": "UIL",
       "rank": 6,
       "record": "9-3",
-      "power": 1673.52
+      "power": 1673.44
     },
     {
       "team_id": "jayton",
@@ -75,7 +75,7 @@
       "association": "UIL",
       "rank": 7,
       "record": "12-1",
-      "power": 1669.75
+      "power": 1669.71
     },
     {
       "team_id": "richland-springs",
@@ -86,7 +86,7 @@
       "association": "UIL",
       "rank": 8,
       "record": "11-1",
-      "power": 1653.42
+      "power": 1653.41
     },
     {
       "team_id": "menard",
@@ -97,7 +97,7 @@
       "association": "UIL",
       "rank": 9,
       "record": "11-0",
-      "power": 1652.9
+      "power": 1652.88
     },
     {
       "team_id": "klondike",
@@ -108,7 +108,7 @@
       "association": "UIL",
       "rank": 10,
       "record": "7-4",
-      "power": 1651.85
+      "power": 1651.86
     },
     {
       "team_id": "water-valley",
@@ -119,7 +119,7 @@
       "association": "UIL",
       "rank": 11,
       "record": "9-1",
-      "power": 1651.01
+      "power": 1650.98
     },
     {
       "team_id": "zephyr",
@@ -130,7 +130,7 @@
       "association": "UIL",
       "rank": 12,
       "record": "8-3",
-      "power": 1643.76
+      "power": 1643.74
     },
     {
       "team_id": "mount-calm",
@@ -141,7 +141,7 @@
       "association": "UIL",
       "rank": 13,
       "record": "12-1",
-      "power": 1638.57
+      "power": 1638.55
     },
     {
       "team_id": "newcastle",
@@ -152,7 +152,7 @@
       "association": "UIL",
       "rank": 14,
       "record": "8-3",
-      "power": 1633.66
+      "power": 1633.63
     },
     {
       "team_id": "aquilla",
@@ -163,7 +163,7 @@
       "association": "UIL",
       "rank": 15,
       "record": "12-1",
-      "power": 1632.56
+      "power": 1632.53
     },
     {
       "team_id": "rankin",
@@ -174,7 +174,7 @@
       "association": "UIL",
       "rank": 16,
       "record": "9-3",
-      "power": 1630.34
+      "power": 1630.32
     },
     {
       "team_id": "oglesby",
@@ -185,7 +185,7 @@
       "association": "UIL",
       "rank": 17,
       "record": "10-2",
-      "power": 1628.82
+      "power": 1628.8
     },
     {
       "team_id": "hermleigh",
@@ -196,7 +196,7 @@
       "association": "UIL",
       "rank": 18,
       "record": "11-2",
-      "power": 1628.46
+      "power": 1628.44
     },
     {
       "team_id": "westbrook",
@@ -207,18 +207,7 @@
       "association": "UIL",
       "rank": 19,
       "record": "4-6",
-      "power": 1622.62
-    },
-    {
-      "team_id": "valley",
-      "name": "Valley",
-      "district": "2-1A DII",
-      "region": "panhandle",
-      "classification": "1A DII",
-      "association": "UIL",
-      "rank": 20,
-      "record": "9-4",
-      "power": 1618.27
+      "power": 1622.52
     },
     {
       "team_id": "cherokee",
@@ -227,9 +216,20 @@
       "region": "west-texas",
       "classification": "1A DII",
       "association": "UIL",
-      "rank": 21,
+      "rank": 20,
       "record": "9-2",
       "power": 1617.31
+    },
+    {
+      "team_id": "valley",
+      "name": "Valley",
+      "district": "2-1A DII",
+      "region": "panhandle",
+      "classification": "1A DII",
+      "association": "UIL",
+      "rank": 21,
+      "record": "9-4",
+      "power": 1617.06
     },
     {
       "team_id": "paducah",
@@ -240,7 +240,7 @@
       "association": "UIL",
       "rank": 22,
       "record": "8-2",
-      "power": 1615.09
+      "power": 1615.0
     },
     {
       "team_id": "knox-city",
@@ -251,7 +251,7 @@
       "association": "UIL",
       "rank": 23,
       "record": "10-2",
-      "power": 1606.27
+      "power": 1606.24
     },
     {
       "team_id": "sands",
@@ -262,7 +262,7 @@
       "association": "UIL",
       "rank": 24,
       "record": "7-3",
-      "power": 1604.29
+      "power": 1604.18
     },
     {
       "team_id": "nazareth",
@@ -273,7 +273,7 @@
       "association": "UIL",
       "rank": 25,
       "record": "8-4",
-      "power": 1603.52
+      "power": 1603.55
     },
     {
       "team_id": "chester",
@@ -284,7 +284,7 @@
       "association": "UIL",
       "rank": 26,
       "record": "7-3",
-      "power": 1603.12
+      "power": 1603.1
     },
     {
       "team_id": "westbury-christian",
@@ -295,7 +295,7 @@
       "association": "TAPPS",
       "rank": 27,
       "record": "0-2",
-      "power": 1600.06
+      "power": 1600.04
     },
     {
       "team_id": "medina",
@@ -306,7 +306,7 @@
       "association": "UIL",
       "rank": 28,
       "record": "8-1",
-      "power": 1597.31
+      "power": 1597.29
     },
     {
       "team_id": "grandfalls-royalty",
@@ -317,7 +317,7 @@
       "association": "UIL",
       "rank": 29,
       "record": "9-3",
-      "power": 1589.23
+      "power": 1589.21
     },
     {
       "team_id": "milford",
@@ -328,7 +328,7 @@
       "association": "UIL",
       "rank": 30,
       "record": "9-3",
-      "power": 1587.51
+      "power": 1587.49
     },
     {
       "team_id": "covenant-classical",
@@ -339,7 +339,7 @@
       "association": "TAPPS",
       "rank": 31,
       "record": "10-0",
-      "power": 1586.81
+      "power": 1586.78
     },
     {
       "team_id": "gustine",
@@ -350,7 +350,7 @@
       "association": "UIL",
       "rank": 32,
       "record": "7-3",
-      "power": 1584.6
+      "power": 1584.58
     },
     {
       "team_id": "mclean",
@@ -361,7 +361,7 @@
       "association": "UIL",
       "rank": 33,
       "record": "6-4",
-      "power": 1583.9
+      "power": 1583.81
     },
     {
       "team_id": "coolidge",
@@ -372,7 +372,7 @@
       "association": "UIL",
       "rank": 34,
       "record": "7-3",
-      "power": 1582.85
+      "power": 1582.82
     },
     {
       "team_id": "oakwood",
@@ -383,7 +383,7 @@
       "association": "UIL",
       "rank": 35,
       "record": "3-8",
-      "power": 1581.78
+      "power": 1581.75
     },
     {
       "team_id": "three-way",
@@ -394,7 +394,7 @@
       "association": "UIL",
       "rank": 36,
       "record": "9-2",
-      "power": 1580.12
+      "power": 1580.23
     },
     {
       "team_id": "rocksprings",
@@ -405,7 +405,7 @@
       "association": "UIL",
       "rank": 37,
       "record": "7-4",
-      "power": 1579.1
+      "power": 1579.08
     },
     {
       "team_id": "valor-prep",
@@ -416,7 +416,7 @@
       "association": "TAPPS",
       "rank": 38,
       "record": "5-3",
-      "power": 1578.2
+      "power": 1578.17
     },
     {
       "team_id": "blackwell",
@@ -427,7 +427,7 @@
       "association": "UIL",
       "rank": 39,
       "record": "10-2",
-      "power": 1572.13
+      "power": 1572.27
     },
     {
       "team_id": "jonesboro",
@@ -438,7 +438,7 @@
       "association": "UIL",
       "rank": 40,
       "record": "4-7",
-      "power": 1571.32
+      "power": 1571.3
     },
     {
       "team_id": "runge",
@@ -449,7 +449,7 @@
       "association": "UIL",
       "rank": 41,
       "record": "9-3",
-      "power": 1569.83
+      "power": 1569.81
     },
     {
       "team_id": "balmorhea",
@@ -460,7 +460,7 @@
       "association": "UIL",
       "rank": 42,
       "record": "7-2",
-      "power": 1568.74
+      "power": 1568.72
     },
     {
       "team_id": "stephenville-faith",
@@ -471,7 +471,7 @@
       "association": "TAIAO",
       "rank": 43,
       "record": "6-5",
-      "power": 1564.45
+      "power": 1564.43
     },
     {
       "team_id": "victory-christian",
@@ -482,7 +482,7 @@
       "association": "TAPPS",
       "rank": 44,
       "record": "7-0",
-      "power": 1564.22
+      "power": 1564.19
     },
     {
       "team_id": "roby",
@@ -493,7 +493,7 @@
       "association": "UIL",
       "rank": 45,
       "record": "4-5",
-      "power": 1564.08
+      "power": 1563.98
     },
     {
       "team_id": "may",
@@ -504,7 +504,7 @@
       "association": "UIL",
       "rank": 46,
       "record": "2-8",
-      "power": 1563.04
+      "power": 1563.01
     },
     {
       "team_id": "abbott",
@@ -515,7 +515,7 @@
       "association": "UIL",
       "rank": 47,
       "record": "7-3",
-      "power": 1562.98
+      "power": 1562.96
     },
     {
       "team_id": "first-baptist-christian",
@@ -526,7 +526,7 @@
       "association": "TAPPS",
       "rank": 48,
       "record": "7-4",
-      "power": 1562.48
+      "power": 1562.46
     },
     {
       "team_id": "emery-weiner",
@@ -537,7 +537,7 @@
       "association": "TAPPS",
       "rank": 49,
       "record": "9-1",
-      "power": 1561.71
+      "power": 1561.68
     },
     {
       "team_id": "fannindel",
@@ -548,7 +548,7 @@
       "association": "UIL",
       "rank": 50,
       "record": "8-3",
-      "power": 1560.47
+      "power": 1560.45
     },
     {
       "team_id": "robert-lee",
@@ -559,7 +559,7 @@
       "association": "UIL",
       "rank": 51,
       "record": "7-3",
-      "power": 1558.59
+      "power": 1558.57
     },
     {
       "team_id": "sidney",
@@ -570,7 +570,7 @@
       "association": "UIL",
       "rank": 52,
       "record": "3-5",
-      "power": 1557.9
+      "power": 1557.89
     },
     {
       "team_id": "vanguard-college-prep",
@@ -581,7 +581,7 @@
       "association": "TAPPS",
       "rank": 53,
       "record": "8-3",
-      "power": 1556.53
+      "power": 1556.51
     },
     {
       "team_id": "faith-academy",
@@ -592,7 +592,7 @@
       "association": "TAPPS",
       "rank": 54,
       "record": "8-5",
-      "power": 1552.76
+      "power": 1552.74
     },
     {
       "team_id": "tyler-heat",
@@ -603,7 +603,7 @@
       "association": "TAIAO",
       "rank": 55,
       "record": "7-2",
-      "power": 1548.66
+      "power": 1548.64
     },
     {
       "team_id": "bluff-dale",
@@ -614,7 +614,7 @@
       "association": "UIL",
       "rank": 56,
       "record": "6-5",
-      "power": 1548.32
+      "power": 1548.3
     },
     {
       "team_id": "iredell",
@@ -625,40 +625,7 @@
       "association": "UIL",
       "rank": 57,
       "record": "7-4",
-      "power": 1547.51
-    },
-    {
-      "team_id": "northside",
-      "name": "Northside",
-      "district": "9-1A DI",
-      "region": "north-central",
-      "classification": "1A DI",
-      "association": "UIL",
-      "rank": 58,
-      "record": "8-2",
-      "power": 1547.09
-    },
-    {
-      "team_id": "thesa",
-      "name": "THESA",
-      "district": "1-TAIAO DI",
-      "region": "taiao",
-      "classification": "TAIAO DI",
-      "association": "TAIAO",
-      "rank": 59,
-      "record": "4-1",
-      "power": 1546.73
-    },
-    {
-      "team_id": "garden-city",
-      "name": "Garden City",
-      "district": "6-1A DI",
-      "region": "west-texas",
-      "classification": "1A DI",
-      "association": "UIL",
-      "rank": 60,
-      "record": "4-6",
-      "power": 1546.32
+      "power": 1547.49
     },
     {
       "team_id": "wellman-union",
@@ -667,9 +634,42 @@
       "region": "panhandle",
       "classification": "1A DII",
       "association": "UIL",
-      "rank": 61,
+      "rank": 58,
       "record": "8-4",
-      "power": 1545.65
+      "power": 1547.09
+    },
+    {
+      "team_id": "northside",
+      "name": "Northside",
+      "district": "9-1A DI",
+      "region": "north-central",
+      "classification": "1A DI",
+      "association": "UIL",
+      "rank": 59,
+      "record": "8-2",
+      "power": 1547.06
+    },
+    {
+      "team_id": "thesa",
+      "name": "THESA",
+      "district": "1-TAIAO DI",
+      "region": "taiao",
+      "classification": "TAIAO DI",
+      "association": "TAIAO",
+      "rank": 60,
+      "record": "4-1",
+      "power": 1546.7
+    },
+    {
+      "team_id": "garden-city",
+      "name": "Garden City",
+      "district": "6-1A DI",
+      "region": "west-texas",
+      "classification": "1A DI",
+      "association": "UIL",
+      "rank": 61,
+      "record": "4-6",
+      "power": 1546.22
     },
     {
       "team_id": "claude",
@@ -680,7 +680,7 @@
       "association": "UIL",
       "rank": 62,
       "record": "5-6",
-      "power": 1545.37
+      "power": 1545.35
     },
     {
       "team_id": "rochelle",
@@ -691,7 +691,7 @@
       "association": "UIL",
       "rank": 63,
       "record": "5-5",
-      "power": 1544.9
+      "power": 1544.88
     },
     {
       "team_id": "blanket",
@@ -702,7 +702,7 @@
       "association": "UIL",
       "rank": 64,
       "record": "3-6",
-      "power": 1544.66
+      "power": 1544.65
     },
     {
       "team_id": "sterling-city",
@@ -713,7 +713,7 @@
       "association": "UIL",
       "rank": 65,
       "record": "3-6",
-      "power": 1544.61
+      "power": 1544.58
     },
     {
       "team_id": "aspermont",
@@ -724,7 +724,7 @@
       "association": "UIL",
       "rank": 66,
       "record": "6-4",
-      "power": 1542.93
+      "power": 1542.91
     },
     {
       "team_id": "westlake-academy",
@@ -735,7 +735,7 @@
       "association": "TCAF",
       "rank": 67,
       "record": "0-4",
-      "power": 1542.73
+      "power": 1542.7
     },
     {
       "team_id": "coram-deo",
@@ -746,7 +746,7 @@
       "association": "TAPPS",
       "rank": 68,
       "record": "4-3",
-      "power": 1542.02
+      "power": 1541.99
     },
     {
       "team_id": "azle-christian",
@@ -757,7 +757,7 @@
       "association": "TAPPS",
       "rank": 69,
       "record": "5-2",
-      "power": 1541.93
+      "power": 1541.91
     },
     {
       "team_id": "whitharral",
@@ -768,7 +768,7 @@
       "association": "UIL",
       "rank": 70,
       "record": "3-7",
-      "power": 1541.75
+      "power": 1541.74
     },
     {
       "team_id": "harrold",
@@ -779,7 +779,7 @@
       "association": "UIL",
       "rank": 71,
       "record": "7-4",
-      "power": 1541.7
+      "power": 1541.68
     },
     {
       "team_id": "texas-wind",
@@ -790,7 +790,7 @@
       "association": "TAIAO",
       "rank": 72,
       "record": "4-0",
-      "power": 1540.66
+      "power": 1540.63
     },
     {
       "team_id": "covenant-christian",
@@ -801,7 +801,7 @@
       "association": "TAPPS",
       "rank": 73,
       "record": "3-4",
-      "power": 1536.96
+      "power": 1536.94
     },
     {
       "team_id": "bracken-christian",
@@ -812,7 +812,7 @@
       "association": "TAPPS",
       "rank": 74,
       "record": "8-2",
-      "power": 1535.74
+      "power": 1535.71
     },
     {
       "team_id": "davinci",
@@ -823,7 +823,7 @@
       "association": "TCAL",
       "rank": 75,
       "record": "9-4",
-      "power": 1533.75
+      "power": 1533.72
     },
     {
       "team_id": "meadow",
@@ -833,8 +833,8 @@
       "classification": "1A DII",
       "association": "UIL",
       "rank": 76,
-      "record": "7-5",
-      "power": 1532.67
+      "record": "6-5",
+      "power": 1532.54
     },
     {
       "team_id": "happy",
@@ -845,7 +845,7 @@
       "association": "UIL",
       "rank": 77,
       "record": "7-4",
-      "power": 1532.46
+      "power": 1532.43
     },
     {
       "team_id": "nazarene-christian",
@@ -856,7 +856,7 @@
       "association": "TAPPS",
       "rank": 78,
       "record": "3-1",
-      "power": 1531.74
+      "power": 1531.72
     },
     {
       "team_id": "lucas-christian",
@@ -867,7 +867,7 @@
       "association": "TAPPS",
       "rank": 79,
       "record": "1-2",
-      "power": 1530.41
+      "power": 1530.39
     },
     {
       "team_id": "boys-ranch",
@@ -878,7 +878,7 @@
       "association": "UIL",
       "rank": 80,
       "record": "9-1",
-      "power": 1529.19
+      "power": 1529.35
     },
     {
       "team_id": "austin-royals",
@@ -889,18 +889,7 @@
       "association": "TAIAO",
       "rank": 81,
       "record": "2-0",
-      "power": 1528.94
-    },
-    {
-      "team_id": "alpha-omega",
-      "name": "Alpha Omega",
-      "district": "4-TAPPS DII",
-      "region": "tapps",
-      "classification": "TAPPS DII",
-      "association": "TAPPS",
-      "rank": 82,
-      "record": "5-2",
-      "power": 1528.07
+      "power": 1528.92
     },
     {
       "team_id": "grady",
@@ -909,9 +898,20 @@
       "region": "west-texas",
       "classification": "1A DI",
       "association": "UIL",
-      "rank": 83,
+      "rank": 82,
       "record": "7-2",
-      "power": 1527.94
+      "power": 1528.05
+    },
+    {
+      "team_id": "alpha-omega",
+      "name": "Alpha Omega",
+      "district": "4-TAPPS DII",
+      "region": "tapps",
+      "classification": "TAPPS DII",
+      "association": "TAPPS",
+      "rank": 83,
+      "record": "5-2",
+      "power": 1528.04
     },
     {
       "team_id": "ira",
@@ -922,7 +922,7 @@
       "association": "UIL",
       "rank": 84,
       "record": "1-9",
-      "power": 1525.29
+      "power": 1524.52
     },
     {
       "team_id": "apple-springs",
@@ -933,7 +933,7 @@
       "association": "UIL",
       "rank": 85,
       "record": "6-3",
-      "power": 1523.71
+      "power": 1523.68
     },
     {
       "team_id": "bvchea",
@@ -944,18 +944,7 @@
       "association": "TAIAO",
       "rank": 86,
       "record": "1-2",
-      "power": 1519.82
-    },
-    {
-      "team_id": "plainview-classical",
-      "name": "Plainview Classical",
-      "district": "1-TAIAO DII",
-      "region": "taiao",
-      "classification": "TAIAO DII",
-      "association": "TAIAO",
-      "rank": 87,
-      "record": "0-1",
-      "power": 1519.67
+      "power": 1519.8
     },
     {
       "team_id": "bryson",
@@ -964,9 +953,9 @@
       "region": "north-central",
       "classification": "1A DI",
       "association": "UIL",
-      "rank": 88,
+      "rank": 87,
       "record": "4-6",
-      "power": 1519.0
+      "power": 1518.97
     },
     {
       "team_id": "victoria-gators",
@@ -975,20 +964,9 @@
       "region": "taiao",
       "classification": "TAIAO DII",
       "association": "TAIAO",
-      "rank": 89,
+      "rank": 88,
       "record": "6-2",
-      "power": 1518.97
-    },
-    {
-      "team_id": "hart",
-      "name": "Hart",
-      "district": "3-1A DII",
-      "region": "panhandle",
-      "classification": "1A DII",
-      "association": "UIL",
-      "rank": 90,
-      "record": "8-2",
-      "power": 1518.83
+      "power": 1518.94
     },
     {
       "team_id": "lometa",
@@ -997,9 +975,20 @@
       "region": "central-east-south",
       "classification": "1A DI",
       "association": "UIL",
-      "rank": 91,
+      "rank": 89,
       "record": "4-5",
-      "power": 1518.77
+      "power": 1518.74
+    },
+    {
+      "team_id": "plainview-classical",
+      "name": "Plainview Classical",
+      "district": "1-TAIAO DII",
+      "region": "taiao",
+      "classification": "TAIAO DII",
+      "association": "TAIAO",
+      "rank": 90,
+      "record": "0-1",
+      "power": 1518.34
     },
     {
       "team_id": "hill-country-christian",
@@ -1008,31 +997,9 @@
       "region": "tapps",
       "classification": "TAPPS DIII",
       "association": "TAPPS",
-      "rank": 92,
+      "rank": 91,
       "record": "8-2",
-      "power": 1518.28
-    },
-    {
-      "team_id": "trinidad",
-      "name": "Trinidad",
-      "district": "14-1A DII",
-      "region": "central-east-south",
-      "classification": "1A DII",
-      "association": "UIL",
-      "rank": 93,
-      "record": "6-4",
-      "power": 1516.78
-    },
-    {
-      "team_id": "garland-christian",
-      "name": "Garland Christian",
-      "district": "2-TAPPS DII",
-      "region": "tapps",
-      "classification": "TAPPS DII",
-      "association": "TAPPS",
-      "rank": 94,
-      "record": "0-3",
-      "power": 1516.62
+      "power": 1518.26
     },
     {
       "team_id": "christ-the-king",
@@ -1041,9 +1008,42 @@
       "region": "tapps",
       "classification": "TAPPS DIII",
       "association": "TAPPS",
-      "rank": 95,
+      "rank": 92,
       "record": "6-1",
-      "power": 1516.52
+      "power": 1517.3
+    },
+    {
+      "team_id": "hart",
+      "name": "Hart",
+      "district": "3-1A DII",
+      "region": "panhandle",
+      "classification": "1A DII",
+      "association": "UIL",
+      "rank": 93,
+      "record": "8-2",
+      "power": 1516.99
+    },
+    {
+      "team_id": "trinidad",
+      "name": "Trinidad",
+      "district": "14-1A DII",
+      "region": "central-east-south",
+      "classification": "1A DII",
+      "association": "UIL",
+      "rank": 94,
+      "record": "6-4",
+      "power": 1516.76
+    },
+    {
+      "team_id": "garland-christian",
+      "name": "Garland Christian",
+      "district": "2-TAPPS DII",
+      "region": "tapps",
+      "classification": "TAPPS DII",
+      "association": "TAPPS",
+      "rank": 95,
+      "record": "0-3",
+      "power": 1516.59
     },
     {
       "team_id": "booker",
@@ -1054,7 +1054,7 @@
       "association": "UIL",
       "rank": 96,
       "record": "5-5",
-      "power": 1516.04
+      "power": 1516.01
     },
     {
       "team_id": "guthrie",
@@ -1065,7 +1065,7 @@
       "association": "UIL",
       "rank": 97,
       "record": "2-8",
-      "power": 1514.77
+      "power": 1514.68
     },
     {
       "team_id": "abilene-christian",
@@ -1076,7 +1076,7 @@
       "association": "TAPPS",
       "rank": 98,
       "record": "6-4",
-      "power": 1514.62
+      "power": 1514.51
     },
     {
       "team_id": "founders-christian",
@@ -1087,7 +1087,7 @@
       "association": "TAPPS",
       "rank": 99,
       "record": "1-2",
-      "power": 1514.06
+      "power": 1514.03
     },
     {
       "team_id": "lubbock-titans",
@@ -1098,7 +1098,7 @@
       "association": "TAIAO",
       "rank": 100,
       "record": "4-5",
-      "power": 1512.98
+      "power": 1512.96
     },
     {
       "team_id": "lone-star-southeast",
@@ -1109,7 +1109,7 @@
       "association": "TAPPS",
       "rank": 101,
       "record": "0-1",
-      "power": 1512.26
+      "power": 1512.23
     },
     {
       "team_id": "ignite-community",
@@ -1120,18 +1120,7 @@
       "association": "TAIAO",
       "rank": 102,
       "record": "0-2",
-      "power": 1512.24
-    },
-    {
-      "team_id": "kingdom-prep",
-      "name": "Kingdom Prep",
-      "district": "1-TAPPS DIII",
-      "region": "tapps",
-      "classification": "TAPPS DIII",
-      "association": "TAPPS",
-      "rank": 103,
-      "record": "2-3",
-      "power": 1510.3
+      "power": 1512.21
     },
     {
       "team_id": "springlake-earth",
@@ -1140,9 +1129,20 @@
       "region": "panhandle",
       "classification": "1A DI",
       "association": "UIL",
-      "rank": 104,
+      "rank": 103,
       "record": "2-8",
-      "power": 1510.06
+      "power": 1510.33
+    },
+    {
+      "team_id": "kingdom-prep",
+      "name": "Kingdom Prep",
+      "district": "1-TAPPS DIII",
+      "region": "tapps",
+      "classification": "TAPPS DIII",
+      "association": "TAPPS",
+      "rank": 104,
+      "record": "2-3",
+      "power": 1510.27
     },
     {
       "team_id": "town-east-christian",
@@ -1153,7 +1153,7 @@
       "association": "TAIAO",
       "rank": 105,
       "record": "6-3-1",
-      "power": 1509.22
+      "power": 1509.19
     },
     {
       "team_id": "greenville-homeschool",
@@ -1164,7 +1164,7 @@
       "association": "TAIAO",
       "rank": 106,
       "record": "0-3",
-      "power": 1507.9
+      "power": 1507.87
     },
     {
       "team_id": "logos-prep",
@@ -1175,7 +1175,7 @@
       "association": "TAPPS",
       "rank": 107,
       "record": "1-3",
-      "power": 1507.12
+      "power": 1507.09
     },
     {
       "team_id": "calvary-baptist-academy",
@@ -1186,7 +1186,7 @@
       "association": "TAIAO",
       "rank": 108,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "castle-hills",
@@ -1197,7 +1197,7 @@
       "association": "TAPPS",
       "rank": 109,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "chant-homeschool",
@@ -1208,7 +1208,7 @@
       "association": "TAIAO",
       "rank": 110,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "compass-rose",
@@ -1219,7 +1219,7 @@
       "association": "TAIAO",
       "rank": 111,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "cotton-center",
@@ -1230,7 +1230,7 @@
       "association": "UIL",
       "rank": 112,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "covenant-prep",
@@ -1241,7 +1241,7 @@
       "association": "TAPPS",
       "rank": 113,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "denton-calvary",
@@ -1252,7 +1252,7 @@
       "association": "TAPPS",
       "rank": 114,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "eths",
@@ -1263,7 +1263,7 @@
       "association": "TAIAO",
       "rank": 115,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "fairhill",
@@ -1274,7 +1274,7 @@
       "association": "TAPPS",
       "rank": 116,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "faith-bellville",
@@ -1285,7 +1285,7 @@
       "association": "TAPPS",
       "rank": 117,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "fellowship-academy",
@@ -1296,7 +1296,7 @@
       "association": "TAPPS",
       "rank": 118,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "fort-bend-homeschool",
@@ -1307,7 +1307,7 @@
       "association": "TAIAO",
       "rank": 119,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "founders-classical-conroe",
@@ -1318,7 +1318,7 @@
       "association": "TAIAO",
       "rank": 120,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "founders-classical-leander",
@@ -1329,7 +1329,7 @@
       "association": "TAIAO",
       "rank": 121,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "fredericksburg-heritage",
@@ -1340,7 +1340,7 @@
       "association": "TAPPS",
       "rank": 122,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "georgetown-grace",
@@ -1351,7 +1351,7 @@
       "association": "TAIAO",
       "rank": 123,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "gloria-deo",
@@ -1362,7 +1362,7 @@
       "association": "TAIAO",
       "rank": 124,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "grace-christian-houston",
@@ -1373,7 +1373,7 @@
       "association": "TAPPS",
       "rank": 125,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "grace-christian-perrin",
@@ -1384,7 +1384,7 @@
       "association": "TCAF",
       "rank": 126,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "grace-classical-granbury",
@@ -1395,7 +1395,7 @@
       "association": "TAIAO",
       "rank": 127,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "harvest-christian-keller",
@@ -1406,7 +1406,7 @@
       "association": "TAPPS",
       "rank": 128,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "harvest-christian-lantana",
@@ -1417,7 +1417,7 @@
       "association": "TCAF",
       "rank": 129,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "hedley",
@@ -1428,7 +1428,7 @@
       "association": "UIL",
       "rank": 130,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "holy-trinity-temple",
@@ -1439,7 +1439,7 @@
       "association": "TAPPS",
       "rank": 131,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "jcsa",
@@ -1450,7 +1450,7 @@
       "association": "TAIAO",
       "rank": 132,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "jubilee-lake-view",
@@ -1461,7 +1461,7 @@
       "association": "TAIAO",
       "rank": 133,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "jubilee-san-antonio",
@@ -1472,7 +1472,7 @@
       "association": "TAIAO",
       "rank": 134,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "legacy-christian-beaumont",
@@ -1483,7 +1483,7 @@
       "association": "TAPPS",
       "rank": 135,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "living-rock-academy",
@@ -1494,7 +1494,7 @@
       "association": "TAPPS",
       "rank": 136,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "northside-lions",
@@ -1505,7 +1505,7 @@
       "association": "TAIAO",
       "rank": 137,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "pinnacle-christian",
@@ -1516,7 +1516,7 @@
       "association": "IND",
       "rank": 138,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "prestonwood-north",
@@ -1527,7 +1527,7 @@
       "association": "TAPPS",
       "rank": 139,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "priddy",
@@ -1538,7 +1538,7 @@
       "association": "UIL",
       "rank": 140,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "rockwall-heritage",
@@ -1549,7 +1549,7 @@
       "association": "TAPPS",
       "rank": 141,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "sa-homeschool",
@@ -1560,7 +1560,7 @@
       "association": "TAIAO",
       "rank": 142,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "san-perlita",
@@ -1571,7 +1571,7 @@
       "association": "UIL",
       "rank": 143,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "second-baptist-north",
@@ -1582,7 +1582,7 @@
       "association": "TAPPS",
       "rank": 144,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "second-baptist-um",
@@ -1593,7 +1593,7 @@
       "association": "TAPPS",
       "rank": 145,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "texas-leadership-midland",
@@ -1604,7 +1604,7 @@
       "association": "TAIAO",
       "rank": 146,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "texoma-christian",
@@ -1615,7 +1615,7 @@
       "association": "TAPPS",
       "rank": 147,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "the-highlands",
@@ -1626,7 +1626,7 @@
       "association": "TAPPS",
       "rank": 148,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "tribe-warriors",
@@ -1637,7 +1637,7 @@
       "association": "TAIAO",
       "rank": 149,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "trinity-midland",
@@ -1648,7 +1648,7 @@
       "association": "TAPPS",
       "rank": 150,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "ume-prep",
@@ -1659,7 +1659,7 @@
       "association": "TAIAO",
       "rank": 151,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "veritas-academy",
@@ -1670,7 +1670,7 @@
       "association": "TAPPS",
       "rank": 152,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "wichita-christian",
@@ -1681,7 +1681,7 @@
       "association": "TAPPS",
       "rank": 153,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "wilco",
@@ -1692,7 +1692,7 @@
       "association": "TAIAO",
       "rank": 154,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "wilson",
@@ -1703,7 +1703,7 @@
       "association": "UIL",
       "rank": 155,
       "record": "0-0",
-      "power": 1506.24
+      "power": 1506.22
     },
     {
       "team_id": "lone-star-north",
@@ -1714,7 +1714,7 @@
       "association": "TAPPS",
       "rank": 156,
       "record": "7-1",
-      "power": 1506.01
+      "power": 1505.99
     },
     {
       "team_id": "brazosport-christian",
@@ -1725,7 +1725,7 @@
       "association": "TAPPS",
       "rank": 157,
       "record": "1-4",
-      "power": 1504.32
+      "power": 1504.3
     },
     {
       "team_id": "faustina",
@@ -1736,7 +1736,7 @@
       "association": "TCAF",
       "rank": 158,
       "record": "4-0",
-      "power": 1504.29
+      "power": 1504.26
     },
     {
       "team_id": "new-braunfels-spartans",
@@ -1747,7 +1747,7 @@
       "association": "TAIAO",
       "rank": 159,
       "record": "2-4",
-      "power": 1501.95
+      "power": 1501.92
     },
     {
       "team_id": "el-paso-leadership",
@@ -1758,7 +1758,7 @@
       "association": "TAIAO",
       "rank": 160,
       "record": "4-4",
-      "power": 1501.92
+      "power": 1501.9
     },
     {
       "team_id": "greenville-christian",
@@ -1769,7 +1769,7 @@
       "association": "TAPPS",
       "rank": 161,
       "record": "4-3",
-      "power": 1500.19
+      "power": 1500.16
     },
     {
       "team_id": "new-braunfels-thunder",
@@ -1780,7 +1780,7 @@
       "association": "TAIAO",
       "rank": 162,
       "record": "1-2",
-      "power": 1499.74
+      "power": 1499.72
     },
     {
       "team_id": "san-marcos-academy",
@@ -1791,7 +1791,7 @@
       "association": "TAPPS",
       "rank": 163,
       "record": "8-3",
-      "power": 1499.55
+      "power": 1499.53
     },
     {
       "team_id": "divine-savior",
@@ -1802,18 +1802,7 @@
       "association": "TAPPS",
       "rank": 164,
       "record": "1-2",
-      "power": 1498.35
-    },
-    {
-      "team_id": "chillicothe",
-      "name": "Chillicothe",
-      "district": "2-1A DII",
-      "region": "panhandle",
-      "classification": "1A DII",
-      "association": "UIL",
-      "rank": 165,
-      "record": "3-7",
-      "power": 1496.79
+      "power": 1498.33
     },
     {
       "team_id": "veribest",
@@ -1822,9 +1811,20 @@
       "region": "west-texas",
       "classification": "1A DI",
       "association": "UIL",
-      "rank": 166,
+      "rank": 165,
       "record": "5-4",
-      "power": 1496.76
+      "power": 1496.74
+    },
+    {
+      "team_id": "chillicothe",
+      "name": "Chillicothe",
+      "district": "2-1A DII",
+      "region": "panhandle",
+      "classification": "1A DII",
+      "association": "UIL",
+      "rank": 166,
+      "record": "3-7",
+      "power": 1496.69
     },
     {
       "team_id": "jubilee-brownsville",
@@ -1835,7 +1835,7 @@
       "association": "TAIAO",
       "rank": 167,
       "record": "3-3",
-      "power": 1496.17
+      "power": 1496.15
     },
     {
       "team_id": "rising-star",
@@ -1846,7 +1846,7 @@
       "association": "UIL",
       "rank": 168,
       "record": "4-6",
-      "power": 1495.26
+      "power": 1495.25
     },
     {
       "team_id": "lutheran-san-antonio",
@@ -1857,7 +1857,7 @@
       "association": "TAPPS",
       "rank": 169,
       "record": "0-4",
-      "power": 1495.04
+      "power": 1495.01
     },
     {
       "team_id": "cornerstone",
@@ -1868,7 +1868,7 @@
       "association": "TAPPS",
       "rank": 170,
       "record": "5-2",
-      "power": 1493.76
+      "power": 1493.73
     },
     {
       "team_id": "wise-county-homeschool",
@@ -1879,7 +1879,7 @@
       "association": "TAIAO",
       "rank": 171,
       "record": "1-1",
-      "power": 1493.3
+      "power": 1493.28
     },
     {
       "team_id": "wylie-prep",
@@ -1890,7 +1890,7 @@
       "association": "TAPPS",
       "rank": 172,
       "record": "2-1",
-      "power": 1492.32
+      "power": 1492.29
     },
     {
       "team_id": "crowell",
@@ -1901,7 +1901,7 @@
       "association": "UIL",
       "rank": 173,
       "record": "4-5",
-      "power": 1491.53
+      "power": 1491.49
     },
     {
       "team_id": "avalon",
@@ -1912,29 +1912,7 @@
       "association": "UIL",
       "rank": 174,
       "record": "0-9",
-      "power": 1490.89
-    },
-    {
-      "team_id": "nyos",
-      "name": "NYOS",
-      "district": "2-TAIAO DII",
-      "region": "taiao",
-      "classification": "TAIAO DII",
-      "association": "TAIAO",
-      "rank": 175,
-      "record": "1-1",
-      "power": 1490.72
-    },
-    {
-      "team_id": "poetry-community",
-      "name": "Poetry Community",
-      "district": "3-TAPPS DIII",
-      "region": "tapps",
-      "classification": "TAPPS DIII",
-      "association": "TAPPS",
-      "rank": 176,
-      "record": "0-5",
-      "power": 1490.69
+      "power": 1490.86
     },
     {
       "team_id": "highland",
@@ -1943,9 +1921,31 @@
       "region": "west-texas",
       "classification": "1A DI",
       "association": "UIL",
-      "rank": 177,
+      "rank": 175,
       "record": "10-5",
-      "power": 1490.59
+      "power": 1490.71
+    },
+    {
+      "team_id": "nyos",
+      "name": "NYOS",
+      "district": "2-TAIAO DII",
+      "region": "taiao",
+      "classification": "TAIAO DII",
+      "association": "TAIAO",
+      "rank": 176,
+      "record": "1-1",
+      "power": 1490.69
+    },
+    {
+      "team_id": "poetry-community",
+      "name": "Poetry Community",
+      "district": "3-TAPPS DIII",
+      "region": "tapps",
+      "classification": "TAPPS DIII",
+      "association": "TAPPS",
+      "rank": 177,
+      "record": "0-5",
+      "power": 1490.67
     },
     {
       "team_id": "allen-academy",
@@ -1956,7 +1956,7 @@
       "association": "TAPPS",
       "rank": 178,
       "record": "5-5",
-      "power": 1490.36
+      "power": 1490.33
     },
     {
       "team_id": "calvert",
@@ -1967,7 +1967,7 @@
       "association": "UIL",
       "rank": 179,
       "record": "1-10",
-      "power": 1489.48
+      "power": 1489.46
     },
     {
       "team_id": "st-joseph-bryan",
@@ -1978,7 +1978,7 @@
       "association": "TAPPS",
       "rank": 180,
       "record": "0-5",
-      "power": 1489.34
+      "power": 1489.32
     },
     {
       "team_id": "round-rock-christian",
@@ -1989,7 +1989,7 @@
       "association": "TAPPS",
       "rank": 181,
       "record": "2-2",
-      "power": 1488.53
+      "power": 1488.5
     },
     {
       "team_id": "odonnell",
@@ -2000,7 +2000,7 @@
       "association": "UIL",
       "rank": 182,
       "record": "3-7",
-      "power": 1488.06
+      "power": 1487.98
     },
     {
       "team_id": "irion-county",
@@ -2011,7 +2011,7 @@
       "association": "UIL",
       "rank": 183,
       "record": "4-5",
-      "power": 1487.48
+      "power": 1487.47
     },
     {
       "team_id": "texas-school-for-the-deaf",
@@ -2022,7 +2022,7 @@
       "association": "TAPPS",
       "rank": 184,
       "record": "4-3",
-      "power": 1486.79
+      "power": 1486.77
     },
     {
       "team_id": "newman-international",
@@ -2033,18 +2033,7 @@
       "association": "TAIAO",
       "rank": 185,
       "record": "0-3",
-      "power": 1486.53
-    },
-    {
-      "team_id": "lefors",
-      "name": "Lefors",
-      "district": "1-1A DII",
-      "region": "panhandle",
-      "classification": "1A DII",
-      "association": "UIL",
-      "rank": 186,
-      "record": "4-5",
-      "power": 1485.85
+      "power": 1486.5
     },
     {
       "team_id": "gold-burg",
@@ -2053,9 +2042,20 @@
       "region": "north-central",
       "classification": "1A DII",
       "association": "UIL",
-      "rank": 187,
+      "rank": 186,
       "record": "3-7",
-      "power": 1485.75
+      "power": 1485.73
+    },
+    {
+      "team_id": "lefors",
+      "name": "Lefors",
+      "district": "1-1A DII",
+      "region": "panhandle",
+      "classification": "1A DII",
+      "association": "UIL",
+      "rank": 187,
+      "record": "4-5",
+      "power": 1485.66
     },
     {
       "team_id": "grayson-christian",
@@ -2066,7 +2066,7 @@
       "association": "TAIAO",
       "rank": 188,
       "record": "5-3",
-      "power": 1484.8
+      "power": 1484.78
     },
     {
       "team_id": "christian-heritage-longview",
@@ -2077,7 +2077,7 @@
       "association": "TAPPS",
       "rank": 189,
       "record": "2-2",
-      "power": 1484.58
+      "power": 1484.55
     },
     {
       "team_id": "annapolis-christian",
@@ -2088,7 +2088,7 @@
       "association": "TAPPS",
       "rank": 190,
       "record": "4-2",
-      "power": 1483.72
+      "power": 1483.69
     },
     {
       "team_id": "west-texas-tornadoes",
@@ -2099,7 +2099,7 @@
       "association": "TAIAO",
       "rank": 191,
       "record": "3-6",
-      "power": 1483.47
+      "power": 1483.6
     },
     {
       "team_id": "westhoff",
@@ -2110,7 +2110,7 @@
       "association": "IND",
       "rank": 192,
       "record": "0-3",
-      "power": 1483.05
+      "power": 1483.02
     },
     {
       "team_id": "victoria-cobras",
@@ -2121,7 +2121,7 @@
       "association": "TAIAO",
       "rank": 193,
       "record": "0-5-1",
-      "power": 1482.65
+      "power": 1482.62
     },
     {
       "team_id": "perrin-whitt",
@@ -2132,7 +2132,7 @@
       "association": "UIL",
       "rank": 194,
       "record": "3-5",
-      "power": 1482.62
+      "power": 1482.6
     },
     {
       "team_id": "brazos-valley-lions",
@@ -2143,7 +2143,7 @@
       "association": "TAIAO",
       "rank": 195,
       "record": "5-4",
-      "power": 1482.61
+      "power": 1482.58
     },
     {
       "team_id": "arlington-heights-christian",
@@ -2154,7 +2154,7 @@
       "association": "TAIAO",
       "rank": 196,
       "record": "5-5",
-      "power": 1481.68
+      "power": 1481.66
     },
     {
       "team_id": "hill-country-knights",
@@ -2165,7 +2165,7 @@
       "association": "TAIAO",
       "rank": 197,
       "record": "2-2",
-      "power": 1481.6
+      "power": 1481.57
     },
     {
       "team_id": "eden",
@@ -2176,7 +2176,7 @@
       "association": "UIL",
       "rank": 198,
       "record": "1-5",
-      "power": 1478.83
+      "power": 1478.81
     },
     {
       "team_id": "methodist-childrens-home",
@@ -2187,7 +2187,7 @@
       "association": "TCAF",
       "rank": 199,
       "record": "2-6",
-      "power": 1478.7
+      "power": 1478.67
     },
     {
       "team_id": "weatherford-christian",
@@ -2198,7 +2198,7 @@
       "association": "TAPPS",
       "rank": 200,
       "record": "2-5",
-      "power": 1478.63
+      "power": 1478.61
     },
     {
       "team_id": "our-lady-of-the-hills",
@@ -2209,7 +2209,7 @@
       "association": "TAPPS",
       "rank": 201,
       "record": "0-5",
-      "power": 1478.24
+      "power": 1478.23
     },
     {
       "team_id": "north-star",
@@ -2220,7 +2220,7 @@
       "association": "IND",
       "rank": 202,
       "record": "0-2",
-      "power": 1477.46
+      "power": 1477.43
     },
     {
       "team_id": "kopperl",
@@ -2231,7 +2231,7 @@
       "association": "UIL",
       "rank": 203,
       "record": "4-6",
-      "power": 1476.68
+      "power": 1476.66
     },
     {
       "team_id": "leakey",
@@ -2242,7 +2242,7 @@
       "association": "UIL",
       "rank": 204,
       "record": "0-0",
-      "power": 1476.47
+      "power": 1476.45
     },
     {
       "team_id": "summit-christian",
@@ -2253,7 +2253,7 @@
       "association": "TAPPS",
       "rank": 205,
       "record": "1-3",
-      "power": 1475.49
+      "power": 1475.46
     },
     {
       "team_id": "holy-cross-midland",
@@ -2264,7 +2264,7 @@
       "association": "TAPPS",
       "rank": 206,
       "record": "0-4",
-      "power": 1475.1
+      "power": 1475.08
     },
     {
       "team_id": "cranfills-gap",
@@ -2275,7 +2275,7 @@
       "association": "UIL",
       "rank": 207,
       "record": "4-6",
-      "power": 1474.7
+      "power": 1474.68
     },
     {
       "team_id": "valor-north-austin",
@@ -2286,7 +2286,7 @@
       "association": "TAIAO",
       "rank": 208,
       "record": "3-3",
-      "power": 1474.65
+      "power": 1474.62
     },
     {
       "team_id": "buena-vista",
@@ -2297,18 +2297,7 @@
       "association": "UIL",
       "rank": 209,
       "record": "4-6",
-      "power": 1474.22
-    },
-    {
-      "team_id": "amherst",
-      "name": "Amherst",
-      "district": "3-1A DII",
-      "region": "panhandle",
-      "classification": "1A DII",
-      "association": "UIL",
-      "rank": 210,
-      "record": "0-7",
-      "power": 1473.8
+      "power": 1474.2
     },
     {
       "team_id": "concordia",
@@ -2317,9 +2306,20 @@
       "region": "tapps",
       "classification": "TAPPS DII",
       "association": "TAPPS",
-      "rank": 211,
+      "rank": 210,
       "record": "1-3",
-      "power": 1473.29
+      "power": 1473.27
+    },
+    {
+      "team_id": "amherst",
+      "name": "Amherst",
+      "district": "3-1A DII",
+      "region": "panhandle",
+      "classification": "1A DII",
+      "association": "UIL",
+      "rank": 211,
+      "record": "0-7",
+      "power": 1473.02
     },
     {
       "team_id": "ovilla-christian",
@@ -2330,7 +2330,7 @@
       "association": "TAPPS",
       "rank": 212,
       "record": "2-7",
-      "power": 1472.29
+      "power": 1472.27
     },
     {
       "team_id": "st-augustine",
@@ -2341,7 +2341,7 @@
       "association": "TAPPS",
       "rank": 213,
       "record": "2-5",
-      "power": 1471.56
+      "power": 1471.53
     },
     {
       "team_id": "providence-academy",
@@ -2352,7 +2352,7 @@
       "association": "TAPPS",
       "rank": 214,
       "record": "1-2-1",
-      "power": 1471.44
+      "power": 1471.41
     },
     {
       "team_id": "temple-christian",
@@ -2363,7 +2363,7 @@
       "association": "TAPPS",
       "rank": 215,
       "record": "1-6",
-      "power": 1470.4
+      "power": 1470.37
     },
     {
       "team_id": "lakehill-prep",
@@ -2374,7 +2374,7 @@
       "association": "TAPPS",
       "rank": 216,
       "record": "2-1",
-      "power": 1470.1
+      "power": 1470.07
     },
     {
       "team_id": "valor-south-austin",
@@ -2385,7 +2385,7 @@
       "association": "TAIAO",
       "rank": 217,
       "record": "2-5",
-      "power": 1469.64
+      "power": 1469.61
     },
     {
       "team_id": "centex-homeschool",
@@ -2396,7 +2396,7 @@
       "association": "TAIAO",
       "rank": 218,
       "record": "2-6",
-      "power": 1469.62
+      "power": 1469.59
     },
     {
       "team_id": "benjamin",
@@ -2407,7 +2407,7 @@
       "association": "UIL",
       "rank": 219,
       "record": "5-5",
-      "power": 1468.11
+      "power": 1468.09
     },
     {
       "team_id": "woodson",
@@ -2418,7 +2418,7 @@
       "association": "UIL",
       "rank": 220,
       "record": "7-4",
-      "power": 1468.04
+      "power": 1468.01
     },
     {
       "team_id": "penelope",
@@ -2429,7 +2429,7 @@
       "association": "UIL",
       "rank": 221,
       "record": "4-6",
-      "power": 1468.03
+      "power": 1468.0
     },
     {
       "team_id": "dallas-academy",
@@ -2440,7 +2440,7 @@
       "association": "TCAF",
       "rank": 222,
       "record": "2-6",
-      "power": 1467.76
+      "power": 1467.74
     },
     {
       "team_id": "san-jacinto-christian",
@@ -2451,7 +2451,7 @@
       "association": "TAPPS",
       "rank": 223,
       "record": "0-2",
-      "power": 1467.71
+      "power": 1467.7
     },
     {
       "team_id": "knippa",
@@ -2462,7 +2462,7 @@
       "association": "UIL",
       "rank": 224,
       "record": "5-5",
-      "power": 1467.63
+      "power": 1467.61
     },
     {
       "team_id": "austin-classical",
@@ -2473,7 +2473,7 @@
       "association": "TAPPS",
       "rank": 225,
       "record": "4-3",
-      "power": 1467.04
+      "power": 1467.01
     },
     {
       "team_id": "morgan",
@@ -2484,7 +2484,7 @@
       "association": "UIL",
       "rank": 226,
       "record": "6-3",
-      "power": 1466.08
+      "power": 1466.06
     },
     {
       "team_id": "white-deer",
@@ -2495,7 +2495,7 @@
       "association": "UIL",
       "rank": 227,
       "record": "8-2",
-      "power": 1464.74
+      "power": 1464.78
     },
     {
       "team_id": "coastal-christian",
@@ -2506,7 +2506,7 @@
       "association": "TAIAO",
       "rank": 228,
       "record": "0-5",
-      "power": 1464.24
+      "power": 1464.21
     },
     {
       "team_id": "miami",
@@ -2517,18 +2517,7 @@
       "association": "UIL",
       "rank": 229,
       "record": "0-7",
-      "power": 1462.87
-    },
-    {
-      "team_id": "immanuel-christian",
-      "name": "Immanuel Christian",
-      "district": "TAPPS Freelance",
-      "region": "tapps",
-      "classification": "TAPPS Freelance",
-      "association": "TAPPS",
-      "rank": 230,
-      "record": "0-4",
-      "power": 1460.97
+      "power": 1462.84
     },
     {
       "team_id": "kress",
@@ -2537,9 +2526,20 @@
       "region": "panhandle",
       "classification": "1A DI",
       "association": "UIL",
-      "rank": 231,
+      "rank": 230,
       "record": "3-8",
-      "power": 1460.64
+      "power": 1461.62
+    },
+    {
+      "team_id": "immanuel-christian",
+      "name": "Immanuel Christian",
+      "district": "TAPPS Freelance",
+      "region": "tapps",
+      "classification": "TAPPS Freelance",
+      "association": "TAPPS",
+      "rank": 231,
+      "record": "0-4",
+      "power": 1460.95
     },
     {
       "team_id": "big-springs-charter",
@@ -2550,7 +2550,7 @@
       "association": "TAIAO",
       "rank": 232,
       "record": "2-7",
-      "power": 1460.58
+      "power": 1460.56
     },
     {
       "team_id": "second-baptist-cypress",
@@ -2561,7 +2561,7 @@
       "association": "TAPPS",
       "rank": 233,
       "record": "1-0",
-      "power": 1460.36
+      "power": 1460.33
     },
     {
       "team_id": "waco-christian",
@@ -2572,7 +2572,7 @@
       "association": "TAIAO",
       "rank": 234,
       "record": "2-3",
-      "power": 1460.26
+      "power": 1460.24
     },
     {
       "team_id": "community-christian-mineral-wells",
@@ -2583,7 +2583,7 @@
       "association": "TAIAO",
       "rank": 235,
       "record": "0-1",
-      "power": 1459.85
+      "power": 1459.82
     },
     {
       "team_id": "trinity-school-of-texas",
@@ -2594,7 +2594,7 @@
       "association": "TAPPS",
       "rank": 236,
       "record": "4-11-1",
-      "power": 1459.03
+      "power": 1459.01
     },
     {
       "team_id": "rotan",
@@ -2605,7 +2605,7 @@
       "association": "UIL",
       "rank": 237,
       "record": "3-7",
-      "power": 1458.53
+      "power": 1458.56
     },
     {
       "team_id": "texas-empowerment",
@@ -2616,7 +2616,7 @@
       "association": "TAIAO",
       "rank": 238,
       "record": "0-2",
-      "power": 1458.45
+      "power": 1458.42
     },
     {
       "team_id": "st-paul-prep",
@@ -2627,7 +2627,7 @@
       "association": "TCAF",
       "rank": 239,
       "record": "1-0",
-      "power": 1457.64
+      "power": 1457.61
     },
     {
       "team_id": "saint-jo",
@@ -2638,7 +2638,7 @@
       "association": "UIL",
       "rank": 240,
       "record": "6-4",
-      "power": 1457.44
+      "power": 1457.41
     },
     {
       "team_id": "gorman",
@@ -2649,7 +2649,7 @@
       "association": "UIL",
       "rank": 241,
       "record": "7-2",
-      "power": 1457.05
+      "power": 1457.02
     },
     {
       "team_id": "baytown-christian",
@@ -2660,7 +2660,7 @@
       "association": "TAPPS",
       "rank": 242,
       "record": "3-2",
-      "power": 1456.83
+      "power": 1456.81
     },
     {
       "team_id": "panther-creek",
@@ -2671,7 +2671,7 @@
       "association": "UIL",
       "rank": 243,
       "record": "5-6",
-      "power": 1455.66
+      "power": 1455.83
     },
     {
       "team_id": "kings-academy",
@@ -2682,7 +2682,7 @@
       "association": "TAIAO",
       "rank": 244,
       "record": "4-3",
-      "power": 1454.36
+      "power": 1454.33
     },
     {
       "team_id": "pchea",
@@ -2693,7 +2693,7 @@
       "association": "TAIAO",
       "rank": 245,
       "record": "0-2",
-      "power": 1452.75
+      "power": 1452.69
     },
     {
       "team_id": "bynum",
@@ -2704,7 +2704,7 @@
       "association": "UIL",
       "rank": 246,
       "record": "1-9",
-      "power": 1450.78
+      "power": 1450.75
     },
     {
       "team_id": "marfa",
@@ -2715,7 +2715,7 @@
       "association": "UIL",
       "rank": 247,
       "record": "5-5",
-      "power": 1449.89
+      "power": 1449.87
     },
     {
       "team_id": "follett",
@@ -2726,7 +2726,7 @@
       "association": "UIL",
       "rank": 248,
       "record": "2-6",
-      "power": 1448.03
+      "power": 1447.9
     },
     {
       "team_id": "baird",
@@ -2737,7 +2737,7 @@
       "association": "UIL",
       "rank": 249,
       "record": "3-5",
-      "power": 1446.57
+      "power": 1446.55
     },
     {
       "team_id": "st-marys-taylor",
@@ -2748,7 +2748,7 @@
       "association": "TAIAO",
       "rank": 250,
       "record": "4-1",
-      "power": 1445.4
+      "power": 1445.38
     },
     {
       "team_id": "valor-kyle",
@@ -2759,18 +2759,18 @@
       "association": "TAIAO",
       "rank": 251,
       "record": "0-6",
-      "power": 1444.26
+      "power": 1444.24
     },
     {
-      "team_id": "high-island",
-      "name": "High Island",
-      "district": "15-1A DII",
-      "region": "central-east-south",
+      "team_id": "loraine",
+      "name": "Loraine",
+      "district": "7-1A DII",
+      "region": "west-texas",
       "classification": "1A DII",
       "association": "UIL",
       "rank": 252,
-      "record": "0-5",
-      "power": 1441.77
+      "record": "3-6",
+      "power": 1442.64
     },
     {
       "team_id": "petersburg",
@@ -2781,18 +2781,18 @@
       "association": "UIL",
       "rank": 253,
       "record": "3-7",
-      "power": 1441.73
+      "power": 1442.49
     },
     {
-      "team_id": "loraine",
-      "name": "Loraine",
-      "district": "7-1A DII",
-      "region": "west-texas",
+      "team_id": "high-island",
+      "name": "High Island",
+      "district": "15-1A DII",
+      "region": "central-east-south",
       "classification": "1A DII",
       "association": "UIL",
       "rank": 254,
-      "record": "3-6",
-      "power": 1441.11
+      "record": "0-5",
+      "power": 1441.75
     },
     {
       "team_id": "burkeville",
@@ -2803,7 +2803,7 @@
       "association": "UIL",
       "rank": 255,
       "record": "2-5",
-      "power": 1440.52
+      "power": 1440.49
     },
     {
       "team_id": "nueces-canyon",
@@ -2814,7 +2814,18 @@
       "association": "UIL",
       "rank": 256,
       "record": "4-4",
-      "power": 1440.39
+      "power": 1440.36
+    },
+    {
+      "team_id": "anton",
+      "name": "Anton",
+      "district": "3-1A DII",
+      "region": "panhandle",
+      "classification": "1A DII",
+      "association": "UIL",
+      "rank": 257,
+      "record": "7-2",
+      "power": 1440.17
     },
     {
       "team_id": "silverton",
@@ -2823,7 +2834,7 @@
       "region": "panhandle",
       "classification": "1A DI",
       "association": "UIL",
-      "rank": 257,
+      "rank": 258,
       "record": "3-6",
       "power": 1438.08
     },
@@ -2834,20 +2845,9 @@
       "region": "central-east-south",
       "classification": "1A DII",
       "association": "UIL",
-      "rank": 258,
-      "record": "6-4",
-      "power": 1437.44
-    },
-    {
-      "team_id": "anton",
-      "name": "Anton",
-      "district": "3-1A DII",
-      "region": "panhandle",
-      "classification": "1A DII",
-      "association": "UIL",
       "rank": 259,
-      "record": "7-2",
-      "power": 1437.4
+      "record": "6-4",
+      "power": 1437.41
     },
     {
       "team_id": "forestburg",
@@ -2858,7 +2858,7 @@
       "association": "UIL",
       "rank": 260,
       "record": "1-8",
-      "power": 1437.07
+      "power": 1437.04
     },
     {
       "team_id": "valor-leander",
@@ -2869,18 +2869,7 @@
       "association": "TAIAO",
       "rank": 261,
       "record": "1-6",
-      "power": 1436.34
-    },
-    {
-      "team_id": "campbell",
-      "name": "Campbell",
-      "district": "12-1A DI",
-      "region": "north-central",
-      "classification": "1A DI",
-      "association": "UIL",
-      "rank": 262,
-      "record": "5-2",
-      "power": 1434.93
+      "power": 1436.31
     },
     {
       "team_id": "lorenzo",
@@ -2889,9 +2878,20 @@
       "region": "panhandle",
       "classification": "1A DII",
       "association": "UIL",
-      "rank": 263,
+      "rank": 262,
       "record": "1-8",
-      "power": 1433.79
+      "power": 1435.6
+    },
+    {
+      "team_id": "campbell",
+      "name": "Campbell",
+      "district": "12-1A DI",
+      "region": "north-central",
+      "classification": "1A DI",
+      "association": "UIL",
+      "rank": 263,
+      "record": "5-2",
+      "power": 1434.9
     },
     {
       "team_id": "sanderson",
@@ -2902,7 +2902,7 @@
       "association": "UIL",
       "rank": 264,
       "record": "4-5",
-      "power": 1431.92
+      "power": 1432.06
     },
     {
       "team_id": "lazbuddie",
@@ -2913,7 +2913,7 @@
       "association": "UIL",
       "rank": 265,
       "record": "5-4",
-      "power": 1427.7
+      "power": 1428.9
     },
     {
       "team_id": "covington",
@@ -2924,7 +2924,7 @@
       "association": "UIL",
       "rank": 266,
       "record": "3-6",
-      "power": 1426.36
+      "power": 1426.34
     },
     {
       "team_id": "brookesmith",
@@ -2935,7 +2935,7 @@
       "association": "UIL",
       "rank": 267,
       "record": "7-3",
-      "power": 1426.21
+      "power": 1426.32
     },
     {
       "team_id": "groom",
@@ -2946,7 +2946,7 @@
       "association": "UIL",
       "rank": 268,
       "record": "3-6",
-      "power": 1422.81
+      "power": 1422.78
     },
     {
       "team_id": "blum",
@@ -2957,29 +2957,7 @@
       "association": "UIL",
       "rank": 269,
       "record": "2-7",
-      "power": 1421.68
-    },
-    {
-      "team_id": "bronte",
-      "name": "Bronte",
-      "district": "7-1A DI",
-      "region": "west-texas",
-      "classification": "1A DI",
-      "association": "UIL",
-      "rank": 270,
-      "record": "4-6",
-      "power": 1420.37
-    },
-    {
-      "team_id": "fort-davis",
-      "name": "Fort Davis",
-      "district": "5-1A DII",
-      "region": "west-texas",
-      "classification": "1A DII",
-      "association": "UIL",
-      "rank": 271,
-      "record": "0-4",
-      "power": 1419.88
+      "power": 1421.66
     },
     {
       "team_id": "loop",
@@ -2988,9 +2966,31 @@
       "region": "panhandle",
       "classification": "1A DII",
       "association": "UIL",
-      "rank": 272,
+      "rank": 270,
       "record": "2-7",
-      "power": 1418.35
+      "power": 1420.74
+    },
+    {
+      "team_id": "bronte",
+      "name": "Bronte",
+      "district": "7-1A DI",
+      "region": "west-texas",
+      "classification": "1A DI",
+      "association": "UIL",
+      "rank": 271,
+      "record": "4-6",
+      "power": 1420.35
+    },
+    {
+      "team_id": "fort-davis",
+      "name": "Fort Davis",
+      "district": "5-1A DII",
+      "region": "west-texas",
+      "classification": "1A DII",
+      "association": "UIL",
+      "rank": 272,
+      "record": "0-4",
+      "power": 1419.85
     },
     {
       "team_id": "santa-anna",
@@ -3012,7 +3012,7 @@
       "association": "UIL",
       "rank": 274,
       "record": "1-9",
-      "power": 1416.26
+      "power": 1416.23
     },
     {
       "team_id": "evant",
@@ -3023,7 +3023,7 @@
       "association": "UIL",
       "rank": 275,
       "record": "5-5",
-      "power": 1410.35
+      "power": 1410.33
     },
     {
       "team_id": "buckholts",
@@ -3034,7 +3034,7 @@
       "association": "UIL",
       "rank": 276,
       "record": "2-7",
-      "power": 1409.33
+      "power": 1409.31
     },
     {
       "team_id": "leveretts-chapel",
@@ -3045,7 +3045,7 @@
       "association": "UIL",
       "rank": 277,
       "record": "5-3",
-      "power": 1407.31
+      "power": 1407.29
     },
     {
       "team_id": "rule",
@@ -3056,7 +3056,7 @@
       "association": "UIL",
       "rank": 278,
       "record": "4-5",
-      "power": 1400.3
+      "power": 1400.28
     },
     {
       "team_id": "spur",
@@ -3067,7 +3067,7 @@
       "association": "UIL",
       "rank": 279,
       "record": "1-9",
-      "power": 1400.02
+      "power": 1399.99
     },
     {
       "team_id": "throckmorton",
@@ -3078,7 +3078,7 @@
       "association": "UIL",
       "rank": 280,
       "record": "3-7",
-      "power": 1399.25
+      "power": 1399.22
     },
     {
       "team_id": "mullin",
@@ -3089,18 +3089,7 @@
       "association": "UIL",
       "rank": 281,
       "record": "4-5",
-      "power": 1389.65
-    },
-    {
-      "team_id": "dawson",
-      "name": "Dawson",
-      "district": "4-1A DII",
-      "region": "panhandle",
-      "classification": "1A DII",
-      "association": "UIL",
-      "rank": 282,
-      "record": "3-4",
-      "power": 1388.81
+      "power": 1389.78
     },
     {
       "team_id": "trent",
@@ -3109,9 +3098,9 @@
       "region": "west-texas",
       "classification": "1A DII",
       "association": "UIL",
-      "rank": 283,
+      "rank": 282,
       "record": "2-7",
-      "power": 1385.95
+      "power": 1386.16
     },
     {
       "team_id": "prairie-lea",
@@ -3120,20 +3109,9 @@
       "region": "central-east-south",
       "classification": "1A DI",
       "association": "UIL",
-      "rank": 284,
+      "rank": 283,
       "record": "4-6",
-      "power": 1384.39
-    },
-    {
-      "team_id": "lueders-avoca",
-      "name": "Lueders-Avoca",
-      "district": "9-1A DII",
-      "region": "north-central",
-      "classification": "1A DII",
-      "association": "UIL",
-      "rank": 285,
-      "record": "4-5",
-      "power": 1382.71
+      "power": 1384.36
     },
     {
       "team_id": "southland",
@@ -3142,9 +3120,31 @@
       "region": "panhandle",
       "classification": "1A DII",
       "association": "UIL",
+      "rank": 284,
+      "record": "3-7",
+      "power": 1384.05
+    },
+    {
+      "team_id": "dawson",
+      "name": "Dawson",
+      "district": "4-1A DII",
+      "region": "panhandle",
+      "classification": "1A DII",
+      "association": "UIL",
+      "rank": 285,
+      "record": "3-4",
+      "power": 1383.61
+    },
+    {
+      "team_id": "lueders-avoca",
+      "name": "Lueders-Avoca",
+      "district": "9-1A DII",
+      "region": "north-central",
+      "classification": "1A DII",
+      "association": "UIL",
       "rank": 286,
-      "record": "2-7",
-      "power": 1382.58
+      "record": "4-5",
+      "power": 1382.79
     },
     {
       "team_id": "wildorado",
@@ -3155,7 +3155,7 @@
       "association": "UIL",
       "rank": 287,
       "record": "2-6",
-      "power": 1379.4
+      "power": 1379.38
     },
     {
       "team_id": "lohn",
@@ -3166,7 +3166,7 @@
       "association": "UIL",
       "rank": 288,
       "record": "2-8",
-      "power": 1373.35
+      "power": 1373.46
     },
     {
       "team_id": "bruni",
@@ -3177,7 +3177,7 @@
       "association": "UIL",
       "rank": 289,
       "record": "0-10",
-      "power": 1372.76
+      "power": 1372.73
     },
     {
       "team_id": "lingleville",
@@ -3188,7 +3188,7 @@
       "association": "UIL",
       "rank": 290,
       "record": "3-7",
-      "power": 1370.68
+      "power": 1370.66
     },
     {
       "team_id": "fort-hancock",
@@ -3199,7 +3199,7 @@
       "association": "UIL",
       "rank": 291,
       "record": "3-5",
-      "power": 1370.1
+      "power": 1370.08
     },
     {
       "team_id": "ranger",
@@ -3210,7 +3210,7 @@
       "association": "UIL",
       "rank": 292,
       "record": "1-8",
-      "power": 1369.84
+      "power": 1369.82
     },
     {
       "team_id": "paint-rock",
@@ -3221,7 +3221,7 @@
       "association": "UIL",
       "rank": 293,
       "record": "1-9",
-      "power": 1368.38
+      "power": 1368.36
     },
     {
       "team_id": "dell-city",
@@ -3232,7 +3232,7 @@
       "association": "UIL",
       "rank": 294,
       "record": "3-5",
-      "power": 1367.6
+      "power": 1367.58
     },
     {
       "team_id": "paint-creek",
@@ -3254,7 +3254,7 @@
       "association": "UIL",
       "rank": 296,
       "record": "0-10",
-      "power": 1358.74
+      "power": 1358.72
     },
     {
       "team_id": "pawnee",
@@ -3265,7 +3265,7 @@
       "association": "UIL",
       "rank": 297,
       "record": "0-1",
-      "power": 1348.29
+      "power": 1348.26
     },
     {
       "team_id": "fruitvale",
@@ -3276,7 +3276,7 @@
       "association": "UIL",
       "rank": 298,
       "record": "1-7",
-      "power": 1342.94
+      "power": 1342.91
     },
     {
       "team_id": "savoy",
@@ -3287,7 +3287,7 @@
       "association": "UIL",
       "rank": 299,
       "record": "0-7",
-      "power": 1342.22
+      "power": 1342.2
     },
     {
       "team_id": "olfen",
@@ -3298,7 +3298,7 @@
       "association": "UIL",
       "rank": 300,
       "record": "1-9",
-      "power": 1329.87
+      "power": 1330.99
     },
     {
       "team_id": "sierra-blanca",
@@ -3309,7 +3309,7 @@
       "association": "UIL",
       "rank": 301,
       "record": "1-6",
-      "power": 1324.9
+      "power": 1324.89
     },
     {
       "team_id": "moran",
@@ -3320,7 +3320,7 @@
       "association": "UIL",
       "rank": 302,
       "record": "0-9",
-      "power": 1321.04
+      "power": 1321.17
     }
   ]
 }

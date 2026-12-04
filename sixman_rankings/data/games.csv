@@ -917,7 +917,7 @@ w09-covenant-classical-trinity-school-of-texas,9,2026-10-23,covenant-classical,t
 w09-covington-avalon,9,2026-10-23,covington,avalon,66,57,true,false
 w09-cranfills-gap-three-way,9,2026-10-23,cranfills-gap,three-way,6,53,true,false
 w09-davinci-town-east-christian,9,2026-10-23,davinci,town-east-christian,20,18,false,false
-w09-dawson-southland,9,2026-10-23,dawson,southland,,,true,false
+w09-dawson-southland,9,2026-10-23,dawson,southland,28,36,true,false
 w09-divine-savior-lingleville,9,2026-10-23,divine-savior,lingleville,,,false,false
 w09-faustina-methodist-childrens-home,9,2026-10-23,faustina,methodist-childrens-home,56,6,true,false
 w09-first-baptist-christian-logos-prep,9,2026-10-23,first-baptist-christian,logos-prep,56,6,true,false
@@ -1112,6 +1112,7 @@ w11-buena-vista-rankin,11,2026-11-05,buena-vista,rankin,0,50,true,false
 w11-burkeville-union-hill,11,2026-11-05,burkeville,union-hill,14,70,true,false
 w11-campbell-fruitvale,11,2026-11-05,campbell,fruitvale,,,true,false
 w11-cranfills-gap-walnut-springs,11,2026-11-05,cranfills-gap,walnut-springs,48,0,true,false
+w11-dawson-meadow,11,2026-11-05,dawson,meadow,,,true,false
 w11-eden-irion-county,11,2026-11-05,eden,irion-county,,,true,false
 w11-fort-hancock-garden-city,11,2026-11-05,fort-hancock,garden-city,21,70,true,false
 w11-guthrie-valley,11,2026-11-05,guthrie,valley,0,48,true,false
@@ -1144,7 +1145,6 @@ w11-christ-the-king-trinity-school-of-texas,11,2026-11-06,christ-the-king,trinit
 w11-claude-white-deer,11,2026-11-06,claude,white-deer,68,20,true,false
 w11-coolidge-gholson,11,2026-11-06,coolidge,gholson,1,0,true,false
 w11-crowell-chillicothe,11,2026-11-06,crowell,chillicothe,94,76,true,false
-w11-dawson-meadow,11,2026-11-06,dawson,meadow,8,54,true,false
 w11-divine-savior-lingleville,11,2026-11-06,divine-savior,lingleville,,,false,false
 w11-fort-davis-sierra-blanca,11,2026-11-06,fort-davis,sierra-blanca,0,1,true,false
 w11-grayson-christian-hill-country-knights,11,2026-11-06,grayson-christian,hill-country-knights,54,6,false,false
@@ -1244,12 +1244,12 @@ w12-wellman-union-anton,12,2026-11-13,wellman-union,anton,70,22,false,false
 w12-apple-springs-benavides,12,2026-11-14,apple-springs,benavides,54,24,false,true
 w12-bracken-christian-alpha-omega,12,2026-11-14,bracken-christian,alpha-omega,54,56,false,true
 w12-centex-homeschool-davinci,12,2026-11-14,centex-homeschool,davinci,6,54,false,true
-w12-covenant-classical-vanguard-college-prep,12,2026-11-14,covenant-classical,vanguard-college-prep,58,45,false,true
 w12-first-baptist-christian-emery-weiner,12,2026-11-14,first-baptist-christian,emery-weiner,23,24,true,true
 w12-greenville-christian-christ-the-king,12,2026-11-14,greenville-christian,christ-the-king,36,55,false,true
 w12-hill-country-christian-allen-academy,12,2026-11-14,hill-country-christian,allen-academy,54,0,false,true
 w12-lubbock-titans-texas-wind,12,2026-11-14,lubbock-titans,texas-wind,0,45,true,true
 w12-thesa-tyler-heat,12,2026-11-14,thesa,tyler-heat,39,30,true,false
+w12-vanguard-college-prep-covenant-classical,12,2026-11-14,vanguard-college-prep,covenant-classical,45,58,false,true
 w13-gordon-bluff-dale,13,2026-11-19,gordon,bluff-dale,79,34,false,true
 w13-motley-county-wellman-union,13,2026-11-19,motley-county,wellman-union,46,0,false,true
 w13-aquilla-medina,13,2026-11-20,aquilla,medina,84,72,false,false
