@@ -1,6 +1,6 @@
 {
   "week": 0,
-  "pulled_at": "2026-12-05T02:02:32.715427-06:00",
+  "pulled_at": "2026-12-05T16:21:35.325744-06:00",
   "note": "External ranks are each source's published board (MaxPreps division standing; SMF / DCTF polls). Delta = our statewide rank minus theirs. NR / \u2014 means that source has not listed the team.",
   "sources": {
     "maxpreps": {
@@ -1328,10 +1328,10 @@
       "region": "tapps",
       "our_rank": 87,
       "maxpreps": 1,
-      "smf": 3,
+      "smf": null,
       "dctf": null,
       "delta_maxpreps": 86,
-      "delta_smf": 84,
+      "delta_smf": null,
       "delta_dctf": null
     },
     {
@@ -1448,10 +1448,10 @@
       "region": "tapps",
       "our_rank": 95,
       "maxpreps": 3,
-      "smf": null,
+      "smf": 5,
       "dctf": null,
       "delta_maxpreps": 92,
-      "delta_smf": null,
+      "delta_smf": 90,
       "delta_dctf": null
     },
     {
@@ -1823,10 +1823,10 @@
       "region": "taiao",
       "our_rank": 120,
       "maxpreps": null,
-      "smf": 11,
+      "smf": null,
       "dctf": null,
       "delta_maxpreps": null,
-      "delta_smf": 109,
+      "delta_smf": null,
       "delta_dctf": null
     },
     {
@@ -2123,10 +2123,10 @@
       "region": "tapps",
       "our_rank": 140,
       "maxpreps": 4,
-      "smf": 6,
+      "smf": 5,
       "dctf": null,
       "delta_maxpreps": 136,
-      "delta_smf": 134,
+      "delta_smf": 135,
       "delta_dctf": null
     },
     {
@@ -2333,10 +2333,10 @@
       "region": "tapps",
       "our_rank": 154,
       "maxpreps": null,
-      "smf": null,
+      "smf": 3,
       "dctf": null,
       "delta_maxpreps": null,
-      "delta_smf": null,
+      "delta_smf": 151,
       "delta_dctf": null
     },
     {
@@ -2348,10 +2348,10 @@
       "region": "tapps",
       "our_rank": 155,
       "maxpreps": 8,
-      "smf": null,
+      "smf": 11,
       "dctf": null,
       "delta_maxpreps": 147,
-      "delta_smf": null,
+      "delta_smf": 144,
       "delta_dctf": null
     },
     {
@@ -2393,10 +2393,10 @@
       "region": "taiao",
       "our_rank": 158,
       "maxpreps": null,
-      "smf": 5,
+      "smf": 7,
       "dctf": null,
       "delta_maxpreps": null,
-      "delta_smf": 153,
+      "delta_smf": 151,
       "delta_dctf": null
     },
     {
@@ -2678,10 +2678,10 @@
       "region": "tapps",
       "our_rank": 177,
       "maxpreps": 16,
-      "smf": 8,
+      "smf": null,
       "dctf": null,
       "delta_maxpreps": 161,
-      "delta_smf": 169,
+      "delta_smf": null,
       "delta_dctf": null
     },
     {
@@ -2693,10 +2693,10 @@
       "region": "tapps",
       "our_rank": 178,
       "maxpreps": 2,
-      "smf": null,
+      "smf": 8,
       "dctf": null,
       "delta_maxpreps": 176,
-      "delta_smf": null,
+      "delta_smf": 170,
       "delta_dctf": null
     },
     {
@@ -2753,10 +2753,10 @@
       "region": "tapps",
       "our_rank": 182,
       "maxpreps": 7,
-      "smf": 5,
+      "smf": null,
       "dctf": null,
       "delta_maxpreps": 175,
-      "delta_smf": 177,
+      "delta_smf": null,
       "delta_dctf": null
     },
     {
@@ -3263,10 +3263,10 @@
       "region": "tapps",
       "our_rank": 216,
       "maxpreps": 1,
-      "smf": null,
+      "smf": 1,
       "dctf": null,
       "delta_maxpreps": 215,
-      "delta_smf": null,
+      "delta_smf": 215,
       "delta_dctf": null
     },
     {
@@ -3413,10 +3413,10 @@
       "region": "taiao",
       "our_rank": 226,
       "maxpreps": null,
-      "smf": 1,
+      "smf": null,
       "dctf": null,
       "delta_maxpreps": null,
-      "delta_smf": 225,
+      "delta_smf": null,
       "delta_dctf": null
     },
     {

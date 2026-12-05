@@ -9,7 +9,7 @@
 	data-content-key=""
 	data-logged-in="false"
 	data-cookie-prefix="xf_"
-	data-csrf="1796457680,2290b9103872b1fd2170324e4d341d9a"
+	data-csrf="1796509222,7d931a566214af6f584aeb3c50bdca64"
 	class="has-no-js template-sixman_score_index"
 	>
 <head>
@@ -120,21 +120,21 @@
 	
 	
 
-	<link rel="stylesheet" href="/css.php?css=public%3Anormalize.css%2Cpublic%3Afa.css%2Cpublic%3Avariations.less%2Cpublic%3Acore.less%2Cpublic%3Aapp.less&amp;s=8&amp;l=1&amp;d=1796385366&amp;k=95938c7e614a8d66dbca914c0091aef6c2a98314" />
+	<link rel="stylesheet" href="/css.php?css=public%3Anormalize.css%2Cpublic%3Afa.css%2Cpublic%3Avariations.less%2Cpublic%3Acore.less%2Cpublic%3Aapp.less&amp;s=8&amp;l=1&amp;d=1796493504&amp;k=95938c7e614a8d66dbca914c0091aef6c2a98314" />
 
-	<link rel="stylesheet" href="/css.php?css=public%3Asixman_footer.less&amp;s=8&amp;l=1&amp;d=1796385366&amp;k=9e53f7a0f4854371ee8a2e626b1af7b909692e22" />
-<link rel="stylesheet" href="/css.php?css=public%3Asixman_scoreboard.less&amp;s=8&amp;l=1&amp;d=1796385366&amp;k=1ecb2a6a08c1d9484d58c7b8e80aaf4af4d5be83" />
-<link rel="stylesheet" href="/css.php?css=public%3Astructured_list.less&amp;s=8&amp;l=1&amp;d=1796385366&amp;k=7625ac60fb3689f5a1dd7dfa32d213dfa26cf2ca" />
-<link rel="stylesheet" href="/css.php?css=public%3Aextra.less&amp;s=8&amp;l=1&amp;d=1796385366&amp;k=6c517de41c0b62df737ddb38f27d48e80afa8204" />
+	<link rel="stylesheet" href="/css.php?css=public%3Asixman_footer.less&amp;s=8&amp;l=1&amp;d=1796493504&amp;k=9e53f7a0f4854371ee8a2e626b1af7b909692e22" />
+<link rel="stylesheet" href="/css.php?css=public%3Asixman_scoreboard.less&amp;s=8&amp;l=1&amp;d=1796493504&amp;k=1ecb2a6a08c1d9484d58c7b8e80aaf4af4d5be83" />
+<link rel="stylesheet" href="/css.php?css=public%3Astructured_list.less&amp;s=8&amp;l=1&amp;d=1796493504&amp;k=7625ac60fb3689f5a1dd7dfa32d213dfa26cf2ca" />
+<link rel="stylesheet" href="/css.php?css=public%3Aextra.less&amp;s=8&amp;l=1&amp;d=1796493504&amp;k=6c517de41c0b62df737ddb38f27d48e80afa8204" />
 
-
-	
-		<script src="/js/xf/preamble.min.js?_v=4fd6a3b2"></script>
-	
 
 	
-	<script src="/js/vendor/vendor-compiled.js?_v=4fd6a3b2" defer></script>
-	<script src="/js/xf/core-compiled.js?_v=4fd6a3b2" defer></script>
+		<script src="/js/xf/preamble.min.js?_v=5ab67941"></script>
+	
+
+	
+	<script src="/js/vendor/vendor-compiled.js?_v=5ab67941" defer></script>
+	<script src="/js/xf/core-compiled.js?_v=5ab67941" defer></script>
 
 	<script>
 		XF.ready(() =>
@@ -147,8 +147,8 @@
 				url: {
 					fullBase: 'https://sixmanfootball.com/',
 					basePath: '/',
-					css: '/css.php?css=__SENTINEL__&s=8&l=1&d=1796385366',
-					js: '/js/__SENTINEL__?_v=4fd6a3b2',
+					css: '/css.php?css=__SENTINEL__&s=8&l=1&d=1796493504',
+					js: '/js/__SENTINEL__?_v=5ab67941',
 					icon: '/data/local/icons/__VARIANT__.svg?v=1796389922#__NAME__',
 					iconInline: '/styles/fa/__VARIANT__/__NAME__.svg?v=5.15.3',
 					keepAlive: '/login/keep-alive'
@@ -162,12 +162,12 @@
 					consented: ["optional","_third_party"]
 				},
 				cacheKey: 'f3ed7234243583f554e27d349fe769c5',
-				csrf: '1796457680,2290b9103872b1fd2170324e4d341d9a',
-				js: {"\/js\/sixman\/score-quick-search.min.js?_v=4fd6a3b2":true,"\/js\/sixman\/team-tooltip.min.js?_v=4fd6a3b2":true},
+				csrf: '1796509222,7d931a566214af6f584aeb3c50bdca64',
+				js: {"\/js\/sixman\/score-quick-search.min.js?_v=5ab67941":true,"\/js\/sixman\/team-tooltip.min.js?_v=5ab67941":true},
 				fullJs: false,
 				css: {"public:sixman_footer.less":true,"public:sixman_scoreboard.less":true,"public:structured_list.less":true,"public:extra.less":true},
 				time: {
-					now: 1796457680,
+					now: 1796509222,
 					today: 1796450400,
 					todayDow: 6,
 					tomorrow: 1796536800,
@@ -289,8 +289,8 @@
 		})
 	</script>
 
-	<script src="/js/sixman/score-quick-search.min.js?_v=4fd6a3b2" defer></script>
-<script src="/js/sixman/team-tooltip.min.js?_v=4fd6a3b2" defer></script>
+	<script src="/js/sixman/score-quick-search.min.js?_v=5ab67941" defer></script>
+<script src="/js/sixman/team-tooltip.min.js?_v=5ab67941" defer></script>
 
 
 
@@ -1092,7 +1092,7 @@
 									</span>
 									</div>
 
-									<input type="hidden" name="_xfToken" value="1796457680,2290b9103872b1fd2170324e4d341d9a" />
+									<input type="hidden" name="_xfToken" value="1796509222,7d931a566214af6f584aeb3c50bdca64" />
 								</form>
 							</div>
 						
@@ -1529,6 +1529,10 @@
 					
 						
 							<a class="tabs-tab" href="/scores/2026/week-15/">Week 15</a>
+						
+					
+						
+							<a class="tabs-tab" href="/scores/2026/week-17/">Week 17</a>
 						
 					
 				</span>
@@ -15812,7 +15816,7 @@
 
 
 
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a65185b6aa86f977',t:'MTc5NjQ1NzY4MA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a65185b6aa86f977',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a65670136bb1ebfe',t:'MTc5NjUwOTIyMg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a65670136bb1ebfe',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
 
 

@@ -9,7 +9,7 @@
 	data-content-key=""
 	data-logged-in="false"
 	data-cookie-prefix="xf_"
-	data-csrf="1796457682,1e6530c51d1eca9497af80ee5999ab35"
+	data-csrf="1796509224,b9d8befc4008e3abe380939392023ab2"
 	class="has-no-js template-sixman_score_hub"
 	>
 <head>
@@ -117,20 +117,20 @@
 	
 	
 
-	<link rel="stylesheet" href="/css.php?css=public%3Anormalize.css%2Cpublic%3Afa.css%2Cpublic%3Avariations.less%2Cpublic%3Acore.less%2Cpublic%3Aapp.less&amp;s=8&amp;l=1&amp;d=1796385366&amp;k=95938c7e614a8d66dbca914c0091aef6c2a98314" />
+	<link rel="stylesheet" href="/css.php?css=public%3Anormalize.css%2Cpublic%3Afa.css%2Cpublic%3Avariations.less%2Cpublic%3Acore.less%2Cpublic%3Aapp.less&amp;s=8&amp;l=1&amp;d=1796493504&amp;k=95938c7e614a8d66dbca914c0091aef6c2a98314" />
 
-	<link rel="stylesheet" href="/css.php?css=public%3Asixman_footer.less&amp;s=8&amp;l=1&amp;d=1796385366&amp;k=9e53f7a0f4854371ee8a2e626b1af7b909692e22" />
-<link rel="stylesheet" href="/css.php?css=public%3Asixman_hub.less&amp;s=8&amp;l=1&amp;d=1796385366&amp;k=5007fd01f3d9a89d648ffdf8497008bf9dceadb9" />
-<link rel="stylesheet" href="/css.php?css=public%3Aextra.less&amp;s=8&amp;l=1&amp;d=1796385366&amp;k=6c517de41c0b62df737ddb38f27d48e80afa8204" />
+	<link rel="stylesheet" href="/css.php?css=public%3Asixman_footer.less&amp;s=8&amp;l=1&amp;d=1796493504&amp;k=9e53f7a0f4854371ee8a2e626b1af7b909692e22" />
+<link rel="stylesheet" href="/css.php?css=public%3Asixman_hub.less&amp;s=8&amp;l=1&amp;d=1796493504&amp;k=5007fd01f3d9a89d648ffdf8497008bf9dceadb9" />
+<link rel="stylesheet" href="/css.php?css=public%3Aextra.less&amp;s=8&amp;l=1&amp;d=1796493504&amp;k=6c517de41c0b62df737ddb38f27d48e80afa8204" />
 
-
-	
-		<script src="/js/xf/preamble.min.js?_v=4fd6a3b2"></script>
-	
 
 	
-	<script src="/js/vendor/vendor-compiled.js?_v=4fd6a3b2" defer></script>
-	<script src="/js/xf/core-compiled.js?_v=4fd6a3b2" defer></script>
+		<script src="/js/xf/preamble.min.js?_v=5ab67941"></script>
+	
+
+	
+	<script src="/js/vendor/vendor-compiled.js?_v=5ab67941" defer></script>
+	<script src="/js/xf/core-compiled.js?_v=5ab67941" defer></script>
 
 	<script>
 		XF.ready(() =>
@@ -143,8 +143,8 @@
 				url: {
 					fullBase: 'https://sixmanfootball.com/',
 					basePath: '/',
-					css: '/css.php?css=__SENTINEL__&s=8&l=1&d=1796385366',
-					js: '/js/__SENTINEL__?_v=4fd6a3b2',
+					css: '/css.php?css=__SENTINEL__&s=8&l=1&d=1796493504',
+					js: '/js/__SENTINEL__?_v=5ab67941',
 					icon: '/data/local/icons/__VARIANT__.svg?v=1796389922#__NAME__',
 					iconInline: '/styles/fa/__VARIANT__/__NAME__.svg?v=5.15.3',
 					keepAlive: '/login/keep-alive'
@@ -158,12 +158,12 @@
 					consented: ["optional","_third_party"]
 				},
 				cacheKey: 'f3ed7234243583f554e27d349fe769c5',
-				csrf: '1796457682,1e6530c51d1eca9497af80ee5999ab35',
+				csrf: '1796509224,b9d8befc4008e3abe380939392023ab2',
 				js: {},
 				fullJs: false,
 				css: {"public:sixman_footer.less":true,"public:sixman_hub.less":true,"public:extra.less":true},
 				time: {
-					now: 1796457682,
+					now: 1796509224,
 					today: 1796450400,
 					todayDow: 6,
 					tomorrow: 1796536800,
@@ -1086,7 +1086,7 @@
 									</span>
 									</div>
 
-									<input type="hidden" name="_xfToken" value="1796457682,1e6530c51d1eca9497af80ee5999ab35" />
+									<input type="hidden" name="_xfToken" value="1796509224,b9d8befc4008e3abe380939392023ab2" />
 								</form>
 							</div>
 						
@@ -1455,7 +1455,7 @@
 			<form action="/scores/" method="post" class=""
 				
 			>
-				<input type="hidden" name="_xfToken" value="1796457682,1e6530c51d1eca9497af80ee5999ab35" />
+				<input type="hidden" name="_xfToken" value="1796509224,b9d8befc4008e3abe380939392023ab2" />
 				
 					
 			<select name="year" class="input" onchange="this.form.submit()">
@@ -2306,6 +2306,33 @@
             </div>
         </a>
     
+        <a href="/scores/2026/week-17/" class="week-card status-upcoming">
+            <div class="week-card-header">
+                <div class="header-top">
+                    <h3 class="week-title">Week 17</h3>
+                    <span class="status-pill">upcoming</span>
+                </div>
+                <div class="week-dates">
+                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1796389922#calendar"></use></svg></i> Dec 14 - Dec 20
+                </div>
+            </div>
+            <div class="week-card-body">
+                
+                    <div class="empty-state-body">
+                        
+                            <div class="stat-volume upcoming">
+                                <span class="volume-num">1</span>
+                                <span class="volume-label">Games Scheduled</span>
+                            </div>
+                            <div class="upcoming-note">
+                                Check back for scores
+                            </div>
+                        
+                    </div>
+                
+            </div>
+        </a>
+    
 </div>
 
 <div class="block-outer block-outer--seasonNav block-outer--after">
@@ -2733,7 +2760,7 @@
 
 
 
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a65185c12803c528',t:'MTc5NjQ1NzY4Mg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a65185c12803c528',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a656701e1d66e809',t:'MTc5NjUwOTIyNA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a656701e1d66e809',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
 
 
