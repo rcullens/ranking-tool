@@ -9,7 +9,7 @@
 	data-content-key=""
 	data-logged-in="false"
 	data-cookie-prefix="xf_"
-	data-csrf="1796423585,acf4f50efa4ff764470980bd143dfeb3"
+	data-csrf="1796444735,c29290c22b8930477e8a3e1ed5b9920a"
 	class="has-no-js template-sixman_score_hub"
 	>
 <head>
@@ -158,12 +158,12 @@
 					consented: ["optional","_third_party"]
 				},
 				cacheKey: 'f3ed7234243583f554e27d349fe769c5',
-				csrf: '1796423585,acf4f50efa4ff764470980bd143dfeb3',
+				csrf: '1796444735,c29290c22b8930477e8a3e1ed5b9920a',
 				js: {},
 				fullJs: false,
 				css: {"public:sixman_footer.less":true,"public:sixman_hub.less":true,"public:extra.less":true},
 				time: {
-					now: 1796423585,
+					now: 1796444735,
 					today: 1796364000,
 					todayDow: 5,
 					tomorrow: 1796450400,
@@ -1086,7 +1086,7 @@
 									</span>
 									</div>
 
-									<input type="hidden" name="_xfToken" value="1796423585,acf4f50efa4ff764470980bd143dfeb3" />
+									<input type="hidden" name="_xfToken" value="1796444735,c29290c22b8930477e8a3e1ed5b9920a" />
 								</form>
 							</div>
 						
@@ -1455,7 +1455,7 @@
 			<form action="/scores/" method="post" class=""
 				
 			>
-				<input type="hidden" name="_xfToken" value="1796423585,acf4f50efa4ff764470980bd143dfeb3" />
+				<input type="hidden" name="_xfToken" value="1796444735,c29290c22b8930477e8a3e1ed5b9920a" />
 				
 					
 			<select name="year" class="input" onchange="this.form.submit()">
@@ -2268,16 +2268,39 @@
             </div>
             <div class="week-card-body">
                 
-                    <div class="empty-state-body">
-                        
-                            <div class="stat-volume upcoming">
-                                <span class="volume-num">4</span>
-                                <span class="volume-label">Games Scheduled</span>
-                            </div>
-                            <div class="upcoming-note">
-                                Click here for scores
-                            </div>
-                        
+                    <div class="stat-volume">
+                        <span class="volume-num">4</span>
+                        <span class="volume-label">Games Scheduled</span>
+                    </div>
+                    <div class="stat-scoring-row">
+                        <div class="scoring-item win">
+                            <span class="lbl">Winner PPG</span>
+                            <span class="val">87.67</span>
+                        </div>
+                        <div class="scoring-divider">vs</div>
+                        <div class="scoring-item loss">
+                            <span class="lbl">Loser PPG</span>
+                            <span class="val">75.67</span>
+                        </div>
+                    </div>
+                    <div class="stat-flavor-grid">
+                        <div class="flavor-item" data-xf-init="tooltip" title="Mercy Rules (45+ margin)">
+                            <span class="flavor-val">0</span>
+                            <span class="flavor-lbl">Mercy</span>
+                        </div>
+                        <div class="flavor-item" data-xf-init="tooltip" title="Close Games (10 pts or less)">
+                            <span class="flavor-val">2</span>
+                            <span class="flavor-lbl">Close</span>
+                        </div>
+                        <div class="flavor-item" data-xf-init="tooltip" title="Shutouts">
+                            <span class="flavor-val">0</span>
+                            <span class="flavor-lbl">SO</span>
+                        </div>
+                        <div class="flavor-item" 
+                             data-xf-init="tooltip" title="Forfeits">
+                            <span class="flavor-val">0</span>
+                            <span class="flavor-lbl">FF</span>
+                        </div>
                     </div>
                 
             </div>
@@ -2710,7 +2733,7 @@
 
 
 
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a64e455208864c92',t:'MTc5NjQyMzU4NQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a64e455208864c92',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a65049ae1f72ad87',t:'MTc5NjQ0NDczNQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a65049ae1f72ad87',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
 
 
