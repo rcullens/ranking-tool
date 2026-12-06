@@ -9,7 +9,7 @@
 	data-content-key=""
 	data-logged-in="false"
 	data-cookie-prefix="xf_"
-	data-csrf="1796527212,7690b5fce0efdeb1f9e4bce8550342d2"
+	data-csrf="1796543265,a9da2fa8cc76d0a154053e0e624cc762"
 	class="has-no-js template-sixman_score_hub"
 	>
 <head>
@@ -158,17 +158,17 @@
 					consented: ["optional","_third_party"]
 				},
 				cacheKey: 'f3ed7234243583f554e27d349fe769c5',
-				csrf: '1796527212,7690b5fce0efdeb1f9e4bce8550342d2',
+				csrf: '1796543265,a9da2fa8cc76d0a154053e0e624cc762',
 				js: {},
 				fullJs: false,
 				css: {"public:sixman_footer.less":true,"public:sixman_hub.less":true,"public:extra.less":true},
 				time: {
-					now: 1796527212,
-					today: 1796450400,
-					todayDow: 6,
-					tomorrow: 1796536800,
-					yesterday: 1796364000,
-					week: 1795932000,
+					now: 1796543265,
+					today: 1796536800,
+					todayDow: 0,
+					tomorrow: 1796623200,
+					yesterday: 1796450400,
+					week: 1796018400,
 					month: 1796104800,
 					year: 1767247200
 				},
@@ -1086,7 +1086,7 @@
 									</span>
 									</div>
 
-									<input type="hidden" name="_xfToken" value="1796527212,7690b5fce0efdeb1f9e4bce8550342d2" />
+									<input type="hidden" name="_xfToken" value="1796543265,a9da2fa8cc76d0a154053e0e624cc762" />
 								</form>
 							</div>
 						
@@ -1455,7 +1455,7 @@
 			<form action="/scores/" method="post" class=""
 				
 			>
-				<input type="hidden" name="_xfToken" value="1796527212,7690b5fce0efdeb1f9e4bce8550342d2" />
+				<input type="hidden" name="_xfToken" value="1796543265,a9da2fa8cc76d0a154053e0e624cc762" />
 				
 					
 			<select name="year" class="input" onchange="this.form.submit()">
@@ -2275,12 +2275,12 @@
                     <div class="stat-scoring-row">
                         <div class="scoring-item win">
                             <span class="lbl">Winner PPG</span>
-                            <span class="val">87.67</span>
+                            <span class="val">79.75</span>
                         </div>
                         <div class="scoring-divider">vs</div>
                         <div class="scoring-item loss">
                             <span class="lbl">Loser PPG</span>
-                            <span class="val">75.67</span>
+                            <span class="val">69.75</span>
                         </div>
                     </div>
                     <div class="stat-flavor-grid">
@@ -2289,7 +2289,7 @@
                             <span class="flavor-lbl">Mercy</span>
                         </div>
                         <div class="flavor-item" data-xf-init="tooltip" title="Close Games (10 pts or less)">
-                            <span class="flavor-val">2</span>
+                            <span class="flavor-val">3</span>
                             <span class="flavor-lbl">Close</span>
                         </div>
                         <div class="flavor-item" data-xf-init="tooltip" title="Shutouts">
@@ -2321,7 +2321,7 @@
                     <div class="empty-state-body">
                         
                             <div class="stat-volume upcoming">
-                                <span class="volume-num">1</span>
+                                <span class="volume-num">2</span>
                                 <span class="volume-label">Games Scheduled</span>
                             </div>
                             <div class="upcoming-note">
@@ -2760,7 +2760,7 @@
 
 
 
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a65827438f3e20d5',t:'MTc5NjUyNzIxMg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a65827438f3e20d5',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a659af2dd98f6b3c',t:'MTc5NjU0MzI2NA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a659af2dd98f6b3c',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
 
 

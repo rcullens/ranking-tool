@@ -1,14 +1,14 @@
 {
   "provider": "live-cron",
   "football_window": true,
-  "window_label": "Saturday",
-  "last_sync": "2026-12-05T21:20:26.737823-06:00",
-  "last_result": "302 six-man teams \u00b7 0 finals / 52 games \u00b7 maxpreps fail: 0 school pages, 302 missed, 0 catalog finals \u00b7 sixmanfootball ok: weeks 0\u201316 (17 live, 0 cached), 0 finals \u00b7 0 live finals \u00b7 ingested 2026-12-05T21:20:26.726812-06:00",
+  "window_label": "Saturday late",
+  "last_sync": "2026-12-06T01:48:12.052818-06:00",
+  "last_result": "302 six-man teams \u00b7 0 finals / 52 games \u00b7 maxpreps fail: 0 school pages, 302 missed, 0 catalog finals \u00b7 sixmanfootball ok: weeks 0\u201316 (17 live, 0 cached), 0 finals \u00b7 0 live finals \u00b7 ingested 2026-12-06T01:48:12.037436-06:00",
   "current_week": 0,
   "finals": 0,
   "scheduled": 52,
   "week_complete": false,
-  "next_window": "2026-12-05T21:20:26.737855-06:00",
+  "next_window": "2026-12-06T01:48:12.052859-06:00",
   "updates_last_sync": 0,
   "feed_url": null,
   "interval_sec": 300.0
