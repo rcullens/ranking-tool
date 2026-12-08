@@ -9,7 +9,7 @@
 	data-content-key=""
 	data-logged-in="false"
 	data-cookie-prefix="xf_"
-	data-csrf="1796543264,83dd9d2b76b6a2ccf3550f2bd9ff2651"
+	data-csrf="1796706203,5c9c51926d56133ac95ff5a8fe5c787a"
 	class="has-no-js template-sixman_score_index"
 	>
 <head>
@@ -162,17 +162,17 @@
 					consented: ["optional","_third_party"]
 				},
 				cacheKey: 'f3ed7234243583f554e27d349fe769c5',
-				csrf: '1796543264,83dd9d2b76b6a2ccf3550f2bd9ff2651',
+				csrf: '1796706203,5c9c51926d56133ac95ff5a8fe5c787a',
 				js: {"\/js\/sixman\/score-quick-search.min.js?_v=5ab67941":true,"\/js\/sixman\/team-tooltip.min.js?_v=5ab67941":true},
 				fullJs: false,
 				css: {"public:sixman_footer.less":true,"public:sixman_scoreboard.less":true,"public:structured_list.less":true,"public:extra.less":true},
 				time: {
-					now: 1796543264,
-					today: 1796536800,
-					todayDow: 0,
-					tomorrow: 1796623200,
-					yesterday: 1796450400,
-					week: 1796018400,
+					now: 1796706203,
+					today: 1796623200,
+					todayDow: 1,
+					tomorrow: 1796709600,
+					yesterday: 1796536800,
+					week: 1796104800,
 					month: 1796104800,
 					year: 1767247200
 				},
@@ -1092,7 +1092,7 @@
 									</span>
 									</div>
 
-									<input type="hidden" name="_xfToken" value="1796543264,83dd9d2b76b6a2ccf3550f2bd9ff2651" />
+									<input type="hidden" name="_xfToken" value="1796706203,5c9c51926d56133ac95ff5a8fe5c787a" />
 								</form>
 							</div>
 						
@@ -1580,7 +1580,7 @@
 	
 	
 		
-			<span class="teamRank">#71</span>
+			<span class="teamRank">#74</span>
 		
 	
 	
@@ -1641,7 +1641,7 @@
 	
 	
 		
-			<span class="teamRank">#77</span>
+			<span class="teamRank">#75</span>
 		
 	
 	
@@ -1700,7 +1700,7 @@
 	
 	
 		
-			<span class="teamRank">#33</span>
+			<span class="teamRank">#35</span>
 		
 	
 	
@@ -1761,7 +1761,7 @@
 	
 	
 		
-			<span class="teamRank">#69</span>
+			<span class="teamRank">#73</span>
 		
 	
 	
@@ -1820,7 +1820,7 @@
 	
 	
 		
-			<span class="teamRank">#31</span>
+			<span class="teamRank">#25</span>
 		
 	
 	
@@ -1881,7 +1881,7 @@
 	
 	
 		
-			<span class="teamRank">#22</span>
+			<span class="teamRank">#19</span>
 		
 	
 	
@@ -1940,7 +1940,7 @@
 	
 	
 		
-			<span class="teamRank">#34</span>
+			<span class="teamRank">#31</span>
 		
 	
 	
@@ -2001,7 +2001,7 @@
 	
 	
 		
-			<span class="teamRank">#64</span>
+			<span class="teamRank">#57</span>
 		
 	
 	
@@ -2060,7 +2060,7 @@
 	
 	
 		
-			<span class="teamRank">#37</span>
+			<span class="teamRank">#33</span>
 		
 	
 	
@@ -2191,7 +2191,7 @@
 	
 	
 		
-			<span class="teamRank">#7</span>
+			<span class="teamRank">#9</span>
 		
 	
 	
@@ -2252,7 +2252,7 @@
 	
 	
 		
-			<span class="teamRank">#14</span>
+			<span class="teamRank">#18</span>
 		
 	
 	
@@ -2311,7 +2311,7 @@
 	
 	
 		
-			<span class="teamRank">#11</span>
+			<span class="teamRank">#12</span>
 		
 	
 	
@@ -2372,7 +2372,7 @@
 	
 	
 		
-			<span class="teamRank">#21</span>
+			<span class="teamRank">#15</span>
 		
 	
 	
@@ -2492,7 +2492,7 @@
 	
 	
 		
-			<span class="teamRank">#12</span>
+			<span class="teamRank">#13</span>
 		
 	
 	
@@ -2551,7 +2551,7 @@
 	
 	
 		
-			<span class="teamRank">#123</span>
+			<span class="teamRank">#120</span>
 		
 	
 	
@@ -2612,7 +2612,7 @@
 	
 	
 		
-			<span class="teamRank">#162</span>
+			<span class="teamRank">#163</span>
 		
 	
 	
@@ -2671,7 +2671,7 @@
 	
 	
 		
-			<span class="teamRank">#6</span>
+			<span class="teamRank">#7</span>
 		
 	
 	
@@ -2732,7 +2732,7 @@
 	
 	
 		
-			<span class="teamRank">#17</span>
+			<span class="teamRank">#20</span>
 		
 	
 	
@@ -2791,7 +2791,7 @@
 	
 	
 		
-			<span class="teamRank">#29</span>
+			<span class="teamRank">#27</span>
 		
 	
 	
@@ -2852,7 +2852,7 @@
 	
 	
 		
-			<span class="teamRank">#198</span>
+			<span class="teamRank">#195</span>
 		
 	
 	
@@ -2972,7 +2972,7 @@
 	
 	
 		
-			<span class="teamRank">#184</span>
+			<span class="teamRank">#182</span>
 		
 	
 	
@@ -3031,7 +3031,7 @@
 	
 	
 		
-			<span class="teamRank">#13</span>
+			<span class="teamRank">#16</span>
 		
 	
 	
@@ -3092,7 +3092,7 @@
 	
 	
 		
-			<span class="teamRank">#44</span>
+			<span class="teamRank">#48</span>
 		
 	
 	
@@ -3151,7 +3151,7 @@
 	
 	
 		
-			<span class="teamRank">#20</span>
+			<span class="teamRank">#14</span>
 		
 	
 	
@@ -3212,7 +3212,7 @@
 	
 	
 		
-			<span class="teamRank">#27</span>
+			<span class="teamRank">#28</span>
 		
 	
 	
@@ -3271,7 +3271,7 @@
 	
 	
 		
-			<span class="teamRank">#5</span>
+			<span class="teamRank">#3</span>
 		
 	
 	
@@ -3332,7 +3332,7 @@
 	
 	
 		
-			<span class="teamRank">#9</span>
+			<span class="teamRank">#8</span>
 		
 	
 	
@@ -3391,7 +3391,7 @@
 	
 	
 		
-			<span class="teamRank">#1</span>
+			<span class="teamRank">#4</span>
 		
 	
 	
@@ -3452,7 +3452,7 @@
 	
 	
 		
-			<span class="teamRank">#19</span>
+			<span class="teamRank">#21</span>
 		
 	
 	
@@ -3511,7 +3511,7 @@
 	
 	
 		
-			<span class="teamRank">#16</span>
+			<span class="teamRank">#11</span>
 		
 	
 	
@@ -3572,7 +3572,7 @@
 	
 	
 		
-			<span class="teamRank">#8</span>
+			<span class="teamRank">#6</span>
 		
 	
 	
@@ -3631,7 +3631,7 @@
 	
 	
 		
-			<span class="teamRank">#56</span>
+			<span class="teamRank">#55</span>
 		
 	
 	
@@ -3812,7 +3812,7 @@
 	
 	
 		
-			<span class="teamRank">#62</span>
+			<span class="teamRank">#65</span>
 		
 	
 	
@@ -3932,7 +3932,7 @@
 	
 	
 		
-			<span class="teamRank">#60</span>
+			<span class="teamRank">#62</span>
 		
 	
 	
@@ -3991,7 +3991,7 @@
 	
 	
 		
-			<span class="teamRank">#4</span>
+			<span class="teamRank">#5</span>
 		
 	
 	
@@ -4052,7 +4052,7 @@
 	
 	
 		
-			<span class="teamRank">#28</span>
+			<span class="teamRank">#32</span>
 		
 	
 	
@@ -4111,7 +4111,7 @@
 	
 	
 		
-			<span class="teamRank">#49</span>
+			<span class="teamRank">#44</span>
 		
 	
 	
@@ -4412,7 +4412,7 @@
 	
 	
 		
-			<span class="teamRank">#102</span>
+			<span class="teamRank">#106</span>
 		
 	
 	
@@ -4471,7 +4471,7 @@
 	
 	
 		
-			<span class="teamRank">#45</span>
+			<span class="teamRank">#49</span>
 		
 	
 	
@@ -4602,7 +4602,7 @@
 	
 	
 		
-			<span class="teamRank">#3</span>
+			<span class="teamRank">#1</span>
 		
 	
 	
@@ -4663,7 +4663,7 @@
 	
 	
 		
-			<span class="teamRank">#52</span>
+			<span class="teamRank">#51</span>
 		
 	
 	
@@ -4722,7 +4722,7 @@
 	
 	
 		
-			<span class="teamRank">#18</span>
+			<span class="teamRank">#17</span>
 		
 	
 	
@@ -5245,7 +5245,7 @@
 
 
 
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a659af284d6a5e98',t:'MTc5NjU0MzI2NA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a659af284d6a5e98',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a66939298a9b305e',t:'MTc5NjcwNjIwMw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a66939298a9b305e',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
 
 

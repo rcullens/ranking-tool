@@ -1,6 +1,6 @@
 {
   "week": 0,
-  "pulled_at": "2026-12-06T01:48:57.626107-06:00",
+  "pulled_at": "2026-12-07T23:04:27.597828-06:00",
   "note": "External ranks are each source's published board (MaxPreps division standing; SMF / DCTF polls). Delta = our statewide rank minus theirs. NR / \u2014 means that source has not listed the team.",
   "sources": {
     "maxpreps": {
@@ -13,10 +13,10 @@
     },
     "smf": {
       "ok": true,
-      "week": "Week 14",
+      "week": "Week 15",
       "label": "SixManFootball",
       "error": null,
-      "count": 199,
+      "count": 200,
       "via": "direct"
     },
     "dctf": {
@@ -38,10 +38,10 @@
       "region": "north-central",
       "our_rank": 1,
       "maxpreps": 2,
-      "smf": 3,
+      "smf": 1,
       "dctf": 3,
       "delta_maxpreps": -1,
-      "delta_smf": -2,
+      "delta_smf": 0,
       "delta_dctf": -2
     },
     {
@@ -68,10 +68,10 @@
       "region": "panhandle",
       "our_rank": 3,
       "maxpreps": 9,
-      "smf": 8,
+      "smf": 7,
       "dctf": 7,
       "delta_maxpreps": -6,
-      "delta_smf": -5,
+      "delta_smf": -4,
       "delta_dctf": -4
     },
     {
@@ -98,10 +98,10 @@
       "region": "central-east-south",
       "our_rank": 5,
       "maxpreps": 3,
-      "smf": 4,
+      "smf": 5,
       "dctf": 1,
       "delta_maxpreps": 2,
-      "delta_smf": 1,
+      "delta_smf": 0,
       "delta_dctf": 4
     },
     {
@@ -143,10 +143,10 @@
       "region": "central-east-south",
       "our_rank": 8,
       "maxpreps": 57,
-      "smf": 24,
+      "smf": 23,
       "dctf": null,
       "delta_maxpreps": -49,
-      "delta_smf": -16,
+      "delta_smf": -15,
       "delta_dctf": null
     },
     {
@@ -158,10 +158,10 @@
       "region": "panhandle",
       "our_rank": 9,
       "maxpreps": 4,
-      "smf": 5,
+      "smf": 3,
       "dctf": 2,
       "delta_maxpreps": 5,
-      "delta_smf": 4,
+      "delta_smf": 6,
       "delta_dctf": 7
     },
     {
@@ -173,10 +173,10 @@
       "region": "north-central",
       "our_rank": 10,
       "maxpreps": 14,
-      "smf": 5,
+      "smf": 6,
       "dctf": null,
       "delta_maxpreps": -4,
-      "delta_smf": 5,
+      "delta_smf": 4,
       "delta_dctf": null
     },
     {
@@ -188,10 +188,10 @@
       "region": "west-texas",
       "our_rank": 11,
       "maxpreps": 1,
-      "smf": 1,
+      "smf": 4,
       "dctf": 9,
       "delta_maxpreps": 10,
-      "delta_smf": 10,
+      "delta_smf": 7,
       "delta_dctf": 2
     },
     {
@@ -203,10 +203,10 @@
       "region": "central-east-south",
       "our_rank": 12,
       "maxpreps": 6,
-      "smf": 23,
+      "smf": 24,
       "dctf": null,
       "delta_maxpreps": 6,
-      "delta_smf": -11,
+      "delta_smf": -12,
       "delta_dctf": null
     },
     {
@@ -218,10 +218,10 @@
       "region": "central-east-south",
       "our_rank": 13,
       "maxpreps": null,
-      "smf": 6,
+      "smf": 8,
       "dctf": 4,
       "delta_maxpreps": null,
-      "delta_smf": 7,
+      "delta_smf": 5,
       "delta_dctf": 9
     },
     {
@@ -233,10 +233,10 @@
       "region": "panhandle",
       "our_rank": 14,
       "maxpreps": 20,
-      "smf": 6,
+      "smf": 5,
       "dctf": null,
       "delta_maxpreps": -6,
-      "delta_smf": 8,
+      "delta_smf": 9,
       "delta_dctf": null
     },
     {
@@ -278,10 +278,10 @@
       "region": "west-texas",
       "our_rank": 17,
       "maxpreps": 17,
-      "smf": 14,
+      "smf": 13,
       "dctf": null,
       "delta_maxpreps": 0,
-      "delta_smf": 3,
+      "delta_smf": 4,
       "delta_dctf": null
     },
     {
@@ -338,10 +338,10 @@
       "region": "west-texas",
       "our_rank": 21,
       "maxpreps": 12,
-      "smf": 9,
+      "smf": 10,
       "dctf": 6,
       "delta_maxpreps": 9,
-      "delta_smf": 12,
+      "delta_smf": 11,
       "delta_dctf": 15
     },
     {
@@ -353,10 +353,10 @@
       "region": "west-texas",
       "our_rank": 22,
       "maxpreps": 10,
-      "smf": 11,
+      "smf": 9,
       "dctf": 3,
       "delta_maxpreps": 12,
-      "delta_smf": 11,
+      "delta_smf": 13,
       "delta_dctf": 19
     },
     {
@@ -398,10 +398,10 @@
       "region": "west-texas",
       "our_rank": 25,
       "maxpreps": 26,
-      "smf": 12,
+      "smf": 14,
       "dctf": null,
       "delta_maxpreps": -1,
-      "delta_smf": 13,
+      "delta_smf": 11,
       "delta_dctf": null
     },
     {
@@ -413,10 +413,10 @@
       "region": "central-east-south",
       "our_rank": 26,
       "maxpreps": 18,
-      "smf": 21,
+      "smf": 22,
       "dctf": null,
       "delta_maxpreps": 8,
-      "delta_smf": 5,
+      "delta_smf": 4,
       "delta_dctf": null
     },
     {
@@ -473,10 +473,10 @@
       "region": "north-central",
       "our_rank": 30,
       "maxpreps": 15,
-      "smf": 7,
+      "smf": 6,
       "dctf": null,
       "delta_maxpreps": 15,
-      "delta_smf": 23,
+      "delta_smf": 24,
       "delta_dctf": null
     },
     {
@@ -533,10 +533,10 @@
       "region": "panhandle",
       "our_rank": 34,
       "maxpreps": 37,
-      "smf": 34,
+      "smf": 27,
       "dctf": null,
       "delta_maxpreps": -3,
-      "delta_smf": 0,
+      "delta_smf": 7,
       "delta_dctf": null
     },
     {
@@ -563,10 +563,10 @@
       "region": "north-central",
       "our_rank": 36,
       "maxpreps": 16,
-      "smf": 13,
+      "smf": 9,
       "dctf": null,
       "delta_maxpreps": 20,
-      "delta_smf": 23,
+      "delta_smf": 27,
       "delta_dctf": null
     },
     {
@@ -608,10 +608,10 @@
       "region": "west-texas",
       "our_rank": 39,
       "maxpreps": 16,
-      "smf": 9,
+      "smf": 10,
       "dctf": null,
       "delta_maxpreps": 23,
-      "delta_smf": 30,
+      "delta_smf": 29,
       "delta_dctf": null
     },
     {
@@ -653,10 +653,10 @@
       "region": "central-east-south",
       "our_rank": 42,
       "maxpreps": 6,
-      "smf": 11,
+      "smf": 12,
       "dctf": 8,
       "delta_maxpreps": 36,
-      "delta_smf": 31,
+      "delta_smf": 30,
       "delta_dctf": 34
     },
     {
@@ -743,10 +743,10 @@
       "region": "panhandle",
       "our_rank": 48,
       "maxpreps": 8,
-      "smf": 10,
+      "smf": 11,
       "dctf": 10,
       "delta_maxpreps": 40,
-      "delta_smf": 38,
+      "delta_smf": 37,
       "delta_dctf": 38
     },
     {
@@ -758,10 +758,10 @@
       "region": "panhandle",
       "our_rank": 49,
       "maxpreps": 61,
-      "smf": 33,
+      "smf": 34,
       "dctf": null,
       "delta_maxpreps": -12,
-      "delta_smf": 16,
+      "delta_smf": 15,
       "delta_dctf": null
     },
     {
@@ -773,10 +773,10 @@
       "region": "central-east-south",
       "our_rank": 50,
       "maxpreps": 51,
-      "smf": 31,
+      "smf": 34,
       "dctf": null,
       "delta_maxpreps": -1,
-      "delta_smf": 19,
+      "delta_smf": 16,
       "delta_dctf": null
     },
     {
@@ -818,10 +818,10 @@
       "region": "north-central",
       "our_rank": 53,
       "maxpreps": 31,
-      "smf": 22,
+      "smf": 21,
       "dctf": null,
       "delta_maxpreps": 22,
-      "delta_smf": 31,
+      "delta_smf": 32,
       "delta_dctf": null
     },
     {
@@ -893,10 +893,10 @@
       "region": "west-texas",
       "our_rank": 58,
       "maxpreps": 12,
-      "smf": 10,
+      "smf": 11,
       "dctf": null,
       "delta_maxpreps": 46,
-      "delta_smf": 48,
+      "delta_smf": 47,
       "delta_dctf": null
     },
     {
@@ -908,10 +908,10 @@
       "region": "west-texas",
       "our_rank": 59,
       "maxpreps": 56,
-      "smf": 27,
+      "smf": 28,
       "dctf": null,
       "delta_maxpreps": 3,
-      "delta_smf": 32,
+      "delta_smf": 31,
       "delta_dctf": null
     },
     {
@@ -938,10 +938,10 @@
       "region": "panhandle",
       "our_rank": 61,
       "maxpreps": 64,
-      "smf": 32,
+      "smf": 31,
       "dctf": null,
       "delta_maxpreps": -3,
-      "delta_smf": 29,
+      "delta_smf": 30,
       "delta_dctf": null
     },
     {
@@ -1028,10 +1028,10 @@
       "region": "north-central",
       "our_rank": 67,
       "maxpreps": 14,
-      "smf": 28,
+      "smf": 30,
       "dctf": null,
       "delta_maxpreps": 53,
-      "delta_smf": 39,
+      "delta_smf": 37,
       "delta_dctf": null
     },
     {
@@ -1118,10 +1118,10 @@
       "region": "panhandle",
       "our_rank": 73,
       "maxpreps": 38,
-      "smf": 24,
+      "smf": 25,
       "dctf": null,
       "delta_maxpreps": 35,
-      "delta_smf": 49,
+      "delta_smf": 48,
       "delta_dctf": null
     },
     {
@@ -1388,10 +1388,10 @@
       "region": "taiao",
       "our_rank": 91,
       "maxpreps": null,
-      "smf": 1,
+      "smf": 17,
       "dctf": null,
       "delta_maxpreps": null,
-      "delta_smf": 90,
+      "delta_smf": 74,
       "delta_dctf": null
     },
     {
@@ -1433,10 +1433,10 @@
       "region": "taiao",
       "our_rank": 94,
       "maxpreps": null,
-      "smf": 2,
+      "smf": 9,
       "dctf": null,
       "delta_maxpreps": null,
-      "delta_smf": 92,
+      "delta_smf": 85,
       "delta_dctf": null
     },
     {
@@ -1448,10 +1448,10 @@
       "region": "tapps",
       "our_rank": 95,
       "maxpreps": 3,
-      "smf": null,
+      "smf": 5,
       "dctf": null,
       "delta_maxpreps": 92,
-      "delta_smf": null,
+      "delta_smf": 90,
       "delta_dctf": null
     },
     {
@@ -1598,10 +1598,10 @@
       "region": "tapps",
       "our_rank": 105,
       "maxpreps": 1,
-      "smf": null,
+      "smf": 1,
       "dctf": null,
       "delta_maxpreps": 104,
-      "delta_smf": null,
+      "delta_smf": 104,
       "delta_dctf": null
     },
     {
@@ -1703,10 +1703,10 @@
       "region": "tapps",
       "our_rank": 112,
       "maxpreps": 2,
-      "smf": null,
+      "smf": 2,
       "dctf": null,
       "delta_maxpreps": 110,
-      "delta_smf": null,
+      "delta_smf": 110,
       "delta_dctf": null
     },
     {
@@ -1823,10 +1823,10 @@
       "region": "taiao",
       "our_rank": 120,
       "maxpreps": null,
-      "smf": null,
+      "smf": 11,
       "dctf": null,
       "delta_maxpreps": null,
-      "delta_smf": null,
+      "delta_smf": 109,
       "delta_dctf": null
     },
     {
@@ -1898,10 +1898,10 @@
       "region": "tapps",
       "our_rank": 125,
       "maxpreps": null,
-      "smf": 2,
+      "smf": 1,
       "dctf": null,
       "delta_maxpreps": null,
-      "delta_smf": 123,
+      "delta_smf": 124,
       "delta_dctf": null
     },
     {
@@ -1913,10 +1913,10 @@
       "region": "tapps",
       "our_rank": 126,
       "maxpreps": 20,
-      "smf": 12,
+      "smf": 11,
       "dctf": null,
       "delta_maxpreps": 106,
-      "delta_smf": 114,
+      "delta_smf": 115,
       "delta_dctf": null
     },
     {
@@ -2033,10 +2033,10 @@
       "region": "tapps",
       "our_rank": 134,
       "maxpreps": 5,
-      "smf": 4,
+      "smf": null,
       "dctf": null,
       "delta_maxpreps": 129,
-      "delta_smf": 130,
+      "delta_smf": null,
       "delta_dctf": null
     },
     {
@@ -2048,10 +2048,10 @@
       "region": "taiao",
       "our_rank": 135,
       "maxpreps": null,
-      "smf": null,
+      "smf": 4,
       "dctf": null,
       "delta_maxpreps": null,
-      "delta_smf": null,
+      "delta_smf": 131,
       "delta_dctf": null
     },
     {
@@ -2123,10 +2123,10 @@
       "region": "tapps",
       "our_rank": 140,
       "maxpreps": 4,
-      "smf": 6,
+      "smf": 5,
       "dctf": null,
       "delta_maxpreps": 136,
-      "delta_smf": 134,
+      "delta_smf": 135,
       "delta_dctf": null
     },
     {
@@ -2348,10 +2348,10 @@
       "region": "tapps",
       "our_rank": 155,
       "maxpreps": 8,
-      "smf": 11,
+      "smf": null,
       "dctf": null,
       "delta_maxpreps": 147,
-      "delta_smf": 144,
+      "delta_smf": null,
       "delta_dctf": null
     },
     {
@@ -2393,10 +2393,10 @@
       "region": "taiao",
       "our_rank": 158,
       "maxpreps": null,
-      "smf": 5,
+      "smf": 7,
       "dctf": null,
       "delta_maxpreps": null,
-      "delta_smf": 153,
+      "delta_smf": 151,
       "delta_dctf": null
     },
     {
@@ -2408,10 +2408,10 @@
       "region": "tapps",
       "our_rank": 159,
       "maxpreps": 10,
-      "smf": 7,
+      "smf": 8,
       "dctf": null,
       "delta_maxpreps": 149,
-      "delta_smf": 152,
+      "delta_smf": 151,
       "delta_dctf": null
     },
     {
@@ -2693,10 +2693,10 @@
       "region": "tapps",
       "our_rank": 178,
       "maxpreps": 2,
-      "smf": 8,
+      "smf": 7,
       "dctf": null,
       "delta_maxpreps": 176,
-      "delta_smf": 170,
+      "delta_smf": 171,
       "delta_dctf": null
     },
     {
@@ -2753,10 +2753,10 @@
       "region": "tapps",
       "our_rank": 182,
       "maxpreps": 7,
-      "smf": 5,
+      "smf": null,
       "dctf": null,
       "delta_maxpreps": 175,
-      "delta_smf": 177,
+      "delta_smf": null,
       "delta_dctf": null
     },
     {
@@ -3203,10 +3203,10 @@
       "region": "tapps",
       "our_rank": 212,
       "maxpreps": 3,
-      "smf": 4,
+      "smf": null,
       "dctf": null,
       "delta_maxpreps": 209,
-      "delta_smf": 208,
+      "delta_smf": null,
       "delta_dctf": null
     },
     {
@@ -3413,10 +3413,10 @@
       "region": "taiao",
       "our_rank": 226,
       "maxpreps": null,
-      "smf": 1,
+      "smf": 2,
       "dctf": null,
       "delta_maxpreps": null,
-      "delta_smf": 225,
+      "delta_smf": 224,
       "delta_dctf": null
     },
     {
@@ -3548,10 +3548,10 @@
       "region": "panhandle",
       "our_rank": 235,
       "maxpreps": 36,
-      "smf": 32,
+      "smf": 33,
       "dctf": null,
       "delta_maxpreps": 199,
-      "delta_smf": 203,
+      "delta_smf": 202,
       "delta_dctf": null
     },
     {
@@ -3563,10 +3563,10 @@
       "region": "panhandle",
       "our_rank": 236,
       "maxpreps": 7,
-      "smf": 25,
+      "smf": 24,
       "dctf": null,
       "delta_maxpreps": 229,
-      "delta_smf": 211,
+      "delta_smf": 212,
       "delta_dctf": null
     },
     {
@@ -3668,10 +3668,10 @@
       "region": "north-central",
       "our_rank": 243,
       "maxpreps": 55,
-      "smf": 34,
+      "smf": 32,
       "dctf": null,
       "delta_maxpreps": 188,
-      "delta_smf": 209,
+      "delta_smf": 211,
       "delta_dctf": null
     },
     {
@@ -3683,10 +3683,10 @@
       "region": "west-texas",
       "our_rank": 244,
       "maxpreps": 32,
-      "smf": 30,
+      "smf": 32,
       "dctf": null,
       "delta_maxpreps": 212,
-      "delta_smf": 214,
+      "delta_smf": 212,
       "delta_dctf": null
     },
     {
@@ -3908,10 +3908,10 @@
       "region": "central-east-south",
       "our_rank": 259,
       "maxpreps": 33,
-      "smf": 49,
+      "smf": 50,
       "dctf": null,
       "delta_maxpreps": 226,
-      "delta_smf": 210,
+      "delta_smf": 209,
       "delta_dctf": null
     },
     {
@@ -4343,10 +4343,10 @@
       "region": "north-central",
       "our_rank": 288,
       "maxpreps": 62,
-      "smf": 55,
+      "smf": 54,
       "dctf": null,
       "delta_maxpreps": 226,
-      "delta_smf": 233,
+      "delta_smf": 234,
       "delta_dctf": null
     },
     {
@@ -4403,10 +4403,10 @@
       "region": "central-east-south",
       "our_rank": 292,
       "maxpreps": 21,
-      "smf": 50,
+      "smf": 49,
       "dctf": null,
       "delta_maxpreps": 271,
-      "delta_smf": 242,
+      "delta_smf": 243,
       "delta_dctf": null
     },
     {
