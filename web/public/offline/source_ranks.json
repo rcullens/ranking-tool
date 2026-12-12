@@ -1,6 +1,6 @@
 {
   "week": 0,
-  "pulled_at": "2026-12-11T09:23:36.584872-06:00",
+  "pulled_at": "2026-12-12T01:45:28.276365-06:00",
   "note": "External ranks are each source's published board (MaxPreps division standing; SMF / DCTF polls). Delta = our statewide rank minus theirs. NR / \u2014 means that source has not listed the team.",
   "sources": {
     "maxpreps": {
@@ -16,7 +16,7 @@
       "week": "Week 15",
       "label": "SixManFootball",
       "error": null,
-      "count": 198,
+      "count": 199,
       "via": "direct"
     },
     "dctf": {
@@ -1433,10 +1433,10 @@
       "region": "taiao",
       "our_rank": 94,
       "maxpreps": null,
-      "smf": 2,
+      "smf": 9,
       "dctf": null,
       "delta_maxpreps": null,
-      "delta_smf": 92,
+      "delta_smf": 85,
       "delta_dctf": null
     },
     {
@@ -1583,10 +1583,10 @@
       "region": "tapps",
       "our_rank": 104,
       "maxpreps": 7,
-      "smf": 9,
+      "smf": null,
       "dctf": null,
       "delta_maxpreps": 97,
-      "delta_smf": 95,
+      "delta_smf": null,
       "delta_dctf": null
     },
     {
@@ -1703,10 +1703,10 @@
       "region": "tapps",
       "our_rank": 112,
       "maxpreps": 2,
-      "smf": null,
+      "smf": 2,
       "dctf": null,
       "delta_maxpreps": 110,
-      "delta_smf": null,
+      "delta_smf": 110,
       "delta_dctf": null
     },
     {
@@ -1868,10 +1868,10 @@
       "region": "taiao",
       "our_rank": 123,
       "maxpreps": null,
-      "smf": null,
+      "smf": 9,
       "dctf": null,
       "delta_maxpreps": null,
-      "delta_smf": null,
+      "delta_smf": 114,
       "delta_dctf": null
     },
     {
@@ -2678,10 +2678,10 @@
       "region": "tapps",
       "our_rank": 177,
       "maxpreps": 16,
-      "smf": 7,
+      "smf": null,
       "dctf": null,
       "delta_maxpreps": 161,
-      "delta_smf": 170,
+      "delta_smf": null,
       "delta_dctf": null
     },
     {
@@ -2693,10 +2693,10 @@
       "region": "tapps",
       "our_rank": 178,
       "maxpreps": 2,
-      "smf": null,
+      "smf": 7,
       "dctf": null,
       "delta_maxpreps": 176,
-      "delta_smf": null,
+      "delta_smf": 171,
       "delta_dctf": null
     },
     {
