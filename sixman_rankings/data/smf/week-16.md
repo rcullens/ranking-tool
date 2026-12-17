@@ -9,7 +9,7 @@
 	data-content-key=""
 	data-logged-in="false"
 	data-cookie-prefix="xf_"
-	data-csrf="1797338468,3891f819fbf41f3d3264ec3501b0e8c9"
+	data-csrf="1797536773,5bf5f6bf6eee5a50b68a72ab9757b5d9"
 	class="has-no-js template-sixman_score_hub"
 	>
 <head>
@@ -158,17 +158,17 @@
 					consented: ["optional","_third_party"]
 				},
 				cacheKey: 'f3ed7234243583f554e27d349fe769c5',
-				csrf: '1797338468,3891f819fbf41f3d3264ec3501b0e8c9',
+				csrf: '1797536773,5bf5f6bf6eee5a50b68a72ab9757b5d9',
 				js: {},
 				fullJs: false,
 				css: {"public:sixman_footer.less":true,"public:sixman_hub.less":true,"public:extra.less":true},
 				time: {
-					now: 1797338468,
-					today: 1797314400,
-					todayDow: 2,
-					tomorrow: 1797400800,
-					yesterday: 1797228000,
-					week: 1796796000,
+					now: 1797536773,
+					today: 1797487200,
+					todayDow: 4,
+					tomorrow: 1797573600,
+					yesterday: 1797400800,
+					week: 1796968800,
 					month: 1796104800,
 					year: 1767247200
 				},
@@ -1086,7 +1086,7 @@
 									</span>
 									</div>
 
-									<input type="hidden" name="_xfToken" value="1797338468,3891f819fbf41f3d3264ec3501b0e8c9" />
+									<input type="hidden" name="_xfToken" value="1797536773,5bf5f6bf6eee5a50b68a72ab9757b5d9" />
 								</form>
 							</div>
 						
@@ -1455,7 +1455,7 @@
 			<form action="/scores/" method="post" class=""
 				
 			>
-				<input type="hidden" name="_xfToken" value="1797338468,3891f819fbf41f3d3264ec3501b0e8c9" />
+				<input type="hidden" name="_xfToken" value="1797536773,5bf5f6bf6eee5a50b68a72ab9757b5d9" />
 				
 					
 			<select name="year" class="input" onchange="this.form.submit()">
@@ -2256,11 +2256,11 @@
             </div>
         </a>
     
-        <a href="/scores/2026/week-15/" class="week-card status-new">
+        <a href="/scores/2026/week-15/" class="week-card status-final">
             <div class="week-card-header">
                 <div class="header-top">
                     <h3 class="week-title">Week 15</h3>
-                    <span class="status-pill">new</span>
+                    <span class="status-pill">final</span>
                 </div>
                 <div class="week-dates">
                     <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1796389922#calendar"></use></svg></i> Nov 30 - Dec 6
@@ -2270,7 +2270,7 @@
                 
                     <div class="stat-volume">
                         <span class="volume-num">4</span>
-                        <span class="volume-label">Games Scheduled</span>
+                        <span class="volume-label">Games Played</span>
                     </div>
                     <div class="stat-scoring-row">
                         <div class="scoring-item win">
@@ -2306,11 +2306,11 @@
             </div>
         </a>
     
-        <a href="/scores/2026/week-17/" class="week-card status-upcoming">
+        <a href="/scores/2026/week-17/" class="week-card status-new">
             <div class="week-card-header">
                 <div class="header-top">
                     <h3 class="week-title">Week 17</h3>
-                    <span class="status-pill">upcoming</span>
+                    <span class="status-pill">new</span>
                 </div>
                 <div class="week-dates">
                     <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1796389922#calendar"></use></svg></i> Dec 14 - Dec 20
@@ -2318,16 +2318,39 @@
             </div>
             <div class="week-card-body">
                 
-                    <div class="empty-state-body">
-                        
-                            <div class="stat-volume upcoming">
-                                <span class="volume-num">2</span>
-                                <span class="volume-label">Games Scheduled</span>
-                            </div>
-                            <div class="upcoming-note">
-                                Check back for scores
-                            </div>
-                        
+                    <div class="stat-volume">
+                        <span class="volume-num">2</span>
+                        <span class="volume-label">Games Scheduled</span>
+                    </div>
+                    <div class="stat-scoring-row">
+                        <div class="scoring-item win">
+                            <span class="lbl">Winner PPG</span>
+                            <span class="val">65.00</span>
+                        </div>
+                        <div class="scoring-divider">vs</div>
+                        <div class="scoring-item loss">
+                            <span class="lbl">Loser PPG</span>
+                            <span class="val">51.00</span>
+                        </div>
+                    </div>
+                    <div class="stat-flavor-grid">
+                        <div class="flavor-item" data-xf-init="tooltip" title="Mercy Rules (45+ margin)">
+                            <span class="flavor-val">0</span>
+                            <span class="flavor-lbl">Mercy</span>
+                        </div>
+                        <div class="flavor-item" data-xf-init="tooltip" title="Close Games (10 pts or less)">
+                            <span class="flavor-val">1</span>
+                            <span class="flavor-lbl">Close</span>
+                        </div>
+                        <div class="flavor-item" data-xf-init="tooltip" title="Shutouts">
+                            <span class="flavor-val">0</span>
+                            <span class="flavor-lbl">SO</span>
+                        </div>
+                        <div class="flavor-item" 
+                             data-xf-init="tooltip" title="Forfeits">
+                            <span class="flavor-val">0</span>
+                            <span class="flavor-lbl">FF</span>
+                        </div>
                     </div>
                 
             </div>
@@ -2760,7 +2783,7 @@
 
 
 
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6a58550a9e0003b',t:'MTc5NzMzODQ2Nw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6a58550a9e0003b',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6b86ec29de2295c',t:'MTc5NzUzNjc3Mw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6b86ec29de2295c',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
 
 

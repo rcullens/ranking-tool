@@ -1,8 +1,8 @@
 {
-  "pulled_at": "2026-12-15T06:41:32.463152-06:00",
+  "pulled_at": "2026-12-17T13:46:37.136337-06:00",
   "season": 2026,
   "teams": 302,
-  "games": 54,
+  "games": 57,
   "finals": 0,
   "sources": [
     {
@@ -15,8 +15,8 @@
     {
       "name": "sixmanfootball",
       "ok": true,
-      "detail": "weeks 0\u201317 (18 live, 0 cached), 0 finals",
-      "games": 54,
+      "detail": "weeks 0\u201318 (19 live, 0 cached), 0 finals",
+      "games": 57,
       "finals": 0
     }
   ],
