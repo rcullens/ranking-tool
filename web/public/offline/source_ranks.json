@@ -1,6 +1,6 @@
 {
   "week": 0,
-  "pulled_at": "2026-12-25T00:26:00.738760-06:00",
+  "pulled_at": "2026-12-25T14:36:42.463878-06:00",
   "note": "External ranks are each source's published board (MaxPreps division standing; SMF / DCTF polls). Delta = our statewide rank minus theirs. NR / \u2014 means that source has not listed the team.",
   "sources": {
     "maxpreps": {
@@ -1388,10 +1388,10 @@
       "region": "taiao",
       "our_rank": 91,
       "maxpreps": null,
-      "smf": 17,
+      "smf": 1,
       "dctf": null,
       "delta_maxpreps": null,
-      "delta_smf": 74,
+      "delta_smf": 90,
       "delta_dctf": null
     },
     {
@@ -1448,10 +1448,10 @@
       "region": "tapps",
       "our_rank": 95,
       "maxpreps": 3,
-      "smf": null,
+      "smf": 5,
       "dctf": null,
       "delta_maxpreps": 92,
-      "delta_smf": null,
+      "delta_smf": 90,
       "delta_dctf": null
     },
     {
@@ -1598,10 +1598,10 @@
       "region": "tapps",
       "our_rank": 105,
       "maxpreps": 1,
-      "smf": 1,
+      "smf": null,
       "dctf": null,
       "delta_maxpreps": 104,
-      "delta_smf": 104,
+      "delta_smf": null,
       "delta_dctf": null
     },
     {
@@ -2393,10 +2393,10 @@
       "region": "taiao",
       "our_rank": 158,
       "maxpreps": null,
-      "smf": 5,
+      "smf": 6,
       "dctf": null,
       "delta_maxpreps": null,
-      "delta_smf": 153,
+      "delta_smf": 152,
       "delta_dctf": null
     },
     {
