@@ -1,13 +1,13 @@
 {
   "week": 0,
-  "pulled_at": "2026-12-24T19:24:27.705749-06:00",
+  "pulled_at": "2026-12-25T00:26:00.738760-06:00",
   "note": "External ranks are each source's published board (MaxPreps division standing; SMF / DCTF polls). Delta = our statewide rank minus theirs. NR / \u2014 means that source has not listed the team.",
   "sources": {
     "maxpreps": {
       "ok": true,
       "week": "\u2014",
       "label": "MaxPreps",
-      "error": "uil-d1: HTTP 403 from https://r.jina.ai/https://www.maxpreps.com/tx/football/26-27/division/division-1a-6-man-1/?statedivisionid=aeae15f7-798e-4385-b130-256db10f448a; uil-d2: HTTP 403 from https://r.jina.ai/https://www.maxpreps.com/tx/football/26-27/division/division-1a-6-man-2/?statedivisionid=0da3e2ac-f28f-4d2e-b601-bbad90d21e3d; tapps-i: HTTP 403 from https://r.jina.ai/https://www.maxpreps.com/tx/football/26-27/division/division-tapps-i-6-man/?statedivisionid=018d077c-1db0-45c9-a168-9be8851d941d; tapps-ii: HTTP 403 from https://r.jina.ai/https://www.maxpreps.com/tx/football/26-27/division/division-tapps-ii-6-man/?statedivisionid=96cb936e-833a-41df-b3e9-c07a257e20d6; tapps-iii: HTTP 403 from https://r.jina.ai/https://www.maxpreps.com/tx/football/26-27/division/division-tapps-iii-6-man/?statedivisionid=94b47bd2-b2e8-4068-bad0-b63f803d6569",
+      "error": "uil-d1 empty; uil-d2 empty; tapps-i empty; tapps-ii empty; tapps-iii empty",
       "count": 215,
       "via": "direct"
     },
