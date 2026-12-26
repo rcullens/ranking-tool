@@ -9,7 +9,7 @@
 	data-content-key=""
 	data-logged-in="false"
 	data-cookie-prefix="xf_"
-	data-csrf="1798230945,264327b98865d44c58c5efd30d46eaed"
+	data-csrf="1798247715,c77f1b5aaa0fae34f7534487b7b246f2"
 	class="has-no-js template-sixman_score_index"
 	>
 <head>
@@ -162,12 +162,12 @@
 					consented: ["optional","_third_party"]
 				},
 				cacheKey: 'f3ed7234243583f554e27d349fe769c5',
-				csrf: '1798230945,264327b98865d44c58c5efd30d46eaed',
+				csrf: '1798247715,c77f1b5aaa0fae34f7534487b7b246f2',
 				js: {"\/js\/sixman\/score-quick-search.min.js?_v=5ab67941":true,"\/js\/sixman\/team-tooltip.min.js?_v=5ab67941":true},
 				fullJs: false,
 				css: {"public:sixman_footer.less":true,"public:sixman_scoreboard.less":true,"public:structured_list.less":true,"public:extra.less":true},
 				time: {
-					now: 1798230945,
+					now: 1798247715,
 					today: 1798178400,
 					todayDow: 5,
 					tomorrow: 1798264800,
@@ -1092,7 +1092,7 @@
 									</span>
 									</div>
 
-									<input type="hidden" name="_xfToken" value="1798230945,264327b98865d44c58c5efd30d46eaed" />
+									<input type="hidden" name="_xfToken" value="1798247715,c77f1b5aaa0fae34f7534487b7b246f2" />
 								</form>
 							</div>
 						
@@ -2230,7 +2230,7 @@
 
 
 
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6faa2540da5cbf8',t:'MTc5ODIzMDk0NQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6faa2540da5cbf8',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6fc3bbd6baa58d9',t:'MTc5ODI0NzcxNQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6fc3bbd6baa58d9',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
 
 
