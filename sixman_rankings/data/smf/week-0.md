@@ -9,7 +9,7 @@
 	data-content-key=""
 	data-logged-in="false"
 	data-cookie-prefix="xf_"
-	data-csrf="1798328565,53d89de67793e89039438d1776e339cb"
+	data-csrf="1798351136,efb47d92efc160c4f8bf24247d96b2de"
 	class="has-no-js template-sixman_score_index"
 	>
 <head>
@@ -120,21 +120,21 @@
 	
 	
 
-	<link rel="stylesheet" href="/css.php?css=public%3Anormalize.css%2Cpublic%3Afa.css%2Cpublic%3Avariations.less%2Cpublic%3Acore.less%2Cpublic%3Aapp.less&amp;s=8&amp;l=1&amp;d=1798328077&amp;k=95938c7e614a8d66dbca914c0091aef6c2a98314" />
+	<link rel="stylesheet" href="/css.php?css=public%3Anormalize.css%2Cpublic%3Afa.css%2Cpublic%3Avariations.less%2Cpublic%3Acore.less%2Cpublic%3Aapp.less&amp;s=8&amp;l=1&amp;d=1798348945&amp;k=95938c7e614a8d66dbca914c0091aef6c2a98314" />
 
-	<link rel="stylesheet" href="/css.php?css=public%3Asixman_footer.less&amp;s=8&amp;l=1&amp;d=1798328077&amp;k=9e53f7a0f4854371ee8a2e626b1af7b909692e22" />
-<link rel="stylesheet" href="/css.php?css=public%3Asixman_scoreboard.less&amp;s=8&amp;l=1&amp;d=1798328077&amp;k=1ecb2a6a08c1d9484d58c7b8e80aaf4af4d5be83" />
-<link rel="stylesheet" href="/css.php?css=public%3Astructured_list.less&amp;s=8&amp;l=1&amp;d=1798328077&amp;k=7625ac60fb3689f5a1dd7dfa32d213dfa26cf2ca" />
-<link rel="stylesheet" href="/css.php?css=public%3Aextra.less&amp;s=8&amp;l=1&amp;d=1798328077&amp;k=6c517de41c0b62df737ddb38f27d48e80afa8204" />
+	<link rel="stylesheet" href="/css.php?css=public%3Asixman_footer.less&amp;s=8&amp;l=1&amp;d=1798348945&amp;k=9e53f7a0f4854371ee8a2e626b1af7b909692e22" />
+<link rel="stylesheet" href="/css.php?css=public%3Asixman_scoreboard.less&amp;s=8&amp;l=1&amp;d=1798348945&amp;k=1ecb2a6a08c1d9484d58c7b8e80aaf4af4d5be83" />
+<link rel="stylesheet" href="/css.php?css=public%3Astructured_list.less&amp;s=8&amp;l=1&amp;d=1798348945&amp;k=7625ac60fb3689f5a1dd7dfa32d213dfa26cf2ca" />
+<link rel="stylesheet" href="/css.php?css=public%3Aextra.less&amp;s=8&amp;l=1&amp;d=1798348945&amp;k=6c517de41c0b62df737ddb38f27d48e80afa8204" />
 
-
-	
-		<script src="/js/xf/preamble.min.js?_v=fe0e7df9"></script>
-	
 
 	
-	<script src="/js/vendor/vendor-compiled.js?_v=fe0e7df9" defer></script>
-	<script src="/js/xf/core-compiled.js?_v=fe0e7df9" defer></script>
+		<script src="/js/xf/preamble.min.js?_v=94da09a7"></script>
+	
+
+	
+	<script src="/js/vendor/vendor-compiled.js?_v=94da09a7" defer></script>
+	<script src="/js/xf/core-compiled.js?_v=94da09a7" defer></script>
 
 	<script>
 		XF.ready(() =>
@@ -147,9 +147,9 @@
 				url: {
 					fullBase: 'https://sixmanfootball.com/',
 					basePath: '/',
-					css: '/css.php?css=__SENTINEL__&s=8&l=1&d=1798328077',
-					js: '/js/__SENTINEL__?_v=fe0e7df9',
-					icon: '/data/local/icons/__VARIANT__.svg?v=1798325707#__NAME__',
+					css: '/css.php?css=__SENTINEL__&s=8&l=1&d=1798348945',
+					js: '/js/__SENTINEL__?_v=94da09a7',
+					icon: '/data/local/icons/__VARIANT__.svg?v=1798348982#__NAME__',
 					iconInline: '/styles/fa/__VARIANT__/__NAME__.svg?v=5.15.3',
 					keepAlive: '/login/keep-alive'
 				},
@@ -162,12 +162,12 @@
 					consented: ["optional","_third_party"]
 				},
 				cacheKey: 'f3ed7234243583f554e27d349fe769c5',
-				csrf: '1798328565,53d89de67793e89039438d1776e339cb',
-				js: {"\/js\/sixman\/score-quick-search.min.js?_v=fe0e7df9":true,"\/js\/sixman\/team-tooltip.min.js?_v=fe0e7df9":true},
+				csrf: '1798351136,efb47d92efc160c4f8bf24247d96b2de',
+				js: {"\/js\/sixman\/score-quick-search.min.js?_v=94da09a7":true,"\/js\/sixman\/team-tooltip.min.js?_v=94da09a7":true},
 				fullJs: false,
 				css: {"public:sixman_footer.less":true,"public:sixman_scoreboard.less":true,"public:structured_list.less":true,"public:extra.less":true},
 				time: {
-					now: 1798328565,
+					now: 1798351136,
 					today: 1798264800,
 					todayDow: 6,
 					tomorrow: 1798351200,
@@ -289,8 +289,8 @@
 		})
 	</script>
 
-	<script src="/js/sixman/score-quick-search.min.js?_v=fe0e7df9" defer></script>
-<script src="/js/sixman/team-tooltip.min.js?_v=fe0e7df9" defer></script>
+	<script src="/js/sixman/score-quick-search.min.js?_v=94da09a7" defer></script>
+<script src="/js/sixman/team-tooltip.min.js?_v=94da09a7" defer></script>
 
 
 
@@ -1038,12 +1038,12 @@
 									</div>
 									<div class="menu-footer">
 									<span class="menu-footer-controls">
-										<button type="submit" class="button button--icon button--icon--search button--primary"><i class="fa--xf fal fa-search "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798325707#search"></use></svg></i><span class="button-text">Search</span></button>
+										<button type="submit" class="button button--icon button--icon--search button--primary"><i class="fa--xf fal fa-search "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798348982#search"></use></svg></i><span class="button-text">Search</span></button>
 										<button type="submit" class="button " name="from_search_menu"><span class="button-text">Advanced search…</span></button>
 									</span>
 									</div>
 
-									<input type="hidden" name="_xfToken" value="1798328565,53d89de67793e89039438d1776e339cb" />
+									<input type="hidden" name="_xfToken" value="1798351136,efb47d92efc160c4f8bf24247d96b2de" />
 								</form>
 							</div>
 						
@@ -1517,7 +1517,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/2/2021.jpg?1789649570" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/2/2021.webp?1798345806" loading="lazy" />
 				
 			</span>
 		</div>
@@ -1578,7 +1578,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/2/2316.jpg?1789190934" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/2/2316.webp?1798345873" loading="lazy" />
 				
 			</span>
 		</div>
@@ -1637,7 +1637,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/2/2101.jpg?1795642485" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/2/2101.webp?1798345814" loading="lazy" />
 				
 			</span>
 		</div>
@@ -1698,7 +1698,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/19/19133.jpg?1789271303" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/19/19133.webp?1798345928" loading="lazy" />
 				
 			</span>
 		</div>
@@ -1757,7 +1757,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/19/19241.jpg?1789649585" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/19/19241.webp?1798345952" loading="lazy" />
 				
 			</span>
 		</div>
@@ -1818,7 +1818,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/19/19257.jpg?1757197817" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/19/19257.webp?1798345952" loading="lazy" />
 				
 			</span>
 		</div>
@@ -1877,7 +1877,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/2/2289.jpg?1778276764" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/2/2289.webp?1798345855" loading="lazy" />
 				
 			</span>
 		</div>
@@ -1938,7 +1938,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/2/2001.jpg?1728530969" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/2/2001.webp?1798345806" loading="lazy" />
 				
 			</span>
 		</div>
@@ -1997,7 +1997,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/2/2291.jpg?1757184883" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/2/2291.webp?1798345855" loading="lazy" />
 				
 			</span>
 		</div>
@@ -2058,7 +2058,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/2/2164.jpg?1784148569" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/2/2164.webp?1798345830" loading="lazy" />
 				
 			</span>
 		</div>
@@ -2117,7 +2117,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/1/1388.jpg?1789249314" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/1/1388.webp?1798345750" loading="lazy" />
 				
 			</span>
 		</div>
@@ -2178,7 +2178,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/3/3056.jpg?1778032731" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/3/3056.webp?1798345904" loading="lazy" />
 				
 			</span>
 		</div>
@@ -2230,7 +2230,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/19/19084.jpg?1789649578" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/19/19084.webp?1798345912" loading="lazy" />
 				
 			</span>
 		</div>
@@ -2291,7 +2291,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/19/19568.jpg?1778248422" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/19/19568.webp?1798345970" loading="lazy" />
 				
 			</span>
 		</div>
@@ -2350,7 +2350,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/2/2048.jpg?1788816974" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/2/2048.webp?1798345814" loading="lazy" />
 				
 			</span>
 		</div>
@@ -2411,7 +2411,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/2/2276.jpg?1789649595" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/2/2276.webp?1798345847" loading="lazy" />
 				
 			</span>
 		</div>
@@ -2470,7 +2470,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/2/2298.jpg?1778029644" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/2/2298.webp?1798345864" loading="lazy" />
 				
 			</span>
 		</div>
@@ -2531,7 +2531,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/2/2246.jpg?1778260581" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/2/2246.webp?1798345839" loading="lazy" />
 				
 			</span>
 		</div>
@@ -2590,7 +2590,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/2/2321.jpg?1778074023" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/2/2321.webp?1798345873" loading="lazy" />
 				
 			</span>
 		</div>
@@ -2651,7 +2651,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/2/2233.jpg?1729449506" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/2/2233.webp?1798345839" loading="lazy" />
 				
 			</span>
 		</div>
@@ -2710,7 +2710,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/2/2326.jpg?1753805506" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/2/2326.webp?1798345873" loading="lazy" />
 				
 			</span>
 		</div>
@@ -2771,7 +2771,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/19/19245.jpg?1779208637" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/19/19245.webp?1798345952" loading="lazy" />
 				
 			</span>
 		</div>
@@ -2830,7 +2830,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/2/2392.jpg?1789649306" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/2/2392.webp?1798345896" loading="lazy" />
 				
 			</span>
 		</div>
@@ -2891,7 +2891,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/2/2296.jpg?1729032933" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/2/2296.webp?1798345864" loading="lazy" />
 				
 			</span>
 		</div>
@@ -2961,7 +2961,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/2/2256.jpg?1778029414" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/2/2256.webp?1798345839" loading="lazy" />
 				
 			</span>
 		</div>
@@ -3022,7 +3022,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/2/2071.jpg?1789649276" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/2/2071.webp?1798345814" loading="lazy" />
 				
 			</span>
 		</div>
@@ -3081,7 +3081,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/2/2365.jpg?1778074404" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/2/2365.webp?1798345888" loading="lazy" />
 				
 			</span>
 		</div>
@@ -3142,7 +3142,7 @@
 		<div class="contentRow-figure">
 			<span class="avatar avatar--s">
 				
-					<img src="/data/sixman/teamlogo/s/19/19263.jpg?1778029577" loading="lazy" />
+					<img src="/data/sixman/logos/color/round/s/19/19263.webp?1798345961" loading="lazy" />
 				
 			</span>
 		</div>
@@ -3313,13 +3313,13 @@
 						</a>
 						<a href="https://www.facebook.com/sixmanfb/">
 							<span class="p-footer-social-icon">
-								<i class="fa--xf fab fa-facebook "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/brands.svg?v=1798325707#facebook"></use></svg></i>
+								<i class="fa--xf fab fa-facebook "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/brands.svg?v=1798348982#facebook"></use></svg></i>
 							</span>
 							SixManFB
 						</a>
 						<a href="https://www.instagram.com/sixmanfb/">
 							<span class="p-footer-social-icon">
-								<i class="fa--xf fab fa-instagram "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/brands.svg?v=1798325707#instagram"></use></svg></i>
+								<i class="fa--xf fab fa-instagram "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/brands.svg?v=1798348982#instagram"></use></svg></i>
 							</span>
 							SixManFB
 						</a>
@@ -3376,7 +3376,7 @@
 				class="js-styleVariationsLink"
 				data-xf-init="tooltip" title="Style variation"
 				data-xf-click="menu" role="button" aria-expanded="false" aria-haspopup="true">
-				<i class="fa--xf fal fa-adjust "><svg xmlns="http://www.w3.org/2000/svg" role="img" ><title>Style variation</title><use href="/data/local/icons/light.svg?v=1798325707#adjust"></use></svg></i>
+				<i class="fa--xf fal fa-adjust "><svg xmlns="http://www.w3.org/2000/svg" role="img" ><title>Style variation</title><use href="/data/local/icons/light.svg?v=1798348982#adjust"></use></svg></i>
 			</a>
 			<div class="menu" data-menu="menu" aria-hidden="true">
 				<div class="menu-content js-styleVariationsMenu">
@@ -3391,7 +3391,7 @@
 		rel="nofollow"
 		data-xf-click="style-variation" data-variation="">
 
-		<i class="fa--xf fal fa-adjust "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798325707#adjust"></use></svg></i>
+		<i class="fa--xf fal fa-adjust "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798348982#adjust"></use></svg></i>
 
 		
 			System
@@ -3406,7 +3406,7 @@
 		rel="nofollow"
 		data-xf-click="style-variation" data-variation="default">
 
-		<i class="fa--xf fal fa-sun "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798325707#sun"></use></svg></i>
+		<i class="fa--xf fal fa-sun "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798348982#sun"></use></svg></i>
 
 		
 			Light
@@ -3421,7 +3421,7 @@
 		rel="nofollow"
 		data-xf-click="style-variation" data-variation="alternate">
 
-		<i class="fa--xf fal fa-moon "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798325707#moon"></use></svg></i>
+		<i class="fa--xf fal fa-moon "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798348982#moon"></use></svg></i>
 
 		
 			Dark
@@ -3439,7 +3439,7 @@
 			</div>
 		
 		<div class="p-footer-rss">
-			<a href="/forums/-/index.rss" target="_blank" class="p-footer-rssLink" title="RSS"><span aria-hidden="true"><i class="fa--xf fal fa-rss "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798325707#rss"></use></svg></i><span class="u-srOnly">RSS</span></span></a>
+			<a href="/forums/-/index.rss" target="_blank" class="p-footer-rssLink" title="RSS"><span aria-hidden="true"><i class="fa--xf fal fa-rss "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798348982#rss"></use></svg></i><span class="u-srOnly">RSS</span></span></a>
 		</div>
 	</div>
 </div>
@@ -3594,12 +3594,12 @@
 </div>
 
 <div class="u-navButtons js-navButtons">
-	<a href="javascript:" class="button button--scroll"><span class="button-text"><i class="fa--xf fal fa-arrow-left "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798325707#arrow-left"></use></svg></i><span class="u-srOnly">Back</span></span></a>
+	<a href="javascript:" class="button button--scroll"><span class="button-text"><i class="fa--xf fal fa-arrow-left "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798348982#arrow-left"></use></svg></i><span class="u-srOnly">Back</span></span></a>
 </div>
 
 
 	<div class="u-scrollButtons js-scrollButtons" data-trigger-type="up">
-		<a href="#top" class="button button--scroll" data-xf-click="scroll-to"><span class="button-text"><i class="fa--xf fal fa-arrow-up "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798325707#arrow-up"></use></svg></i><span class="u-srOnly">Top</span></span></a>
+		<a href="#top" class="button button--scroll" data-xf-click="scroll-to"><span class="button-text"><i class="fa--xf fal fa-arrow-up "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798348982#arrow-up"></use></svg></i><span class="u-srOnly">Top</span></span></a>
 		
 	</div>
 
@@ -3617,7 +3617,7 @@
 
 
 
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a703f19b1f86a77d',t:'MTc5ODMyODU2NA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a703f19b1f86a77d',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a70618a7fcf9fc89',t:'MTc5ODM1MTEzNQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a70618a7fcf9fc89',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
 
 
