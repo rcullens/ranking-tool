@@ -9,7 +9,7 @@
 	data-content-key=""
 	data-logged-in="false"
 	data-cookie-prefix="xf_"
-	data-csrf="1798504670,3c789f8ce8e01ba36ee69f721d63fd3c"
+	data-csrf="1798752361,1030a5301a57d9e7abde3e80d85148d7"
 	class="has-no-js template-sixman_score_hub"
 	>
 <head>
@@ -117,20 +117,20 @@
 	
 	
 
-	<link rel="stylesheet" href="/css.php?css=public%3Anormalize.css%2Cpublic%3Afa.css%2Cpublic%3Avariations.less%2Cpublic%3Acore.less%2Cpublic%3Aapp.less&amp;s=8&amp;l=1&amp;d=1798430151&amp;k=95938c7e614a8d66dbca914c0091aef6c2a98314" />
+	<link rel="stylesheet" href="/css.php?css=public%3Anormalize.css%2Cpublic%3Afa.css%2Cpublic%3Avariations.less%2Cpublic%3Acore.less%2Cpublic%3Aapp.less&amp;s=8&amp;l=1&amp;d=1798749309&amp;k=95938c7e614a8d66dbca914c0091aef6c2a98314" />
 
-	<link rel="stylesheet" href="/css.php?css=public%3Asixman_footer.less&amp;s=8&amp;l=1&amp;d=1798430151&amp;k=9e53f7a0f4854371ee8a2e626b1af7b909692e22" />
-<link rel="stylesheet" href="/css.php?css=public%3Asixman_hub.less&amp;s=8&amp;l=1&amp;d=1798430151&amp;k=5007fd01f3d9a89d648ffdf8497008bf9dceadb9" />
-<link rel="stylesheet" href="/css.php?css=public%3Aextra.less&amp;s=8&amp;l=1&amp;d=1798430151&amp;k=6c517de41c0b62df737ddb38f27d48e80afa8204" />
+	<link rel="stylesheet" href="/css.php?css=public%3Asixman_footer.less&amp;s=8&amp;l=1&amp;d=1798749309&amp;k=9e53f7a0f4854371ee8a2e626b1af7b909692e22" />
+<link rel="stylesheet" href="/css.php?css=public%3Asixman_hub.less&amp;s=8&amp;l=1&amp;d=1798749309&amp;k=5007fd01f3d9a89d648ffdf8497008bf9dceadb9" />
+<link rel="stylesheet" href="/css.php?css=public%3Aextra.less&amp;s=8&amp;l=1&amp;d=1798749309&amp;k=6c517de41c0b62df737ddb38f27d48e80afa8204" />
 
-
-	
-		<script src="/js/xf/preamble.min.js?_v=2c23dc32"></script>
-	
 
 	
-	<script src="/js/vendor/vendor-compiled.js?_v=2c23dc32" defer></script>
-	<script src="/js/xf/core-compiled.js?_v=2c23dc32" defer></script>
+		<script src="/js/xf/preamble.min.js?_v=762cc094"></script>
+	
+
+	
+	<script src="/js/vendor/vendor-compiled.js?_v=762cc094" defer></script>
+	<script src="/js/xf/core-compiled.js?_v=762cc094" defer></script>
 
 	<script>
 		XF.ready(() =>
@@ -143,9 +143,9 @@
 				url: {
 					fullBase: 'https://sixmanfootball.com/',
 					basePath: '/',
-					css: '/css.php?css=__SENTINEL__&s=8&l=1&d=1798430151',
-					js: '/js/__SENTINEL__?_v=2c23dc32',
-					icon: '/data/local/icons/__VARIANT__.svg?v=1798430183#__NAME__',
+					css: '/css.php?css=__SENTINEL__&s=8&l=1&d=1798749309',
+					js: '/js/__SENTINEL__?_v=762cc094',
+					icon: '/data/local/icons/__VARIANT__.svg?v=1798749310#__NAME__',
 					iconInline: '/styles/fa/__VARIANT__/__NAME__.svg?v=5.15.3',
 					keepAlive: '/login/keep-alive'
 				},
@@ -158,17 +158,17 @@
 					consented: ["optional","_third_party"]
 				},
 				cacheKey: 'f3ed7234243583f554e27d349fe769c5',
-				csrf: '1798504670,3c789f8ce8e01ba36ee69f721d63fd3c',
+				csrf: '1798752361,1030a5301a57d9e7abde3e80d85148d7',
 				js: {},
 				fullJs: false,
 				css: {"public:sixman_footer.less":true,"public:sixman_hub.less":true,"public:extra.less":true},
 				time: {
-					now: 1798504670,
-					today: 1798437600,
-					todayDow: 1,
-					tomorrow: 1798524000,
-					yesterday: 1798351200,
-					week: 1797919200,
+					now: 1798752361,
+					today: 1798696800,
+					todayDow: 4,
+					tomorrow: 1798783200,
+					yesterday: 1798610400,
+					week: 1798178400,
 					month: 1796104800,
 					year: 1767247200
 				},
@@ -463,6 +463,18 @@
 	
 
 		
+			
+	
+	
+	<a href="/missing-data/"
+	class="menu-linkRow u-indentDepth1 js-offCanvasCopy "
+	
+	
+	data-nav-id="sixmanMissingData">Missing data</a>
+
+	
+
+		
 		
 			<hr class="menu-separator" />
 		
@@ -489,6 +501,18 @@
 	
 	
 	data-nav-id="sixmanDivisions">Divisions</a>
+
+	
+
+				
+					
+	
+	
+	<a href="/stadiums/"
+	class="menu-linkRow u-indentDepth0 js-offCanvasCopy "
+	
+	
+	data-nav-id="sixmanStadiums">Stadiums</a>
 
 	
 
@@ -655,18 +679,6 @@
 	
 	
 	data-nav-id="sixmanSchedulesWeeklyMap">Weekly map</a>
-
-	
-
-				
-					
-	
-	
-	<a href="/broadcasts/"
-	class="menu-linkRow u-indentDepth0 js-offCanvasCopy "
-	
-	
-	data-nav-id="sixmanBroadcasts">Broadcasts</a>
 
 	
 
@@ -1044,12 +1056,12 @@
 									</div>
 									<div class="menu-footer">
 									<span class="menu-footer-controls">
-										<button type="submit" class="button button--icon button--icon--search button--primary"><i class="fa--xf fal fa-search "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#search"></use></svg></i><span class="button-text">Search</span></button>
+										<button type="submit" class="button button--icon button--icon--search button--primary"><i class="fa--xf fal fa-search "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#search"></use></svg></i><span class="button-text">Search</span></button>
 										<button type="submit" class="button " name="from_search_menu"><span class="button-text">Advanced search…</span></button>
 									</span>
 									</div>
 
-									<input type="hidden" name="_xfToken" value="1798504670,3c789f8ce8e01ba36ee69f721d63fd3c" />
+									<input type="hidden" name="_xfToken" value="1798752361,1030a5301a57d9e7abde3e80d85148d7" />
 								</form>
 							</div>
 						
@@ -1425,7 +1437,7 @@
 			<form action="/scores/" method="post" class=""
 				
 			>
-				<input type="hidden" name="_xfToken" value="1798504670,3c789f8ce8e01ba36ee69f721d63fd3c" />
+				<input type="hidden" name="_xfToken" value="1798752361,1030a5301a57d9e7abde3e80d85148d7" />
 				
 					
 			<select name="year" class="input" onchange="this.form.submit()">
@@ -1489,7 +1501,7 @@
                     <span class="status-pill">final</span>
                 </div>
                 <div class="week-dates">
-                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#calendar"></use></svg></i> Aug 17 - Aug 23
+                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#calendar"></use></svg></i> Aug 17 - Aug 23
                 </div>
             </div>
             <div class="week-card-body">
@@ -1539,7 +1551,7 @@
                     <span class="status-pill">final</span>
                 </div>
                 <div class="week-dates">
-                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#calendar"></use></svg></i> Aug 24 - Aug 30
+                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#calendar"></use></svg></i> Aug 24 - Aug 30
                 </div>
             </div>
             <div class="week-card-body">
@@ -1589,7 +1601,7 @@
                     <span class="status-pill">final</span>
                 </div>
                 <div class="week-dates">
-                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#calendar"></use></svg></i> Aug 31 - Sep 6
+                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#calendar"></use></svg></i> Aug 31 - Sep 6
                 </div>
             </div>
             <div class="week-card-body">
@@ -1639,7 +1651,7 @@
                     <span class="status-pill">final</span>
                 </div>
                 <div class="week-dates">
-                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#calendar"></use></svg></i> Sep 7 - Sep 13
+                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#calendar"></use></svg></i> Sep 7 - Sep 13
                 </div>
             </div>
             <div class="week-card-body">
@@ -1689,7 +1701,7 @@
                     <span class="status-pill">final</span>
                 </div>
                 <div class="week-dates">
-                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#calendar"></use></svg></i> Sep 14 - Sep 20
+                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#calendar"></use></svg></i> Sep 14 - Sep 20
                 </div>
             </div>
             <div class="week-card-body">
@@ -1739,7 +1751,7 @@
                     <span class="status-pill">final</span>
                 </div>
                 <div class="week-dates">
-                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#calendar"></use></svg></i> Sep 21 - Sep 27
+                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#calendar"></use></svg></i> Sep 21 - Sep 27
                 </div>
             </div>
             <div class="week-card-body">
@@ -1789,7 +1801,7 @@
                     <span class="status-pill">final</span>
                 </div>
                 <div class="week-dates">
-                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#calendar"></use></svg></i> Sep 28 - Oct 4
+                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#calendar"></use></svg></i> Sep 28 - Oct 4
                 </div>
             </div>
             <div class="week-card-body">
@@ -1839,7 +1851,7 @@
                     <span class="status-pill">final</span>
                 </div>
                 <div class="week-dates">
-                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#calendar"></use></svg></i> Oct 5 - Oct 11
+                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#calendar"></use></svg></i> Oct 5 - Oct 11
                 </div>
             </div>
             <div class="week-card-body">
@@ -1889,7 +1901,7 @@
                     <span class="status-pill">final</span>
                 </div>
                 <div class="week-dates">
-                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#calendar"></use></svg></i> Oct 12 - Oct 18
+                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#calendar"></use></svg></i> Oct 12 - Oct 18
                 </div>
             </div>
             <div class="week-card-body">
@@ -1939,7 +1951,7 @@
                     <span class="status-pill">final</span>
                 </div>
                 <div class="week-dates">
-                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#calendar"></use></svg></i> Oct 19 - Oct 25
+                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#calendar"></use></svg></i> Oct 19 - Oct 25
                 </div>
             </div>
             <div class="week-card-body">
@@ -1989,7 +2001,7 @@
                     <span class="status-pill">final</span>
                 </div>
                 <div class="week-dates">
-                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#calendar"></use></svg></i> Oct 26 - Nov 1
+                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#calendar"></use></svg></i> Oct 26 - Nov 1
                 </div>
             </div>
             <div class="week-card-body">
@@ -2039,7 +2051,7 @@
                     <span class="status-pill">final</span>
                 </div>
                 <div class="week-dates">
-                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#calendar"></use></svg></i> Nov 2 - Nov 8
+                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#calendar"></use></svg></i> Nov 2 - Nov 8
                 </div>
             </div>
             <div class="week-card-body">
@@ -2089,7 +2101,7 @@
                     <span class="status-pill">final</span>
                 </div>
                 <div class="week-dates">
-                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#calendar"></use></svg></i> Nov 9 - Nov 15
+                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#calendar"></use></svg></i> Nov 9 - Nov 15
                 </div>
             </div>
             <div class="week-card-body">
@@ -2139,7 +2151,7 @@
                     <span class="status-pill">final</span>
                 </div>
                 <div class="week-dates">
-                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#calendar"></use></svg></i> Nov 16 - Nov 22
+                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#calendar"></use></svg></i> Nov 16 - Nov 22
                 </div>
             </div>
             <div class="week-card-body">
@@ -2189,7 +2201,7 @@
                     <span class="status-pill">final</span>
                 </div>
                 <div class="week-dates">
-                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#calendar"></use></svg></i> Nov 23 - Nov 29
+                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#calendar"></use></svg></i> Nov 23 - Nov 29
                 </div>
             </div>
             <div class="week-card-body">
@@ -2239,7 +2251,7 @@
                     <span class="status-pill">final</span>
                 </div>
                 <div class="week-dates">
-                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#calendar"></use></svg></i> Nov 30 - Dec 6
+                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#calendar"></use></svg></i> Nov 30 - Dec 6
                 </div>
             </div>
             <div class="week-card-body">
@@ -2289,7 +2301,7 @@
                     <span class="status-pill">final</span>
                 </div>
                 <div class="week-dates">
-                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#calendar"></use></svg></i> Dec 14 - Dec 20
+                    <i class="fa--xf fal fa-calendar "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#calendar"></use></svg></i> Dec 14 - Dec 20
                 </div>
             </div>
             <div class="week-card-body">
@@ -2461,13 +2473,13 @@
 						</a>
 						<a href="https://www.facebook.com/sixmanfb/">
 							<span class="p-footer-social-icon">
-								<i class="fa--xf fab fa-facebook "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/brands.svg?v=1798430183#facebook"></use></svg></i>
+								<i class="fa--xf fab fa-facebook "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/brands.svg?v=1798749310#facebook"></use></svg></i>
 							</span>
 							SixManFB
 						</a>
 						<a href="https://www.instagram.com/sixmanfb/">
 							<span class="p-footer-social-icon">
-								<i class="fa--xf fab fa-instagram "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/brands.svg?v=1798430183#instagram"></use></svg></i>
+								<i class="fa--xf fab fa-instagram "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/brands.svg?v=1798749310#instagram"></use></svg></i>
 							</span>
 							SixManFB
 						</a>
@@ -2524,7 +2536,7 @@
 				class="js-styleVariationsLink"
 				data-xf-init="tooltip" title="Style variation"
 				data-xf-click="menu" role="button" aria-expanded="false" aria-haspopup="true">
-				<i class="fa--xf fal fa-adjust "><svg xmlns="http://www.w3.org/2000/svg" role="img" ><title>Style variation</title><use href="/data/local/icons/light.svg?v=1798430183#adjust"></use></svg></i>
+				<i class="fa--xf fal fa-adjust "><svg xmlns="http://www.w3.org/2000/svg" role="img" ><title>Style variation</title><use href="/data/local/icons/light.svg?v=1798749310#adjust"></use></svg></i>
 			</a>
 			<div class="menu" data-menu="menu" aria-hidden="true">
 				<div class="menu-content js-styleVariationsMenu">
@@ -2539,7 +2551,7 @@
 		rel="nofollow"
 		data-xf-click="style-variation" data-variation="">
 
-		<i class="fa--xf fal fa-adjust "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#adjust"></use></svg></i>
+		<i class="fa--xf fal fa-adjust "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#adjust"></use></svg></i>
 
 		
 			System
@@ -2554,7 +2566,7 @@
 		rel="nofollow"
 		data-xf-click="style-variation" data-variation="default">
 
-		<i class="fa--xf fal fa-sun "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#sun"></use></svg></i>
+		<i class="fa--xf fal fa-sun "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#sun"></use></svg></i>
 
 		
 			Light
@@ -2569,7 +2581,7 @@
 		rel="nofollow"
 		data-xf-click="style-variation" data-variation="alternate">
 
-		<i class="fa--xf fal fa-moon "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#moon"></use></svg></i>
+		<i class="fa--xf fal fa-moon "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#moon"></use></svg></i>
 
 		
 			Dark
@@ -2587,7 +2599,7 @@
 			</div>
 		
 		<div class="p-footer-rss">
-			<a href="/forums/-/index.rss" target="_blank" class="p-footer-rssLink" title="RSS"><span aria-hidden="true"><i class="fa--xf fal fa-rss "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#rss"></use></svg></i><span class="u-srOnly">RSS</span></span></a>
+			<a href="/forums/-/index.rss" target="_blank" class="p-footer-rssLink" title="RSS"><span aria-hidden="true"><i class="fa--xf fal fa-rss "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#rss"></use></svg></i><span class="u-srOnly">RSS</span></span></a>
 		</div>
 	</div>
 </div>
@@ -2742,12 +2754,12 @@
 </div>
 
 <div class="u-navButtons js-navButtons">
-	<a href="javascript:" class="button button--scroll"><span class="button-text"><i class="fa--xf fal fa-arrow-left "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#arrow-left"></use></svg></i><span class="u-srOnly">Back</span></span></a>
+	<a href="javascript:" class="button button--scroll"><span class="button-text"><i class="fa--xf fal fa-arrow-left "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#arrow-left"></use></svg></i><span class="u-srOnly">Back</span></span></a>
 </div>
 
 
 	<div class="u-scrollButtons js-scrollButtons" data-trigger-type="up">
-		<a href="#top" class="button button--scroll" data-xf-click="scroll-to"><span class="button-text"><i class="fa--xf fal fa-arrow-up "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798430183#arrow-up"></use></svg></i><span class="u-srOnly">Top</span></span></a>
+		<a href="#top" class="button button--scroll" data-xf-click="scroll-to"><span class="button-text"><i class="fa--xf fal fa-arrow-up "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/light.svg?v=1798749310#arrow-up"></use></svg></i><span class="u-srOnly">Top</span></span></a>
 		
 	</div>
 
@@ -2765,7 +2777,7 @@
 
 
 
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a714bd0cfb5cb152',t:'MTc5ODUwNDY3MA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a714bd0cfb5cb152',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a72c5c34dcc2c654',t:'MTc5ODc1MjM2MQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a72c5c34dcc2c654',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
 
 
