@@ -1,6 +1,6 @@
 {
   "week": 0,
-  "pulled_at": "2027-01-01T15:43:45.008687-06:00",
+  "pulled_at": "2027-01-01T20:44:24.852280-06:00",
   "note": "External ranks are each source's published board (MaxPreps division standing; SMF / DCTF polls). Delta = our statewide rank minus theirs. NR / \u2014 means that source has not listed the team.",
   "sources": {
     "maxpreps": {
@@ -1328,10 +1328,10 @@
       "region": "tapps",
       "our_rank": 87,
       "maxpreps": 1,
-      "smf": 3,
+      "smf": null,
       "dctf": null,
       "delta_maxpreps": 86,
-      "delta_smf": 84,
+      "delta_smf": null,
       "delta_dctf": null
     },
     {
@@ -2333,10 +2333,10 @@
       "region": "tapps",
       "our_rank": 154,
       "maxpreps": null,
-      "smf": null,
+      "smf": 3,
       "dctf": null,
       "delta_maxpreps": null,
-      "delta_smf": null,
+      "delta_smf": 151,
       "delta_dctf": null
     },
     {
